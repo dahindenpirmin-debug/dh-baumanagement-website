@@ -16,6 +16,16 @@ import { buildRefSheet, refFile } from './src/referenzblatt.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, 'dist');
+// Bauvolumen lesbar: ab 1 Mio. «CHF 18.3 Mio.», darunter «CHF 160’000» (Eingabe bleibt in Mio. CHF)
+const volFmt = (v) => {
+  const raw = String(v || '').trim(); if (!raw) return { de: '', en: '' };
+  const n = parseFloat(raw.replace(',', '.')); if (isNaN(n) || /[a-z]/i.test(raw)) return { de: raw, en: raw };
+  if (n >= 1) { const z = String(+n.toFixed(2)); return { de: `CHF ${z} Mio.`, en: `CHF ${z} million` }; }
+  const f = String(Math.round(n * 1e6)).replace(/\B(?=(\d{3})+(?!\d))/g, '#');
+  return { de: 'CHF ' + f.replace(/#/g, '’'), en: 'CHF ' + f.replace(/#/g, ',') };
+};
+let projectsRef = null;
+const setVol = (lang) => { for (const p of projectsRef || []) p.vol = p.volL[lang]; };
 const LANGS = ['de', 'en'];
 const PROD = !!process.env.NETLIFY;
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -111,7 +121,8 @@ function loadProjects() {
       ktx: r.kanton && !/[()]/.test(r.ort) ? ` (${r.kanton})` : '', // Kantonskürzel in Klammern; entfällt, wenn der Ort schon einen Klammerzusatz hat
       zitat: { de: r.zitat_de || '', en: r.zitat_en || r.zitat_de || '' }, zitatVon: r.zitat_von || '',
       lat: parseFloat(r.lat) || null, lng: parseFloat(r.lng) || null,
-      vol: r.bauvolumen_mchf ? (/[a-z]/i.test(r.bauvolumen_mchf) ? r.bauvolumen_mchf.trim() : r.bauvolumen_mchf.trim() + ' MCHF') : '',
+      volL: volFmt(r.bauvolumen_mchf), vol: volFmt(r.bauvolumen_mchf).de, // je Sprache; setVol(lang) stellt p.vol vor dem Erzeugen um
+     
       beschr: { de: r.beschreibung_de, en: r.beschreibung_en || '' }, kenn: { de: r.kennzahlen_de, en: r.kennzahlen_en || '' } };
   });
 }
@@ -125,12 +136,12 @@ function loadArticles(lang) {
     return { ...data, date, slug, lang, md: content, html: marked.parse(content), min: Math.max(3, Math.round(content.split(/\s+/).length / 200)), url: u(lang, `/wissen/${slug}/`) };
   });
 }
-const projects = loadProjects();
+const projects = loadProjects(); projectsRef = projects;
 const articles = { de: loadArticles('de'), en: loadArticles('en') };
 
 /* ---------- Layout ---------- */
 const orgLd = {
-  '@context': 'https://schema.org', '@type': ['ProfessionalService', 'LocalBusiness'], '@id': SITE.domain + '/#organisation', name: SITE.name, url: SITE.domain, logo: LOGO.startsWith('/') ? abs(LOGO) : LOGO,
+  '@context': 'https://schema.org', '@type': ['ProfessionalService', 'LocalBusiness'], '@id': SITE.domain + '/#organisation', foundingDate: '2020', name: SITE.name, url: SITE.domain, logo: LOGO.startsWith('/') ? abs(LOGO) : LOGO,
   image: HERO.startsWith('/') ? abs(HERO) : HERO, telephone: SITE.phoneIntl, email: SITE.email, vatID: SITE.uid,
   address: { '@type': 'PostalAddress', streetAddress: SITE.street, postalCode: SITE.zip, addressLocality: SITE.city, addressRegion: SITE.region, addressCountry: SITE.country },
   geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
@@ -282,6 +293,7 @@ function buildLeistungen(lang) {
 
 <section><div class="wrap">${t.services.map((s) => `<article class="service" id="${s.id}"><div>${icon(s.icon)}<h2>${s.t}</h2><p>${s.p}</p></div><ul class="check">${s.li.map((x) => `<li>${x}</li>`).join('')}</ul></article>`).join('')}</div></section>
 <section class="alt"><div class="wrap"><h2>${t.leistungen.whatH}</h2><div class="grid3">${t.strengths.map(([a, b, l]) => (l ? `<article class="card"><a href="${u(lang, l)}"><div class="card-body"><h3>${a}</h3><p>${b}</p><p class="more">${t.werte.h} →</p></div></a></article>` : `<div class="card"><div class="card-body"><h3>${a}</h3><p>${b}</p></div></div>`)).join('')}</div></div></section>
+<section class="alt"><div class="wrap narrow"><h2>${t.rolle.h}</h2>${t.rolle.p.map((x) => `<p>${x}</p>`).join('')}<p class="btns"><a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/was-macht-ein-baumanagement/' : '/wissen/what-does-a-construction-manager-do/')}">${t.rolle.l1}</a> <a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/bauherrenvertretung-wann-sinnvoll/' : '/wissen/owners-representative-when-it-pays-off/')}">${t.rolle.l2}</a></p></div></section>
 <section><div class="wrap"><h2>${t.segments.h}</h2><div class="grid4">${t.segments.items.map(([a, b, l, ic]) => `<article class="card"><a href="${u(lang, l)}"><div class="card-body">${icon(ic)}<h3>${a}</h3><p>${b}</p></div></a></article>`).join('')}</div></div></section>
 ${profileBox(lang)}
 ${cta(lang)}`;
@@ -334,7 +346,7 @@ ${cta(lang)}`;
   <p><a class="btn ghost" href="/downloads/referenzen/${refFile(p, lang)}" download>${lang === 'de' ? 'Referenzblatt (PDF)' : 'Reference sheet (PDF)'}</a></p></div>
   <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${p.bauherr ? `<dt>${f.client}</dt><dd>${esc(p.bauherr)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
 </div></section>
-${p.bilder.length ? `<section class="alt"><div class="wrap gallery">${p.bilder.map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 1}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div></section>` : ''}
+${p.bilder.length ? `<section class="alt"><div class="wrap gallery">${p.bilder.map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 1}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div><div class="wrap"><p class="meta diskret">${t.rolle.diskret}</p></div></section>` : ''}
 ${more.length ? `<section><div class="wrap"><div class="h-row"><h2>${lang === 'de' ? 'Weitere' : 'More'} ${CATS[p.kategorie][lang]}</h2><a href="${paths[lang]}">${tp.back} →</a></div><div class="grid3">${more.map((x) => projectCard(x, lang, 'typ')).join('')}</div></div></section>` : ''}
 ${cta(lang, lang === 'de' ? 'Planen Sie ein ähnliches Vorhaben?' : 'Planning something similar?', lang === 'de' ? 'Wir zeigen Ihnen, wie wir vorgehen würden. Das erste Gespräch kostet nichts.' : 'We will show you how we would approach it. The first conversation is free of charge.')}`;
     const pld = [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.t[lang], description: text, url: abs(pp[lang]), creator: { '@id': SITE.domain + '/#organisation' }, temporalCoverage: p.jahr_bis && p.jahr_bis !== p.jahr_von ? `${p.jahr_von}/${p.jahr_bis}` : p.jahr_von, genre: `${CATS[p.kategorie][lang]} – ${typ}`, locationCreated: { '@type': 'Place', name: p.ort, address: { '@type': 'PostalAddress', addressLocality: p.ort, addressRegion: p.kanton || undefined, addressCountry: 'CH' } }, image: p.bilder.map((b) => (b.startsWith('/') ? abs(b) : b)) }];
@@ -544,11 +556,12 @@ fs.writeFileSync(path.join(OUT, 'admin/config.json'), JSON.stringify({ excel: EX
 fs.writeFileSync(path.join(OUT, 'admin/projekte.json'), JSON.stringify(ALLROWS.filter((r) => !r.versteckt).map((r) => ({ ...r, bilder: undefined, fotos: (projects.find((p) => p.slug === r.slug) || { bilder: [] }).bilder.length }))));
 /* Referenzblatt pro Projekt (DE und EN), gleicher Aufbau für alle Projekte */
 for (const p of projects) for (const lang of LANGS) {
+  setVol(lang);
   const tp = T[lang].projekte, text = p.beschr[lang] || tp.auto({ typ: TYPES[p.projektart][lang], ort: p.ort, kanton: p.kanton, zeit: p.zeit, leist: p.leist[lang].join(', ') });
   await buildRefSheet({ eigen: !!p.beschr[lang], p, lang, outDir: path.join(OUT, 'downloads/referenzen'), root: ROOT, SITE, CATS, TYPES, text });
 }
-for (const lang of LANGS) for (const variant of ['liste', 'portfolio']) await buildProfile({ TEAM, variant, lang, outDir: path.join(OUT, 'downloads'), root: ROOT, SITE, T, CATS, TYPES, projects });
-for (const lang of LANGS) { buildHome(lang); buildLeistungen(lang); buildProjekte(lang); buildWissen(lang); buildTools(lang); buildRegionen(lang); buildUeber(lang); buildKontakt(lang); buildLegal(lang); }
+for (const lang of LANGS) for (const variant of ['liste', 'portfolio']) await (setVol(lang), buildProfile({ TEAM, variant, lang, outDir: path.join(OUT, 'downloads'), root: ROOT, SITE, T, CATS, TYPES, projects }));
+for (const lang of LANGS) { setVol(lang); buildHome(lang); buildLeistungen(lang); buildProjekte(lang); buildWissen(lang); buildTools(lang); buildRegionen(lang); buildUeber(lang); buildKontakt(lang); buildLegal(lang); }
 buildMeta();
 const unpaired = articles.de.filter((a) => !articles.en.some((b) => b.id === a.id)).map((a) => a.id);
 if (unpaired.length) console.warn('Hinweis: keine englische Fassung für', unpaired.join(', '));

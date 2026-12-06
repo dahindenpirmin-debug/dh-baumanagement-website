@@ -405,3 +405,8 @@ html.lb-open { overflow: hidden; }
 .field .hint { display: block; margin-top: 6px; font-size: .85rem; font-weight: 400; color: var(--ink-soft); }
 .pflicht { font-size: .85rem; color: var(--ink-soft); margin: 0 0 4px; }
 .chip { white-space: nowrap; flex: none; }
+
+.diskret { margin-top: 18px; }
+
+/* Titel der Startseite: keine Trennung mitten im Wort */
+.hero h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: normal; }

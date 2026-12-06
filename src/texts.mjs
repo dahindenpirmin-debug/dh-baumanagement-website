@@ -62,15 +62,15 @@ export const T = {
       ['Wir sind ehrlich und transparent', 'Wir informieren offen über Kosten, Termine und Risiken, auch wenn es unbequem ist. So können Sie rechtzeitig entscheiden.'],
       ['Wir halten, was wir versprechen', 'Verlässlichkeit ist die Basis jeder Zusammenarbeit. Zusagen zu Terminen und Kosten nehmen wir ernst und stehen dafür ein.'],
     ] },
-    ueber: { title: 'Über uns: Team und Werte der DH Baumanagement AG', desc: 'Team und Werte der DH Baumanagement AG in Grosswangen: Martin Dahinden, Inhaber und Projektleiter, Manuel Unternährer, Junior Bauleiter, und Pirmin Dahinden, Finanzen und Administration.', h1: 'Über uns', lead: 'Ein kleines Team, das Ihr Projekt persönlich kennt. Bei uns sprechen Sie mit den Menschen, die Ihr Bauvorhaben tatsächlich führen.', teamH: 'Unser Team', teamP: 'Wir bleiben bewusst überschaubar. So wissen wir bei jedem Projekt, worum es geht, und Sie haben einen festen Ansprechpartner.', link: 'Unser Team kennenlernen' },
+    ueber: { title: 'Über uns: Team und Werte der DH Baumanagement AG', desc: 'Team und Werte der DH Baumanagement AG in Grosswangen: Martin Dahinden, Inhaber und Projektleiter, Manuel Unternährer, Junior Bauleiter, und Pirmin Dahinden, Finanzen und Administration.', h1: 'Über uns', lead: 'Ein kleines Team, das Ihr Projekt persönlich kennt. Bei uns sprechen Sie mit den Menschen, die Ihr Bauvorhaben tatsächlich führen.', teamH: 'Unser Team', teamP: 'Die DH Baumanagement AG wurde 2020 gegründet. Wir bleiben bewusst überschaubar. So wissen wir bei jedem Projekt, worum es geht, und Sie haben einen festen Ansprechpartner.', link: 'Unser Team kennenlernen' },
     skip: 'Zum Inhalt springen', menu: 'Menü',
     home: {
       title: 'Baumanagement Zürich & Zentralschweiz',
       desc: 'Projektleitung, Baumanagement und Bauherrenvertretung für Wohn-, Gewerbe- und Industriebauten in Zürich, der Zentralschweiz und der ganzen Deutschschweiz.',
-      h1: 'Ihr persönlicher Gesamtdienstleistungsanbieter',
+      h1: 'Baumanagement und Bauherrenvertretung für Gewerbe, Industrie und hochwertigen Wohnbau',
       lead: 'Wir unterstützen Sie bei der Entwicklung, Realisierung und Modernisierung Ihres Bauvorhabens – und begleiten Sie von Anfang bis Schluss. Ein Ansprechpartner, klare Kosten, verlässliche Termine.',
       cta1: 'Projekt besprechen', cta2: 'Referenzen ansehen',
-      facts: [['15+', 'Jahre Erfahrung in Bau und Immobilien'], ['2', 'Schwerpunkte: Gewerbe & Industrie sowie hochwertiger Wohnbau'], ['1', 'Ansprechpartner von der Idee bis zur Übergabe']],
+      facts: [['15+', 'Jahre Bauerfahrung von Martin Dahinden – DH Baumanagement AG seit 2020'], ['2', 'Schwerpunkte: Gewerbe & Industrie sowie hochwertiger Wohnbau'], ['1', 'Ansprechpartner von der Idee bis zur Übergabe']],
       servicesH: 'Unsere Kompetenz: Gesamtdienstleistung',
       projectsH: 'Ausgewählte Projekte', projectsNow: 'Aktuelle Projekte', projectsAll: 'Alle Projekte',
       aboutH: 'Über uns', quote: '«Ihr Projekt ist meine Leidenschaft – Bauen ist meine Passion.»',
@@ -81,7 +81,7 @@ export const T = {
     },
     strengths: [
       ['Alles aus einer Hand', 'Sie haben über den ganzen Lebenszyklus Ihrer Liegenschaft einen einzigen Ansprechpartner. Wir koordinieren im Hintergrund Planer, Behörden und Unternehmer – und steuern Kosten, Termine und Qualität in Ihrem Auftrag, mit offenem Reporting.'],
-      ['Erfahren', 'Wir bieten nur an, was zu unseren Kernkompetenzen gehört. Handwerkliche Herkunft verbunden mit Know-how in Entwicklung, Planung und Realisierung – gestützt auf über 15 Jahre Erfahrung in Bau und Immobilien.'],
+      ['Erfahren', 'Wir bieten nur an, was zu unseren Kernkompetenzen gehört. Handwerkliche Herkunft verbunden mit Know-how in Entwicklung, Planung und Realisierung – gestützt auf über 15 Jahre Bauerfahrung von Martin Dahinden.'],
       ['Klare Werte', 'Professionell, partnerschaftlich, ehrlich und verlässlich: Wir bauen so, als wäre es unser eigenes Projekt.', '/ueber-uns/#werte'],
     ],
     services: [
@@ -90,6 +90,7 @@ export const T = {
       { id: 'nachbetreuung', k: 'Garantiezeit begleiten und den Wert der Liegenschaft erhalten.', icon: 'nachbetreuung', t: 'Nachbetreuung', p: 'Mit der Schlüsselübergabe hört unsere Arbeit nicht auf. Wir begleiten die Garantiezeit und sorgen dafür, dass der Wert der Liegenschaft erhalten bleibt.', li: ['Garantie- und Mängelmanagement', 'Unterhalts- und Erneuerungsplanung', 'Begleitung von Mieterausbauten', 'Beratung bei Schäden und Versicherungsfällen'] },
       { id: 'vermarktung', k: 'Positionierung, Unterlagen und Übergabe an Käufer oder Mieter.', icon: 'vermarktung', t: 'Vermarktung & Verkauf', p: 'Auf Wunsch übernehmen wir auch die Vermarktung: von der Positionierung über Unterlagen bis zur Übergabe an Käuferschaft oder Mieter.', li: ['Positionierung und Preisfindung', 'Verkaufs- und Vermietungsunterlagen', 'Käufer- und Mieterbetreuung', 'Koordination von Käuferwünschen im Bau'] },
     ],
+    rolle: { h: 'So arbeiten wir mit Bauherrschaft, Architekten und Unternehmern', p: ['Wir arbeiten in der Regel als Treuhänder der Bauherrschaft: Die Werkverträge mit den Unternehmern werden im Namen und auf Rechnung der Bauherrschaft abgeschlossen. Wir treten nicht als General- oder Totalunternehmer auf.', 'Mit Architektur- und Planungsbüros arbeiten wir partnerschaftlich zusammen. Baumanagement heisst bei uns: Kostenplanung, Ausschreibung und Vergabe, Bauleitung, Abnahme und Schlussabrechnung.'], l1: 'Was macht ein Baumanagement?', l2: 'Bauherrenvertretung: wann sie sich lohnt', diskret: 'Auf Wunsch behandeln wir Ihr Projekt vertraulich und veröffentlichen keine Bilder.' },
     segments: {
       h: 'Für wen wir bauen',
       items: [
@@ -121,15 +122,15 @@ export const T = {
       ['We are honest and transparent', 'We report openly on cost, schedule and risk, even when it is uncomfortable. That allows you to decide in good time.'],
       ['We keep our promises', 'Reliability is the basis of any collaboration. We take commitments on schedule and cost seriously and stand by them.'],
     ] },
-    ueber: { title: 'About us: team and values of DH Baumanagement AG', desc: 'Team and values of DH Baumanagement AG in Grosswangen: Martin Dahinden, owner and project manager, Manuel Unternährer, junior site manager, and Pirmin Dahinden, finance and administration.', h1: 'About us', lead: 'A small team that knows your project personally. With us you talk to the people who actually run your construction project.', teamH: 'Our team', teamP: 'We deliberately stay a manageable size. That way we know what every project is about, and you have one fixed contact.', link: 'Meet our team' },
+    ueber: { title: 'About us: team and values of DH Baumanagement AG', desc: 'Team and values of DH Baumanagement AG in Grosswangen: Martin Dahinden, owner and project manager, Manuel Unternährer, junior site manager, and Pirmin Dahinden, finance and administration.', h1: 'About us', lead: 'A small team that knows your project personally. With us you talk to the people who actually run your construction project.', teamH: 'Our team', teamP: 'DH Baumanagement AG was founded in 2020. We deliberately stay a manageable size. That way we know what every project is about, and you have one fixed contact.', link: 'Meet our team' },
     skip: 'Skip to content', menu: 'Menu',
     home: {
       title: 'Construction management Zurich & Lucerne',
       desc: 'DH Baumanagement AG, Grosswangen (Lucerne): project management, construction management and owner’s representation for residential, commercial and industrial buildings and long-term site developments.',
-      h1: 'Your personal full-service provider',
+      h1: 'Construction management for commercial, industrial and high-end residential projects',
       lead: 'We support you in developing, building and modernising your property – from the first idea to handover. One point of contact, transparent costs, reliable schedules.',
       cta1: 'Discuss your project', cta2: 'View references',
-      facts: [['15+', 'years of experience in construction and real estate'], ['2', 'focus areas: commercial & industrial and high-end residential'], ['1', 'point of contact from idea to handover']],
+      facts: [['15+', 'years of construction experience of Martin Dahinden – DH Baumanagement AG since 2020'], ['2', 'focus areas: commercial & industrial and high-end residential'], ['1', 'point of contact from idea to handover']],
       servicesH: 'Our expertise: full-service delivery',
       projectsH: 'Selected projects', projectsNow: 'Current projects', projectsAll: 'All projects',
       aboutH: 'About us', quote: '“Your project is my passion – building is my calling.”',
@@ -149,6 +150,7 @@ export const T = {
       { id: 'nachbetreuung', k: 'Manage the warranty period and preserve the property’s value.', icon: 'nachbetreuung', t: 'Aftercare', p: 'Our work does not end with the handover of keys. We manage the warranty period and help preserve the value of your property.', li: ['Warranty and defects management', 'Maintenance and renewal planning', 'Support for tenant fit-outs', 'Advice on damage and insurance claims'] },
       { id: 'vermarktung', k: 'Positioning, documentation and handover to buyers or tenants.', icon: 'vermarktung', t: 'Marketing & sales', p: 'On request we also handle marketing: from positioning and documentation to handover to buyers or tenants.', li: ['Positioning and pricing', 'Sales and letting documentation', 'Buyer and tenant support', 'Coordination of buyer options during construction'] },
     ],
+    rolle: { h: 'How we work with owners, architects and contractors', p: ['As a rule we act as the owner’s trustee: contracts with the trade contractors are concluded in the name and for the account of the owner. We do not act as general or total contractor.', 'We work in partnership with architects and design firms. For us, construction management means cost planning, tendering and award, site management, acceptance and final account.'], l1: 'What does construction management do?', l2: 'Owner’s representative: when it pays off', diskret: 'On request we treat your project as confidential and publish no images.' },
     segments: {
       h: 'Who we build for',
       items: [

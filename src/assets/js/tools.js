@@ -19,14 +19,14 @@
   var n0 = function (v) { return Math.round(v).toLocaleString('de-CH'); };
   var report = null; // { inputs: [[k,v]], head: [k,v], rows: [[k,v]], phases: [[name, months]], note }
 
-  // Beträge kompakt: ab 1 Mio. in MCHF, darunter in TCHF – passt auf eine Zeile
-  function dec(v) { return v >= 100 ? 0 : v >= 10 ? 1 : 2; }
+  // Beträge lesbar: ab 1 Mio. «CHF 5.0 – 6.8 Mio.», darunter gerundet auf 10’000 «CHF 410’000»
+  function dec(v) { return v >= 100 ? 0 : 1; }
   function money(lo, hi) {
     if (hi == null) hi = lo;
     var one = lo === hi;
-    if (hi >= 1e6) { var d = dec(hi / 1e6), mf = function (v) { return d ? (v / 1e6).toFixed(d) : n0(v / 1e6); }; return 'MCHF ' + mf(lo) + (one ? '' : ' – ' + mf(hi)); }
-    var r = function (v) { return n0(Math.round(v / 1e4) * 10); };
-    return 'TCHF ' + r(lo) + (one ? '' : ' – ' + r(hi));
+    if (hi >= 1e6) { var d = dec(hi / 1e6), mf = function (v) { return d ? (v / 1e6).toFixed(d) : n0(v / 1e6); }; return 'CHF ' + mf(lo) + (one ? '' : ' – ' + mf(hi)) + (lang === 'de' ? ' Mio.' : ' million'); }
+    var r = function (v) { return n0(Math.round(v / 1e4) * 1e4); };
+    return 'CHF ' + r(lo) + (one ? '' : ' – ' + r(hi));
   }
   var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
 
