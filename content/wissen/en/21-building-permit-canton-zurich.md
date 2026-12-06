@@ -37,7 +37,7 @@ In most cantons neighbours object during public notice. Zurich has a two-stage s
 | Request delivery of the building decision | 20 days from public notice | neighbours and other affected parties |
 | Appeal to the Building Appeals Court | 30 days from delivery of the decision | those who requested delivery, and the owner |
 
-For owners this has a practical consequence: after the 20 days they know whether anyone is entitled to appeal at all. If nobody requested delivery, the risk of a neighbour’s appeal falls away.
+For owners this has a practical consequence: after the 20 days they know whether anyone is entitled to appeal at all. If nobody requested delivery, the risk of a neighbour’s appeal falls away as a rule.
 
 ## Which procedure applies?
 

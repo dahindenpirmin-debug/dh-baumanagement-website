@@ -178,6 +178,7 @@ ${lds.map((l) => `<script type="application/ld+json">${JSON.stringify(l).replace
 <header class="site-header">
   <div class="wrap bar">
     <a class="logo" href="${u(lang, '/')}" aria-label="${SITE.name} – Home">${exists('src/images/logo-quer-hell.svg') ? `<img src="/images/logo-quer-hell.svg" alt="${SITE.name}" width="252" height="46">` : `<img src="${img(LOGO, 400, 0)}" alt="${SITE.name}" width="200" height="56">`}</a>
+    <a class="callbtn" href="tel:${SITE.phoneIntl}" aria-label="${lang === 'de' ? 'Anrufen' : 'Call'} ${SITE.phone}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
     <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="${t.menu}"><span></span><span></span><span></span></button>
     <nav id="nav" aria-label="Hauptnavigation">
       <ul>${nav.map(([k, p]) => `<li><a href="${u(lang, p)}"${active === k ? ' aria-current="page"' : ''}>${t.nav[k]}</a></li>`).join('')}
@@ -207,11 +208,11 @@ const seoDesc = (d) => { d = String(d || '').replace(/\s+/g, ' ').trim(); if (d.
 const regUrl = (r, lang) => u(lang, `/regionen/${r.slug[lang]}/`);
 const regRefs = (r) => projects.filter((p) => r.kantone.includes(p.kanton));
 const regBlock = (lang) => `<aside class="region-hint"><strong>${RT[lang].block}</strong><p>${RT[lang].blockText} ${REGIONEN.map((r) => `<a href="${regUrl(r, lang)}">${r.name[lang]}</a>`).join(' · ')}</p></aside>`;
-const cta = (lang) => `<section class="cta"><div class="wrap"><h2>${T[lang].cta.h}</h2><p>${T[lang].cta.p}</p><p><a class="btn" href="${u(lang, '/kontakt/')}">${T[lang].cta.b}</a> <a class="btn ghost" href="tel:${SITE.phoneIntl}">${SITE.phone}</a></p></div></section>`;
+const cta = (lang, h, p) => `<section class="cta"><div class="wrap"><h2>${h || T[lang].cta.h}</h2><p>${p || T[lang].cta.p}</p><p><a class="btn" href="${u(lang, '/kontakt/')}">${T[lang].cta.b}</a> <a class="btn ghost" href="tel:${SITE.phoneIntl}">${SITE.phone}</a></p></div></section>`;
 const grafik = (name, lang, alt) => (exists(`src/images/grafiken/${name}-${lang}.svg`) ? `<div class="grafik"><img src="/images/grafiken/${name}-${lang}.svg" alt="${alt}" loading="lazy" width="1200" height="${name === 'leistungen' ? 430 : 330}"></div>` : '');
 const profileUrl = (lang, v) => '/downloads/' + profileFile(lang, v);
 const anyVol = () => projects.some((p) => p.vol);
-const profileBox = (lang) => `<section class="alt"><div class="wrap download"><div><h2>${T[lang].profil.h}</h2><p>${T[lang].profil.p}</p></div><div class="btns"><a class="btn" href="${profileUrl(lang)}" download>${T[lang].profil.b1}</a><a class="btn ghost" href="${profileUrl(lang, 'portfolio')}" download>${T[lang].profil.b2}</a></div></div></section>`;
+const profileBox = (lang) => `<section class="alt"><div class="wrap download"><div><h2>${T[lang].profil.h}</h2><p>${T[lang].profil.p}</p></div><div class="btns"><a class="btn ghost" href="${profileUrl(lang)}" download>${T[lang].profil.b1}</a><a class="btn ghost" href="${profileUrl(lang, 'portfolio')}" download>${T[lang].profil.b2}</a></div></div></section>`;
 const pageHead = (h1, lead, crumbs) => `<section class="page-head"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
 
 /* ---------- Bausteine ---------- */
@@ -335,7 +336,7 @@ ${cta(lang)}`;
 </div></section>
 ${p.bilder.length ? `<section class="alt"><div class="wrap gallery">${p.bilder.map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 1}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div></section>` : ''}
 ${more.length ? `<section><div class="wrap"><div class="h-row"><h2>${lang === 'de' ? 'Weitere' : 'More'} ${CATS[p.kategorie][lang]}</h2><a href="${paths[lang]}">${tp.back} →</a></div><div class="grid3">${more.map((x) => projectCard(x, lang, 'typ')).join('')}</div></div></section>` : ''}
-${cta(lang)}`;
+${cta(lang, lang === 'de' ? 'Planen Sie ein ähnliches Vorhaben?' : 'Planning something similar?', lang === 'de' ? 'Wir zeigen Ihnen, wie wir vorgehen würden. Das erste Gespräch kostet nichts.' : 'We will show you how we would approach it. The first conversation is free of charge.')}`;
     const pld = [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.t[lang], description: text, url: abs(pp[lang]), creator: { '@id': SITE.domain + '/#organisation' }, temporalCoverage: p.jahr_bis && p.jahr_bis !== p.jahr_von ? `${p.jahr_von}/${p.jahr_bis}` : p.jahr_von, genre: `${CATS[p.kategorie][lang]} – ${typ}`, locationCreated: { '@type': 'Place', name: p.ort, address: { '@type': 'PostalAddress', addressLocality: p.ort, addressRegion: p.kanton || undefined, addressCountry: 'CH' } }, image: p.bilder.map((b) => (b.startsWith('/') ? abs(b) : b)) }];
     write(pp[lang], layout({ lang, title: `${p.t[lang]}, ${p.ort}`, desc: text.slice(0, 158), paths: pp, body: pbody, ld: pld, active: 'projekte', crumbs: cr, ogImage: p.bilder[0] ? img(p.bilder[0], 1200, 630) : undefined }));
   }
@@ -425,10 +426,10 @@ function buildUeber(lang) {
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.ueber, paths[lang]]];
   const body = `${pageHead(k.h1, k.lead, crumbs)}
 <section><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamCards(lang)}</div></section>
-<section class="alt" id="werte"><div class="wrap"><h2>${t.werte.h}</h2><p class="lead">${t.werte.lead}</p>
-<div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body"><h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
 <section class="about"><div class="wrap split"><img src="${img(PORTRAIT, 600, 720)}" alt="Martin Dahinden, ${TEAM[0].rolle[lang]}" loading="lazy" width="600" height="720">
   <div><h2>Martin Dahinden</h2><p class="tag">${TEAM[0].rolle[lang]}</p><p class="quote">${h.quote}</p><p>${h.about}</p><p class="btns"><a class="btn" href="${u(lang, '/kontakt/')}">${t.nav.kontakt}</a><a class="btn ghost" href="tel:${SITE.phoneIntl}">${SITE.phone}</a></p></div></div></section>
+<section class="alt" id="werte"><div class="wrap"><h2>${t.werte.h}</h2><p class="lead">${t.werte.lead}</p>
+<div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body"><h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
 ${profileBox(lang)}
 ${cta(lang)}`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: k.title, url: abs(paths[lang]), about: { '@id': SITE.domain + '/#organisation' } },
@@ -449,8 +450,9 @@ function buildKontakt(lang) {
     <label class="field"><span>${f.firma}</span><input name="firma" autocomplete="organization"></label>
     <label class="field"><span>${f.email} *</span><input type="email" name="email" required autocomplete="email"></label>
     <label class="field"><span>${f.tel}</span><input type="tel" name="telefon" autocomplete="tel"></label>
-    <label class="field"><span>${f.art}</span><select name="vorhaben">${f.arts.map((a) => `<option>${a}</option>`).join('')}</select></label>
-    <label class="field"><span>${f.msg} *</span><textarea name="nachricht" rows="7" required></textarea></label>
+    <label class="field"><span>${f.art}</span><select name="vorhaben"><option value="">${f.waehlen}</option>${f.arts.map((a) => `<option>${a}</option>`).join('')}</select></label>
+    <label class="field"><span>${f.msg} *</span><textarea name="nachricht" rows="7" required></textarea><small class="hint">${f.hint}</small></label>
+    <p class="pflicht">${f.pflicht}</p>
     <p class="disclaimer">${f.privacy} <a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a></p>
     <button class="btn" type="submit">${f.send}</button>
     <p class="contact-msg" role="alert" hidden></p>
@@ -460,7 +462,7 @@ function buildKontakt(lang) {
   <img class="round" src="${img(PORTRAIT, 480, 480)}" alt="Martin Dahinden" loading="lazy" width="240" height="240"><p><strong>Martin Dahinden</strong><br>${lang === 'de' ? 'Inhaber und Projektleiter' : 'Owner and project manager'}</p></div>
 </div></section>`;
   write(paths[lang], layout({ lang, title: k.title, desc: k.desc, paths, body, active: 'kontakt', crumbs, ld: [{ '@context': 'https://schema.org', '@type': 'ContactPage', url: abs(paths[lang]) }] }));
-  write(thanks[lang], layout({ lang, title: k.thanksH, desc: k.thanks, paths: thanks, noindex: true, body: `${pageHead(k.thanksH, k.thanks)}<section><div class="wrap"><a class="btn" href="${u(lang, '/')}">${t.nf.b}</a></div></section>` }));
+  write(thanks[lang], layout({ lang, title: k.thanksH, desc: k.thanks, paths: thanks, noindex: true, body: `${pageHead(k.thanksH, k.thanks)}<section><div class="wrap narrow"><p class="lead">${k.eilt} <a href="tel:${SITE.phoneIntl}"><strong>${SITE.phone}</strong></a></p><h2>${k.weiter}</h2><p class="btns"><a class="btn" href="${u(lang, '/projekte/')}">${k.refs}</a> <a class="btn ghost" href="${profileUrl(lang)}" download>${k.profil}</a> <a class="btn ghost" href="${u(lang, '/tools/')}">${k.rechner}</a></p></div></section>` }));
 }
 
 function buildLegal(lang) {

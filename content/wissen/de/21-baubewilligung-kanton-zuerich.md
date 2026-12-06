@@ -37,7 +37,7 @@ In den meisten Kantonen erheben Nachbarn während der Auflage Einsprache. Züric
 | Zustellung des baurechtlichen Entscheids verlangen | 20 Tage seit der öffentlichen Bekanntmachung | Nachbarn und andere Betroffene |
 | Rekurs beim Baurekursgericht | 30 Tage seit Zustellung des Entscheids | wer die Zustellung verlangt hat, und die Bauherrschaft selbst |
 
-Für Bauherrschaften hat das eine praktische Folge: Nach Ablauf der 20 Tage wissen sie, ob überhaupt jemand rekursberechtigt ist. Hat niemand die Zustellung verlangt, entfällt das Risiko eines Nachbarrekurses.
+Für Bauherrschaften hat das eine praktische Folge: Nach Ablauf der 20 Tage wissen sie, ob überhaupt jemand rekursberechtigt ist. Hat niemand die Zustellung verlangt, entfällt das Risiko eines Nachbarrekurses in aller Regel.
 
 ## Welches Verfahren gilt?
 

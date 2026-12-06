@@ -14,11 +14,15 @@
     var pins = [].slice.call(document.querySelectorAll('.refmap .pin')), sel = null, count = $('p-count'), empty = $('p-empty');
     var q = new URLSearchParams(location.search);
     if (q.get('kategorie')) f.cat.value = q.get('kategorie');
-    if (q.get('art')) f.type.value = q.get('art');
+    // ?art=sanierung,umbau: mehrere Projektarten aus einem Link (gilt, bis im Filter eine Projektart gewählt oder zurückgesetzt wird)
+    var arts = (q.get('art') || '').split(',').filter(Boolean);
+    if (arts.length === 1) { f.type.value = arts[0]; arts = []; }
+    f.type.addEventListener('change', function () { arts = []; });
     if (q.get('kanton')) f.kt.value = q.get('kanton').toUpperCase();
     var match = function (d, pin) {
       if (f.cat.value && d.cat !== f.cat.value) return false;
       if (f.type.value && d.type !== f.type.value) return false;
+      if (arts.length && arts.indexOf(d.type) < 0) return false;
       if (f.kt.value && d.kt !== f.kt.value) return false;
       if (f.von.value && +d.bis < +f.von.value) return false;
       if (f.bis.value && +d.von > +f.bis.value) return false;
@@ -94,7 +98,7 @@
       p.addEventListener('click', go);
       p.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
     });
-    $('f-reset').addEventListener('click', function () { Object.keys(f).forEach(function (k) { f[k].value = ''; }); sel = null; apply(); zoomKt(); });
+    $('f-reset').addEventListener('click', function () { Object.keys(f).forEach(function (k) { f[k].value = ''; }); arts = []; sel = null; apply(); zoomKt(); });
     document.querySelectorAll('[data-view]').forEach(function (b) {
       b.addEventListener('click', function () {
         var t = b.dataset.view === 'table';
@@ -134,7 +138,7 @@
       if (el.required && !v) return mark(el, TX.req);
       if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)) return mark(el, TX.mail);
       if (n === 'telefon' && v && (v.replace(/[^\d]/g, '').length < 9 || /[^\d\s+()\/.-]/.test(v))) return mark(el, TX.tel);
-      if (n === 'nachricht' && el.required && v.length < 20) return mark(el, TX.msg);
+      if (n === 'nachricht' && el.required && v.length < 3) return mark(el, TX.req);
       if (n === 'pruefung' && parseInt(v, 10) !== a + b) return mark(el, TX.sum);
       return mark(el, '');
     };

@@ -4,7 +4,7 @@ title: "The Swiss SIA project phases explained: from idea to operation"
 description: "The six phases under SIA 112 with their sub-phases, deliverables and owner decisions – including typical cost accuracy per phase."
 category: "Fundamentals"
 date: "2026-11-25"
-summary: "Swiss standard SIA 112 divides every construction project into six phases: strategic planning, preliminary studies, design, tendering, construction and operation. Each sub-phase ends with a decision by the owner. Knowing these milestones tells you what cost accuracy to expect at which point and when changes are still cheap."
+summary: "Swiss standard SIA 112 divides construction projects into six phases: strategic planning, preliminary studies, design, tendering, construction and operation. Each sub-phase ends with a decision by the owner. Knowing these milestones tells you what cost accuracy to expect at which point and when changes are still cheap."
 faq:
   - q: "In which phase is the building permit obtained?"
     a: "In sub-phase 33 (permit procedure), after the detailed design (Bauprojekt). The application is based on the detailed design or a dedicated permit set."

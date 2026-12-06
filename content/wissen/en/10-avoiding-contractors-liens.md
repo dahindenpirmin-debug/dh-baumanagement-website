@@ -52,4 +52,4 @@ React immediately: procedural deadlines are short. Check whether the four-month 
 
 ## Our contribution
 
-As construction managers we release payments strictly by progress, require subcontractor payment confirmations under general contractor models and monitor deadlines until final payment. That keeps the land register clean.
+As construction managers we release payments strictly by progress, require subcontractor payment confirmations under general contractor models and monitor deadlines until final payment. This substantially reduces the risk of a lien.

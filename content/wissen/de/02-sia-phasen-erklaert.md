@@ -4,7 +4,7 @@ title: "Die SIA-Phasen einfach erklärt: von der Idee bis zum Betrieb"
 description: "Die sechs Phasen nach SIA 112 mit ihren Teilphasen, Ergebnissen und Entscheiden der Bauherrschaft – inklusive Kostengenauigkeit pro Phase."
 category: "Grundlagen"
 date: "2026-11-25"
-summary: "Die SIA-Ordnung 112 gliedert jedes Bauprojekt in sechs Phasen: Strategische Planung, Vorstudien, Projektierung, Ausschreibung, Realisierung und Bewirtschaftung. Am Ende jeder Teilphase steht ein Entscheid der Bauherrschaft. Wer diese Meilensteine kennt, weiss, wann welche Kostengenauigkeit erwartet werden darf und wann Änderungen noch günstig sind."
+summary: "Die Norm SIA 112 (Modell Bauplanung) gliedert Bauprojekte in sechs Phasen: Strategische Planung, Vorstudien, Projektierung, Ausschreibung, Realisierung und Bewirtschaftung. Am Ende jeder Teilphase steht ein Entscheid der Bauherrschaft. Wer diese Meilensteine kennt, weiss, wann welche Kostengenauigkeit erwartet werden darf und wann Änderungen noch günstig sind."
 faq:
   - q: "In welcher Phase wird die Baubewilligung eingeholt?"
     a: "In der Teilphase 33 (Bewilligungsverfahren), nach dem Bauprojekt. Das Baugesuch basiert auf dem Bauprojekt bzw. einem Auflageprojekt."

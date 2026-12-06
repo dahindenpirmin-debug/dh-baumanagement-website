@@ -52,4 +52,4 @@ Reagieren Sie sofort: Die Fristen im Verfahren sind kurz. Prüfen Sie, ob die Vi
 
 ## Unser Beitrag
 
-Im Baumanagement führen wir Zahlungsfreigaben streng nach Baufortschritt, verlangen bei GU-Modellen Zahlungsbestätigungen der Subunternehmer und überwachen die Fristen bis zur Schlusszahlung. So bleibt das Grundbuch sauber.
+Im Baumanagement führen wir Zahlungsfreigaben streng nach Baufortschritt, verlangen bei GU-Modellen Zahlungsbestätigungen der Subunternehmer und überwachen die Fristen bis zur Schlusszahlung. So senken wir das Risiko eines Pfandrechts deutlich.
