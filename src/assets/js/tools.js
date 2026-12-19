@@ -134,50 +134,59 @@
       im.onerror = function () { ok(null); }; im.src = '/images/logo.png';
     }));
   }
+  var fontP; // CI-Schrift Avenir fürs PDF (lokal unter /assets/fonts/pdf/); fehlt sie, bleibt Helvetica
+  function fonts() {
+    return fontP || (fontP = Promise.all(['book', 'heavy', 'black'].map(function (n) {
+      return fetch('/assets/fonts/pdf/avenir-' + n + '.ttf').then(function (r) { if (!r.ok) throw new Error('font'); return r.arrayBuffer(); });
+    })).then(function (bufs) {
+      return bufs.map(function (b) { var u = new Uint8Array(b), str = ''; for (var i = 0; i < u.length; i += 0x8000) str += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(str); });
+    }).catch(function () { return null; }));
+  }
   function makePdf() {
-    return Promise.all([lib(), logo()]).then(function (a) {
-      var doc = new a[0]({ unit: 'mm', format: 'a4' }), lg = a[1], W = 210, M = 18, y;
-      var _text = doc.text.bind(doc); // Standardschrift kennt keine Hochzahlen
-      doc.text = function (t) { var args = [].slice.call(arguments); args[0] = typeof t === 'string' ? t.replace(/²/g, '2').replace(/³/g, '3') : t.map(function (x) { return x.replace(/²/g, '2').replace(/³/g, '3'); }); return _text.apply(null, args); };
+    return Promise.all([lib(), logo(), fonts()]).then(function (a) {
+      var doc = new a[0]({ unit: 'mm', format: 'a4' }), lg = a[1], W = 210, M = 18, y, AV = a[2], FAM = AV ? 'avenir' : 'helvetica';
+      if (AV) { doc.addFileToVFS('av-book.ttf', AV[0]); doc.addFont('av-book.ttf', 'avenir', 'normal'); doc.addFileToVFS('av-heavy.ttf', AV[1]); doc.addFont('av-heavy.ttf', 'avenir', 'bold'); doc.addFileToVFS('av-black.ttf', AV[2]); doc.addFont('av-black.ttf', 'avenirblack', 'normal'); }
+      var _text = doc.text.bind(doc); // Standardschrift kennt keine Hochzahlen (nur ohne Avenir nötig)
+      if (!AV) doc.text = function (t) { var args = [].slice.call(arguments); args[0] = typeof t === 'string' ? t.replace(/²/g, '2').replace(/³/g, '3') : t.map(function (x) { return x.replace(/²/g, '2').replace(/³/g, '3'); }); return _text.apply(null, args); };
       var INK = [14, 47, 71], ACC = [231, 201, 132], GOLD = [138, 109, 36], SOFT = [77, 97, 114], ALT = [245, 243, 238], LINE = [223, 221, 215];
       doc.setFillColor.apply(doc, INK); doc.rect(0, 0, W, 30, 'F');
       doc.setFillColor.apply(doc, ACC); doc.rect(0, 30, W, 1.4, 'F');
       if (lg) { var lh = 21, lw = lh * lg.r; doc.addImage(lg.data, 'PNG', M, 4.5, lw, lh, 'logo', 'FAST'); }
-      else { doc.setTextColor(255, 255, 255); doc.setFont('helvetica', 'bold'); doc.setFontSize(15); doc.text(s.name, M, 18.5); }
-      doc.setTextColor(231, 201, 132); doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5);
+      else { doc.setTextColor(255, 255, 255); doc.setFont(FAM, 'bold'); doc.setFontSize(15); doc.text(s.name, M, 18.5); }
+      doc.setTextColor(231, 201, 132); doc.setFont(FAM, 'normal'); doc.setFontSize(8.5);
       doc.text(s.claim, W - M, 18.5, { align: 'right' });
-      y = 48; doc.setTextColor.apply(doc, INK); doc.setFont('helvetica', 'bold'); doc.setFontSize(20); doc.text(title, M, y);
-      y += 7; doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor.apply(doc, SOFT);
+      y = 48; doc.setTextColor.apply(doc, INK); doc.setFont(AV ? 'avenirblack' : 'helvetica', AV ? 'normal' : 'bold'); doc.setFontSize(20); doc.text(title, M, y);
+      y += 7; doc.setFont(FAM, 'normal'); doc.setFontSize(9); doc.setTextColor.apply(doc, SOFT);
       doc.text(l.stand + ' ' + new Date().toLocaleDateString('de-CH') + ' · ' + s.web, M, y);
-      var h2 = function (t) { y += 13; doc.setFont('helvetica', 'bold'); doc.setFontSize(9); doc.setTextColor.apply(doc, GOLD); doc.text(t.toUpperCase(), M, y, { charSpace: 0.4 }); y += 3; };
+      var h2 = function (t) { y += 13; doc.setFont(FAM, 'bold'); doc.setFontSize(9); doc.setTextColor.apply(doc, GOLD); doc.text(t.toUpperCase(), M, y, { charSpace: 0.4 }); y += 3; };
       var rows = function (list) {
         list.forEach(function (r) {
-          y += 7.5; doc.setFontSize(10.5); doc.setFont('helvetica', 'normal'); doc.setTextColor.apply(doc, SOFT); doc.text(String(r[0]), M, y);
-          doc.setFont('helvetica', 'bold'); doc.setTextColor.apply(doc, INK); doc.text(String(r[1]), W - M, y, { align: 'right' });
+          y += 7.5; doc.setFontSize(10.5); doc.setFont(FAM, 'normal'); doc.setTextColor.apply(doc, SOFT); doc.text(String(r[0]), M, y);
+          doc.setFont(FAM, 'bold'); doc.setTextColor.apply(doc, INK); doc.text(String(r[1]), W - M, y, { align: 'right' });
           doc.setDrawColor.apply(doc, LINE); doc.setLineWidth(0.2); doc.line(M, y + 2.6, W - M, y + 2.6);
         });
       };
       h2(l.eingaben); rows(report.inputs);
       h2(l.res);
-      y += 4; doc.setFillColor.apply(doc, ALT); doc.rect(M, y, W - 2 * M, 26, 'F'); doc.setFillColor.apply(doc, ACC); doc.rect(M, y, 1.4, 26, 'F');
-      doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.setTextColor.apply(doc, SOFT); doc.text(report.head[0], M + 7, y + 9);
-      doc.setFont('helvetica', 'bold'); doc.setFontSize(22); doc.setTextColor.apply(doc, INK); doc.text(report.head[1], M + 7, y + 20);
+      y += 4; doc.setFillColor.apply(doc, ALT); doc.rect(M, y, W - 2 * M, 26, 'F'); doc.setFillColor.apply(doc, ACC); doc.rect(M, y, W - 2 * M, 1.2, 'F');
+      doc.setFont(FAM, 'normal'); doc.setFontSize(10); doc.setTextColor.apply(doc, SOFT); doc.text(report.head[0], M + 7, y + 9);
+      doc.setFont(FAM, 'bold'); doc.setFontSize(22); doc.setTextColor.apply(doc, INK); doc.text(report.head[1], M + 7, y + 20);
       y += 26; rows(report.rows);
       if (report.phases) {
         var total = report.phases.reduce(function (t, p) { return t + p[1]; }, 0), off = 0, x0 = M + 62, bw = W - M - 26 - x0;
         y += 6;
         report.phases.forEach(function (p) {
-          y += 7.5; doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); doc.setTextColor.apply(doc, INK); doc.text(p[0], M, y);
+          y += 7.5; doc.setFont(FAM, 'normal'); doc.setFontSize(9.5); doc.setTextColor.apply(doc, INK); doc.text(p[0], M, y);
           doc.setFillColor.apply(doc, ALT); doc.rect(x0, y - 3.4, bw, 4, 'F');
           doc.setFillColor.apply(doc, ACC); doc.rect(x0 + bw * off / total, y - 3.4, bw * p[1] / total, 4, 'F');
-          doc.setFont('helvetica', 'bold'); doc.text(p[1] + ' ' + mon(p[1]), W - M, y, { align: 'right' }); off += p[1];
+          doc.setFont(FAM, 'bold'); doc.text(p[1] + ' ' + mon(p[1]), W - M, y, { align: 'right' }); off += p[1];
         });
       }
-      y += 12; doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor.apply(doc, SOFT);
+      y += 12; doc.setFont(FAM, 'normal'); doc.setFontSize(8.5); doc.setTextColor.apply(doc, SOFT);
       var note = doc.splitTextToSize((report.note ? report.note + ' ' : '') + l.pdfNote, W - 2 * M); doc.text(note, M, y);
       doc.setDrawColor.apply(doc, ACC); doc.setLineWidth(0.5); doc.line(M, 276, W - M, 276);
-      doc.setFontSize(8.5); doc.setTextColor.apply(doc, INK); doc.setFont('helvetica', 'bold'); doc.text(s.name, M, 282);
-      doc.setFont('helvetica', 'normal'); doc.setTextColor.apply(doc, SOFT);
+      doc.setFontSize(8.5); doc.setTextColor.apply(doc, INK); doc.setFont(FAM, 'bold'); doc.text(s.name, M, 282);
+      doc.setFont(FAM, 'normal'); doc.setTextColor.apply(doc, SOFT);
       doc.text(s.addr + ' · ' + s.phone + ' · ' + s.email + ' · ' + s.web, M, 287);
       return doc;
     });

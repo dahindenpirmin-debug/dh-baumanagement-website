@@ -28,15 +28,17 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
   fs.mkdirSync(outDir, { recursive: true });
   const stream = fs.createWriteStream(path.join(outDir, refFile(p, lang)));
   doc.pipe(stream);
+  // CI-Schrift Avenir (lizenziert): ersetzt die Standardschriften; Titel in Black
+  { const FD = path.join(root, 'src/assets/fonts/pdf'); if (fs.existsSync(path.join(FD, 'avenir-book.ttf'))) { doc.registerFont('Book', path.join(FD, 'avenir-book.ttf')); doc.registerFont('Helvetica-Bold', path.join(FD, 'avenir-heavy.ttf')); doc.registerFont('Helvetica-Oblique', path.join(FD, 'avenir-book-oblique.ttf')); doc.registerFont('Titel', path.join(FD, 'avenir-black.ttf')); const fs0 = doc.fontSize.bind(doc); doc.fontSize = (n) => fs0(n * 0.93); /* Avenir läuft breiter als Helvetica: gleicher Satzspiegel */ } else { doc.registerFont('Titel', 'Helvetica-Bold'); doc.registerFont('Book', 'Helvetica'); } }
   const logo = path.join(root, 'src/images/logo.png');
-  const pic = (buf, px, py, pw, ph) => { doc.save(); doc.rect(px, py, pw, ph).clip(); doc.image(buf, px, py, { cover: [pw, ph], align: 'center', valign: 'center' }); doc.restore(); doc.rect(px, py, pw, ph).lineWidth(0.5).strokeColor(LINE).stroke(); };
+  const pic = (buf, px, py, pw, ph) => { doc.save(); doc.rect(px, py, pw, ph).clip(); doc.image(buf, px, py, { cover: [pw, ph], align: 'center', valign: 'center' }); doc.restore(); };
   const label = (s, lx, ly, lw) => doc.font('Helvetica-Bold').fontSize(8).fillColor(DARKGOLD).text(s.toUpperCase(), lx, ly, { width: lw, characterSpacing: 1 });
 
   /* Titel */
   label(`${x.obj}  ·  ${CATS[p.kategorie][lang]}`, M, 66, CW);
-  doc.font('Helvetica-Bold').fontSize(24).fillColor(INK).text(nb(p.t[lang]), M, 82, { width: CW, lineGap: 1 });
-  doc.rect(M, doc.y + 6, 40, 3).fill(ACC);
-  doc.font('Helvetica').fontSize(11.5).fillColor(SOFT).text(`${p.ort}${p.ktx}  ·  ${p.zeit}${p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? '' : '  ·  ' + nb(TYPES[p.projektart][lang])}`, M, doc.y + 18, { width: CW });
+  doc.font('Titel').fontSize(24).fillColor(INK).text(nb(p.t[lang]), M, 82, { width: CW, lineGap: 1 });
+  doc.rect(M, doc.y + 7, 48, 4).fill(ACC);
+  doc.font('Book').fontSize(11.5).fillColor(SOFT).text(`${p.ort}${p.ktx}  ·  ${p.zeit}${p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? '' : '  ·  ' + nb(TYPES[p.projektart][lang])}`, M, doc.y + 18, { width: CW });
   let y = doc.y + 14;
 
   /* Titelbild */
@@ -51,17 +53,17 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
   label(x.eck, RX + pad, y + pad, RW - 2 * pad);
   let ry = y + pad + 16;
   for (const [k, v] of rows) {
-    doc.font('Helvetica').fontSize(7.5).fillColor(SOFT).text(k.toUpperCase(), RX + pad, ry, { width: RW - 2 * pad, characterSpacing: 0.6 });
+    doc.font('Book').fontSize(7.5).fillColor(SOFT).text(k.toUpperCase(), RX + pad, ry, { width: RW - 2 * pad, characterSpacing: 0.6 });
     doc.font('Helvetica-Bold').fontSize(10.5).fillColor(INK).text(String(v), RX + pad, ry + 11, { width: RW - 2 * pad });
     ry = doc.y + 9;
   }
 
   /* Beschrieb, Leistungen, Kennzahlen links */
-  const bullets = (list) => { for (const li of list) { const by = doc.y; doc.rect(M + 2, by + 4.5, 4, 4).fill(ACC); doc.font('Helvetica').fontSize(10.5).fillColor(INK).text(nb(li), M + 14, by, { width: LW - 14, lineGap: 2 }); doc.y += 3; } };
+  const bullets = (list) => { for (const li of list) { const by = doc.y; doc.rect(M + 2, by + 4.5, 4, 4).fill(ACC); doc.font('Book').fontSize(10.5).fillColor(INK).text(nb(li), M + 14, by, { width: LW - 14, lineGap: 2 }); doc.y += 3; } };
   doc.y = y;
   if (eigen) { // eigener Beschrieb; ohne ihn beginnt die Spalte direkt mit den Leistungen (keine Wiederholung der Eckdaten)
     label(x.projekt, M, y, LW); doc.y += 5;
-    for (const para of String(text).split(/\n{2,}|\\n\\n/)) { doc.font('Helvetica').fontSize(10.5).fillColor(INK).text(para.trim(), M, doc.y, { width: LW, lineGap: 3.2 }); doc.y += 7; }
+    for (const para of String(text).split(/\n{2,}|\\n\\n/)) { doc.font('Book').fontSize(10.5).fillColor(INK).text(para.trim(), M, doc.y, { width: LW, lineGap: 3.2 }); doc.y += 7; }
     doc.y += 9;
   }
   label(x.leist, M, doc.y, LW); doc.y += 5; bullets(p.leist[lang]);
@@ -70,17 +72,17 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
   if (p.zitat && p.zitat[lang]) { // Kundenstimme
     doc.y += 14; const qy = doc.y;
     doc.font('Helvetica-Oblique').fontSize(11).fillColor(INK).text('«' + p.zitat[lang] + '»', M + 14, qy + 2, { width: LW - 14, lineGap: 3 });
-    if (p.zitatVon) doc.font('Helvetica').fontSize(9).fillColor(SOFT).text(p.zitatVon, M + 14, doc.y + 5, { width: LW - 14 });
+    if (p.zitatVon) doc.font('Book').fontSize(9).fillColor(SOFT).text(p.zitatVon, M + 14, doc.y + 5, { width: LW - 14 });
     doc.rect(M, qy, 3, doc.y - qy + 2).fill(ACC);
   }
   const endY = Math.max(doc.y, y + boxH);
 
   /* Kontakt: unten auf Seite 1, sonst auf einer neuen Seite */
   const kontakt = (ky) => {
-    doc.rect(M, ky, CW, 78).fill(INK); doc.rect(M, ky, 4, 78).fill(ACC);
+    doc.rect(M, ky, CW, 78).fill(INK);
     doc.font('Helvetica-Bold').fontSize(8).fillColor(ACC).text(x.kontakt.toUpperCase(), M + 22, ky + 15, { characterSpacing: 1 });
     doc.font('Helvetica-Bold').fontSize(12.5).fillColor('#ffffff').text('Martin Dahinden', M + 22, ky + 30);
-    doc.font('Helvetica').fontSize(10).fillColor('#e7eaec').text(`${SITE.phone}  ·  ${SITE.email}  ·  ${SITE.domain.replace('https://', '')}`, M + 22, ky + 49);
+    doc.font('Book').fontSize(10).fillColor('#e7eaec').text(`${SITE.phone}  ·  ${SITE.email}  ·  ${SITE.domain.replace('https://', '')}`, M + 22, ky + 49);
     if (fs.existsSync(logo)) doc.image(logo, W - M - 92, ky + 14, { fit: [74, 50], align: 'right' });
   };
   const KY = H - 70 - 78 - 6;
@@ -90,8 +92,8 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
   const more = imgs.slice(1);
   if (more.length) {
     doc.addPage();
-    doc.font('Helvetica-Bold').fontSize(18).fillColor(INK).text(x.bilder, M, 70); doc.rect(M, doc.y + 5, 40, 3).fill(ACC);
-    doc.font('Helvetica').fontSize(10).fillColor(SOFT).text(`${nb(p.t[lang])}, ${p.ort}`, M, doc.y + 16, { width: CW });
+    doc.font('Titel').fontSize(18).fillColor(INK).text(x.bilder, M, 70); doc.rect(M, doc.y + 7, 48, 4).fill(ACC);
+    doc.font('Book').fontSize(10).fillColor(SOFT).text(`${nb(p.t[lang])}, ${p.ort}`, M, doc.y + 16, { width: CW });
     const gy = doc.y + 14, gap = 12, cols = more.length === 1 ? 1 : 2, rowsN = Math.ceil(more.length / cols), cw = (CW - gap * (cols - 1)) / cols;
     const availH = (endY + 18 <= KY ? H - 70 : KY - 14) - gy, ih = Math.min(cols === 1 ? 330 : 200, (availH - gap * (rowsN - 1)) / rowsN);
     more.forEach((b, i) => { const last = i === more.length - 1 && more.length % cols === 1 && cols === 2; pic(b, M + (i % cols) * (cw + gap), gy + Math.floor(i / cols) * (ih + gap), last ? CW : cw, ih); });
@@ -104,8 +106,8 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
     doc.switchToPage(i);
     doc.rect(0, 0, W, 42).fill(INK); doc.rect(0, 42, W, 2).fill(ACC);
     doc.font('Helvetica-Bold').fontSize(10).fillColor(ACC).text(SITE.name, M, 16, { lineBreak: false });
-    doc.font('Helvetica').fontSize(8.5).fillColor(ACC).text(x.head, W - M - 200, 17, { width: 200, align: 'right', lineBreak: false });
-    doc.font('Helvetica').fontSize(8).fillColor(SOFT).text(`${SITE.name} · ${SITE.street} · ${SITE.zip} ${SITE.city} · ${x.stand} ${date}`, M, H - 40, { lineBreak: false });
+    doc.font('Book').fontSize(8.5).fillColor(ACC).text(x.head, W - M - 200, 17, { width: 200, align: 'right', lineBreak: false });
+    doc.font('Book').fontSize(8).fillColor(SOFT).text(`${SITE.name} · ${SITE.street} · ${SITE.zip} ${SITE.city} · ${x.stand} ${date}`, M, H - 40, { lineBreak: false });
     doc.text(`${x.page} ${i + 1} / ${range.count}`, W - M - 100, H - 40, { width: 100, align: 'right', lineBreak: false });
   }
   doc.end();

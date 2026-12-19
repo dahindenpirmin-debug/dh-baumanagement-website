@@ -715,3 +715,5 @@ input:not([type=checkbox]):not([type=radio]), select { min-height: 48px; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .hero :focus-visible, .page-head:not(.hell) :focus-visible, .cta :focus-visible, .site-footer :focus-visible, .facts :focus-visible { outline-color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+/* Hinweisboxen wie Eckdaten und Resultat: Goldlinie oben statt seitlich */
+.brief, .tool-hint, .diskret-box { border-left: 0; border-top: 3px solid var(--accent); }
