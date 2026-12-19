@@ -189,10 +189,10 @@ ${lds.map((l) => `<script type="application/ld+json">${JSON.stringify(l).replace
 <a class="skip" href="#inhalt">${t.skip}</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href="${u(lang, '/')}" aria-label="${SITE.name} – Home">${exists('src/images/logo-quer-hell.svg') ? `<img src="/images/logo-quer-hell.svg" alt="${SITE.name}" width="252" height="46">` : `<img src="${img(LOGO, 400, 0)}" alt="${SITE.name}" width="200" height="56">`}</a>
+    <a class="logo" href="${u(lang, '/')}" aria-label="${SITE.name} – Home">${exists('src/images/logo-quer-hell.svg') ? `<img src="/images/logo-quer-hell.svg" alt="${SITE.name}" width="316" height="46">` : `<img src="${img(LOGO, 400, 0)}" alt="${SITE.name}" width="200" height="56">`}</a>
     <a class="callbtn" href="tel:${SITE.phoneIntl}" aria-label="${lang === 'de' ? 'Anrufen' : 'Call'} ${SITE.phone}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
     <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="${t.menu}"><span></span><span></span><span></span></button>
-    <nav id="nav" aria-label="Hauptnavigation">
+    <nav id="nav" aria-label="${lang === 'de' ? 'Hauptnavigation' : 'Main navigation'}">
       <ul>${nav.map(([k, p]) => `<li><a href="${u(lang, p)}"${active === k ? ' aria-current="page"' : ''}>${t.nav[k]}</a></li>`).join('')}
       <li class="lang"><a href="${paths[other]}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a></li></ul>
     </nav>
