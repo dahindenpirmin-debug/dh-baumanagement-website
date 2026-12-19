@@ -16,7 +16,7 @@ faq:
 
 ## Warum sich die Prüfung lohnt
 
-Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wie besehen»: Die Gewährleistung für Sachmängel wird im Kaufvertrag üblicherweise weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3'000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
+Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wie besehen»: Die Gewährleistung für Sachmängel wird im Kaufvertrag üblicherweise weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3’000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
 
 ## Prüfumfang
 

@@ -6,10 +6,10 @@ category: "Gewerbe & Industrie"
 date: "2026-11-25"
 featured: true
 tool: "kosten"
-summary: "Eine Gewerbe- oder Industriehalle wird von innen nach aussen geplant: Zuerst stehen Prozesse, Materialfluss, Lasten und Wachstumsszenarien, dann Raster, Höhe und Hülle. Für die reine Gebäudeerstellung einer beheizten Halle sind grob CHF 1'400 bis 2'400 pro Quadratmeter Geschossfläche üblich, für Produktionsgebäude mit Büroanteil mehr. Von der ersten Abklärung bis zum Produktionsstart sollten Unternehmen mit rund zwei bis drei Jahren rechnen."
+summary: "Eine Gewerbe- oder Industriehalle wird von innen nach aussen geplant: Zuerst stehen Prozesse, Materialfluss, Lasten und Wachstumsszenarien, dann Raster, Höhe und Hülle. Für die reine Gebäudeerstellung einer beheizten Halle sind grob CHF 1’400 bis 2’400 pro Quadratmeter Geschossfläche üblich, für Produktionsgebäude mit Büroanteil mehr. Von der ersten Abklärung bis zum Produktionsstart sollten Unternehmen mit rund zwei bis drei Jahren rechnen."
 faq:
   - q: "Was kostet eine Gewerbehalle pro Quadratmeter?"
-    a: "Als grobe Richtgrösse für das Gebäude (BKP 2, inkl. MwSt.) gelten CHF 900 bis 1'600 pro m² für einfache Lagerhallen und CHF 1'400 bis 2'400 pro m² für beheizte Gewerbe- und Produktionshallen. Baugrund, Kranbahnen, Sprinkler, Büroanteil und Gebäudetechnik verschieben den Wert stark."
+    a: "Als grobe Richtgrösse für das Gebäude (BKP 2, inkl. MwSt.) gelten CHF 900 bis 1’600 pro m² für einfache Lagerhallen und CHF 1’400 bis 2’400 pro m² für beheizte Gewerbe- und Produktionshallen. Baugrund, Kranbahnen, Sprinkler, Büroanteil und Gebäudetechnik verschieben den Wert stark."
   - q: "Stahl, Beton oder Holz?"
     a: "Stahl ist schnell und flexibel bei grossen Spannweiten, Betonfertigteile sind robust und bringen Brandschutz mit, Holz punktet bei Nachhaltigkeit, Vorfertigung und Arbeitsklima. Oft ist eine Mischbauweise wirtschaftlich. Den Ausschlag geben Lasten, Brandschutz, Bauzeit und spätere Umbaubarkeit."
   - q: "Braucht ein Industriebetrieb besondere Bewilligungen?"
