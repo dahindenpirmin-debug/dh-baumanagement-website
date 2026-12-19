@@ -242,6 +242,10 @@
       document.addEventListener('keydown', function (e) {
         if (box.hidden) return;
         if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') show(i + 1); else if (e.key === 'ArrowLeft') show(i - 1);
+        else if (e.key === 'Tab') { // Fokus bleibt in der Grossansicht (Schliessen, Zurück, Weiter)
+          var bs = [].slice.call(box.querySelectorAll('button')), k = bs.indexOf(document.activeElement);
+          e.preventDefault(); bs[(k + (e.shiftKey ? -1 : 1) + bs.length) % bs.length].focus();
+        }
       });
       document.body.appendChild(box);
     }
