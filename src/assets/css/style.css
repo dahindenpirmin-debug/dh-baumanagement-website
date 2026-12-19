@@ -638,3 +638,31 @@ section.wm > .wrap { position: relative; }
 @media (max-width: 700px) { .subnav .wrap { gap: 24px; } .subnav a { font-size: .95rem; } }
 /* Leistungen: Illustration frei auf Weiss, wie in den offenen Spalten */
 .service .art { background: transparent; justify-content: flex-start; }
+
+/* ===== Einheitliches Design (eckig, offen, ruhig) ===== */
+/* Keine runden Ecken: Buttons, Felder, Bilder, Karten, Avatare */
+*, *::before, *::after { border-radius: 0 !important; }
+/* Karten mit Bild: ohne Rahmen und Schatten, Bild bündig, Text darunter */
+.card { border: 0 !important; box-shadow: none !important; background: transparent !important; }
+.card:hover { box-shadow: none !important; transform: none !important; }
+.card .card-body { padding-left: 0; padding-right: 0; }
+.card a:hover h3, .card a:focus-visible h3 { color: var(--accent-dark); }
+.card .thumb img, .card .wbild .art { transition: opacity .2s; }
+.card a:hover .thumb img { opacity: .88; }
+/* Titel jedes Abschnitts mit Goldbalken */
+main section:not(.cta):not(.download-sec) > .wrap > h2:not(.tbar)::after, main section > .wrap > .h-row > h2::after, .zg-head h2::after { content: ""; display: block; width: 80px; height: 5px; background: var(--accent); margin-top: 18px; }
+main section > .wrap > h2 { margin-bottom: 28px; }
+.h-row { align-items: flex-start; }
+section > .wrap > h2 + .lead, section > .wrap > .h-row + .lead { font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.55; color: var(--ink); max-width: 820px; margin-bottom: 36px; }
+/* Ablauf-Schritte: offen mit Trennlinien statt Kästchen */
+.steps { gap: 0; }
+.steps li { background: transparent; border: 0; border-left: 1px solid var(--line); border-top: 0; padding: 4px 24px 4px; }
+.steps li:first-child { border-left: 0; padding-left: 0; }
+.steps li::before { font-size: 1.6rem; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+@media (max-width: 700px) { .steps li { border-left: 0; border-top: 1px solid var(--line); padding: 14px 0; } .steps li:first-child { border-top: 0; } .steps li::before { font-size: 1.2rem; } }
+/* Projektseite: Titelbild im Kopf */
+.page-head.bild { background-size: cover; background-position: center; min-height: 420px; display: flex; align-items: flex-end; padding-bottom: 56px; }
+.page-head.bild .wrap { width: 100%; }
+@media (max-width: 700px) { .page-head.bild { min-height: 300px; padding-bottom: 32px; } }
+/* Fakten-Kasten und Hinweisboxen: eckig, ohne Schatten */
+.zg-nav-sec { padding-top: 48px; }
