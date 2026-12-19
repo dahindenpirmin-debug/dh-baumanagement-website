@@ -1,7 +1,7 @@
 ---
 id: "nachtraege"
 title: "Change orders and cost control: keeping the construction budget in hand"
-description: "How change orders arise, how to review them, and how a monthly cost control with forecast is structured – practical guidance for owners building in Switzerland."
+description: "How change orders arise, how to review them, and how a monthly cost control with forecast is structured, with practical guidance for owners building in Switzerland."
 category: "Costs & contracts"
 date: "2026-11-25"
 summary: "Change orders (Nachträge) arise from owner changes, design gaps or unforeseen conditions. They are not a sign of a bad project, but they need a fixed process: notify in writing, check entitlement and price, approve before execution. Together with a monthly cost control showing awards, change orders and forecast, the owner keeps the final cost in view at all times."
@@ -22,7 +22,7 @@ faq:
 4. **Authority requirements** after contract signature.
 5. **Disruption:** obstruction, late preceding works, acceleration measures.
 
-The first two causes can be reduced sharply: by a fully decided design before tender and by careful bills of quantities.
+The first two causes can be reduced sharply if the design is fully decided before tender and the bills of quantities are prepared carefully.
 
 ## The change order process in five steps
 
@@ -30,7 +30,7 @@ The first two causes can be reduced sharply: by a fully decided design before te
 
 **2. Check entitlement.** Is the work really not included? Bills of quantities, drawings, preambles and the order of precedence of contract documents are decisive.
 
-**3. Check price.** Quantities, unit prices from the main offer, mark-ups, discounts as per contract. Omitted work is credited.
+**3. Check price.** This means checking quantities and unit prices from the main offer as well as mark-ups and discounts as per contract. Omitted work is credited.
 
 **4. Approve.** The owner decides on the basis of a recommendation with cost and schedule consequences. An authority matrix defines up to what amount site management may approve.
 
@@ -55,7 +55,7 @@ The most important figure is the **forecast**, not payments to date. A project t
 
 ## Contingency and award savings
 
-Award savings – when work is let below estimate – should not seep away silently. We carry them together with the contingency as a separate item. The owner then decides consciously whether the money covers extra cost elsewhere, funds additional wishes or is saved.
+When work is let below estimate, the saving should not seep away silently. We carry them together with the contingency as a separate item. The owner then decides consciously whether the money covers extra cost elsewhere, funds additional wishes or is saved.
 
 ## Invoice checking
 

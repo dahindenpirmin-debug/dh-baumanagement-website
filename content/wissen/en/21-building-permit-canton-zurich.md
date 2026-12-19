@@ -1,7 +1,7 @@
 ---
 id: "baubewilligung-zuerich"
 title: "Building permits in the Canton of Zurich: process, deadlines and differences from Lucerne"
-description: "How the building permit procedure works in the Canton of Zurich: eBaugesucheZH, profiles, 20-day public notice, request for the decision, appeal – with tips for owners."
+description: "How the building permit procedure works in the Canton of Zurich: eBaugesucheZH, profiles, 20-day public notice, request for the decision, appeal, plus tips for owners."
 category: "Fundamentals"
 date: "2026-11-25"
 summary: "In the Canton of Zurich the application is filed with the municipal building office, marked out on site and publicly notified for 20 days. Unlike many cantons there is no objection stage: anyone wishing to contest the project must request delivery of the building decision within those 20 days and may then appeal to the Building Appeals Court within 30 days. Small projects that affect no third-party interests can use a notification procedure with a 30-day processing period."
@@ -16,7 +16,7 @@ faq:
 
 ## The process in six steps
 
-**1. Preliminary checks.** Municipal building and zoning regulations, setbacks, building heights, density, building lines, noise, heritage and townscape inventories. In the City of Zurich and the lakeside municipalities an early conversation with the building office pays off for larger projects.
+**1. Preliminary checks.** Check the municipal building and zoning regulations, setbacks, building heights, density, building lines, noise, heritage and townscape inventories. In the City of Zurich and the lakeside municipalities an early conversation with the building office pays off for larger projects.
 
 **2. Filing.** The application goes to the building office of the municipality, which also coordinates with the cantonal agencies. Filing increasingly takes place via the eBaugesucheZH platform; from 1 April 2027 it is mandatory for all applications.
 
@@ -62,7 +62,7 @@ Owners building in both cantons should not transfer the terms: a Zurich request 
 
 ## What needs particular attention in Zurich
 
-- **Dense neighbourhoods.** Attention is high in the city and along the lake. Talking to direct neighbours before profiles go up is the most effective measure against appeals.
+- **Dense neighbourhoods.** Attention is high in the city and along the lake. Talking to direct neighbours before profiles go up often does more than anything else to prevent appeals.
 - **Site logistics.** Narrow access, site compounds on public land and traffic arrangements need their own permits and lead time.
 - **Noise and vibration.** For inner-city sites and conversions during operations, working hours and monitoring belong in the concept.
 - **Inventories and protected buildings.** Many buildings are listed in inventories; clarification with the heritage authority belongs in the preliminary study.

@@ -14,9 +14,9 @@ faq:
     a: "No. It clarifies whether and under what conditions a project is possible. Concept design then develops the specific solution."
 ---
 
-## Why a feasibility study?
+## What it is for
 
-A plot in an industrial zone, a fair price, a good location by the motorway – and the project can still fail: on the noise sensitivity level, on a watercourse corridor across the parcel, on missing power capacity, or on ground that demands half a million in piling. The feasibility study makes such points visible while a “no” still costs nothing.
+A plot can be in an industrial zone, at a fair price and close to the motorway, and the project can still fail. Possible reasons are the noise sensitivity level, a watercourse corridor across the parcel, missing power capacity or ground that demands half a million in piling. The feasibility study makes such points visible while a “no” still costs nothing.
 
 ## The seven building blocks
 
@@ -30,11 +30,11 @@ A plot in an industrial zone, a fair price, a good location by the motorway – 
 
 **5. Access and utilities.** Access and swept paths, connection to the main road network, public transport for staff, capacity of power, water, sewerage, gas or district heating, and fibre.
 
-**6. Massing study.** One or more development options to scale: building volume, floor areas, deliveries, parking, extension stage. It shows whether the space programme fits the plot – and what is left over.
+**6. Massing study.** One or more development options to scale, with building volume, floor areas, deliveries, parking and extension stage. It shows whether the space programme fits the plot and what is left over.
 
 **7. Cost, schedule, risks.** Rough cost estimate from benchmarks (±20–25%), time frame from design to operation, risk list with rating and measures.
 
-## The result: a basis for decision
+## Outcome and basis for decision
 
 The outcome is not a thick dossier but a clear statement:
 
@@ -48,7 +48,7 @@ It comes with a recommendation for next steps and a list of points that should b
 
 ## Comparing locations
 
-If several plots are available, a weighted scoring analysis is worthwhile: criteria such as land price, construction cost, access, availability of skilled staff, room for extension and time to readiness are weighted and scored. The method makes the decision traceable – especially towards a board or bank.
+If several plots are available, a weighted scoring analysis is worthwhile: criteria such as land price, construction cost, access, availability of skilled staff, room for extension and time to readiness are weighted and scored. The method makes the decision traceable, especially towards a board or bank.
 
 ## Typical exclusion criteria
 

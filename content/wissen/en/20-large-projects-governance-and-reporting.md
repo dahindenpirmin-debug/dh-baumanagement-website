@@ -4,7 +4,7 @@ title: "Large projects and multi-year building programmes: organisation, control
 description: "How large construction projects and multi-year programmes are run: project organisation, decision bodies, cost and schedule control, risk management and reporting to board and bank."
 category: "Project sizes"
 date: "2026-11-25"
-summary: "Large projects above ten million francs and multi-year building programmes rarely fail on construction technology; they fail on unclear responsibilities, late decisions and lack of transparency. They need a project organisation with defined authorities, phase gates, integrated cost, schedule and risk control, and short, regular reporting that shows deviations early."
+summary: "Large projects above ten million francs and multi-year building programmes rarely fail on construction technology. The more common causes are unclear responsibilities, late decisions and a lack of transparency. They need a project organisation with defined authorities, phase gates, integrated cost, schedule and risk control, and short, regular reporting that shows deviations early."
 faq:
   - q: "What belongs in a project report?"
     a: "On a few pages: an overall assessment with traffic lights, cost forecast against budget, schedule status against milestones, the main risks with measures, decisions required from the owner, and changes since the last report."
@@ -16,7 +16,7 @@ faq:
 
 ## What makes large projects different
 
-With size, it is not only the figures that grow but the number of parties, interfaces and decisions. A new production building for thirty million francs quickly involves twenty design firms, fifty contractors and a dozen internal stakeholder groups. Then there is duration: over five years, people, prices and sometimes corporate strategy change.
+As a project grows, so does the number of parties, interfaces and decisions. A new production building for thirty million francs quickly involves twenty design firms, fifty contractors and a dozen internal stakeholder groups. Then there is duration. Over five years, people, prices and sometimes corporate strategy change.
 
 ## Project organisation
 
@@ -27,9 +27,9 @@ With size, it is not only the figures that grow but the number of parties, inter
 | Operational | lead consultant or design team, construction manager, contractors | design and construction |
 | Users | operations, production, IT, facility management | requirements, acceptance, commissioning |
 
-Two rules have proven themselves. First: **one** person leads the project on the owner’s side, with clear authority in francs. Second: users feed in requirements through a defined channel – not directly to the designers.
+Two rules have proven themselves. First, **one** person leads the project on the owner’s side, with clear authority in francs. Second, users feed in their requirements through a defined channel and not directly to the designers.
 
-## Phase gates rather than a continuous run
+## Phase gates
 
 Each phase ends with an approval request to the steering committee: project status, cost, schedule, risks, open points, and the request for the next phase with its funding tranche. Only the money needed until the next stopping point is released, and stopping or resizing remains possible.
 
@@ -37,7 +37,7 @@ Each phase ends with an approval request to the steering committee: project stat
 
 **Cost.** A budget structure covering construction, operating equipment, relocation, fees, contingencies and inflation. Monthly forecast of final cost, with approved, notified and expected changes tracked separately.
 
-**Schedule.** Master programme with the owner’s milestones, with design and construction programmes beneath. Milestone trend analysis: a milestone that shifts from report to report is an early indicator, long before the completion date officially slips.
+**Schedule.** Master programme with the owner’s milestones, with design and construction programmes beneath. A milestone trend analysis adds to this. A milestone that shifts from report to report is an early warning sign, long before the completion date officially slips.
 
 **Risks.** Risk register with probability, impact, owner and measure. The ten largest risks belong in every report.
 
@@ -45,7 +45,7 @@ Each phase ends with an approval request to the steering committee: project stat
 
 **Quality.** Drawing approvals, sample approvals, inspection plans for critical components, integrated tests of building services.
 
-## Reporting: short, regular, honest
+## Reporting
 
 A good monthly or quarterly report fits on two to four pages:
 
@@ -55,11 +55,11 @@ A good monthly or quarterly report fits on two to four pages:
 4. Top risks and measures.
 5. Decisions required before the next report.
 
-What matters is the honesty of the traffic light. A project that reports green for twelve months and then turns red did not have a cost problem but a reporting problem. Banks and investors therefore increasingly require independent construction controlling.
+The traffic light has to be honest. If a project reports green for twelve months and then turns red, the problem lay in the reporting, not only in the costs. Banks and investors therefore increasingly require independent construction controlling.
 
 ## Multi-year programmes
 
-Owners delivering several projects over years – phased refurbishment, site development, expansion of a location – run them as a programme:
+Owners delivering several projects over years, such as a phased refurbishment, a site development or the expansion of a location, are best advised to run them as a programme:
 
 - **Rolling investment plan** over five to ten years, updated annually.
 - **Standards** for recurring elements (building services, materials, contracts, documentation) so that not every project starts from zero.
@@ -73,4 +73,4 @@ For complex buildings, commissioning planning starts a year before occupation: t
 
 ## Our contribution
 
-On commercial, industrial and site projects we take on overall project management, cost and schedule controlling and reporting – close to the project and reporting directly to the decision-making level.
+On commercial, industrial and site projects we take on overall project management, cost and schedule controlling and reporting. We stay close to the project and report directly to the decision-making level.

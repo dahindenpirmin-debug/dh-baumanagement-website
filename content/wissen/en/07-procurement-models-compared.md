@@ -1,10 +1,10 @@
 ---
 id: "vergabemodelle"
 title: "Separate trades, general contractor or total contractor? Swiss procurement models compared"
-description: "Separate trade contracts, general contractor (GU) or total contractor (TU): differences in cost, risk, influence and transparency – with a decision guide."
+description: "Separate trade contracts, general contractor (GU) or total contractor (TU): differences in cost, risk, influence and transparency, plus a decision guide."
 category: "Costs & contracts"
 date: "2026-11-25"
-summary: "With separate trade contracts the owner signs a works contract with each contractor and keeps maximum transparency and influence. A general contractor (GU) builds from finished drawings at an agreed price; a total contractor (TU) designs and builds from one source. The more responsibility is bundled, the higher the price certainty – and the lower the influence on details and choice of firms."
+summary: "With separate trade contracts the owner signs a works contract with each contractor and keeps maximum transparency and influence. A general contractor (GU) builds from finished drawings at an agreed price; a total contractor (TU) designs and builds from one source. The more responsibility is bundled, the higher the price certainty and the lower the influence on details and choice of firms."
 faq:
   - q: "Is building with a general contractor more expensive than separate trades?"
     a: "The general contractor adds a mark-up for coordination, risk and profit, often in the mid single-digit percentage range depending on project and market. Against this stand saved coordination effort and the price guarantee. Which model closes cheaper depends strongly on the quality of the tender."
@@ -41,18 +41,18 @@ faq:
 - **Guaranteed maximum price, open book:** ceiling price with insight into all costs and a share of savings.
 - **Unit prices:** payment by measured quantities, usual for separate trades.
 
-## The decisive question: how finished is the design?
+## How far is the design defined?
 
 A lump sum is only as good as the specification. Whatever is undefined at signing later becomes a change order or a quality dispute. Therefore:
 
 - **Design largely defined, few changes expected:** GU or TU plays to its strengths.
 - **Conversion of existing fabric, many unknowns:** separate trades with a properly managed contingency are usually more honest and cheaper, because the contractor need not price incalculable risk.
 - **Owner wants to shape the result:** separate trades, or GU with guaranteed maximum price and open book.
-- **Maximum relief and an early fixed price:** TU – with an independent owner’s representative as counterweight.
+- **Maximum relief and an early fixed price:** TU, with an independent owner’s representative as a counterweight.
 
 ## What to check in a GU/TU contract
 
-1. **Specification with qualities and allowances** – products or equivalent standards, not just catchwords.
+1. **Specification with qualities and allowances:** products or equivalent standards rather than mere catchwords.
 2. **Change procedure:** deadlines, pricing, schedule effects.
 3. **Securities:** performance bond, warranty bond, protection against subcontractors’ liens.
 4. **Payment schedule by progress**, not by calendar.
@@ -61,4 +61,4 @@ A lump sum is only as good as the specification. Whatever is undefined at signin
 
 ## Hybrid forms
 
-Combinations work well in practice: structure and envelope as one package, fit-out as separate trades; or a GU for the new build and separate trades for converting the existing building. What matters is that the interfaces between packages are clearly described.
+Combinations work well in practice: structure and envelope as one package, fit-out as separate trades; or a GU for the new build and separate trades for converting the existing building. It is important that the interfaces between packages are clearly described.

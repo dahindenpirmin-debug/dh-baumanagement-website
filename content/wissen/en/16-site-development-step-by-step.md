@@ -6,7 +6,7 @@ category: "Site development"
 date: "2026-11-25"
 featured: true
 tool: "areal"
-summary: "A site development is not a construction project but a programme of many projects over ten years or more. It starts with an honest analysis of existing assets, law and market, moves through a use strategy to a master plan, and is delivered in stages that each stand on their own feet. Success factors are robust access, flexible building plots, ongoing income from existing buildings and an ownership that decides for the long term."
+summary: "A site development consists of many individual projects spread over ten years or more. It starts with an honest analysis of existing assets, law and market, moves through a use strategy to a master plan, and is delivered in stages that each stand on their own feet. Success factors are robust access, flexible building plots, ongoing income from existing buildings and an ownership that decides for the long term."
 faq:
   - q: "How long does a site development take?"
     a: "From first analysis to completion of the last stage, usually ten to twenty years. First measures in existing buildings are often visible after one to two years; if rezoning or a special land-use plan is needed, several years of planning procedure are added."
@@ -18,24 +18,24 @@ faq:
 
 ## What distinguishes site development from a construction project
 
-A construction project has a start, a budget and a handover. A site lives on while it is being rebuilt: tenants come and go, markets change, and so do regulations. What is needed is therefore not a finished picture but a structure that allows several futures.
+A construction project has a start, a budget and a handover. A site lives on while it is being rebuilt: tenants come and go, markets change, and so do regulations. What is needed is therefore a structure that allows for different developments, not a finished picture.
 
-## Phase 1: Analysis – what do we have?
+## Phase 1: Analysis
 
 - **Existing buildings:** condition, remaining life, areas, income and upkeep, building by building.
 - **Law:** zone, density figures (in the Canton of Lucerne the site coverage ratio), heights, building lines, easements, ongoing revisions of local planning.
 - **Environment:** register of contaminated sites, noise, watercourse corridors, natural hazards.
 - **Infrastructure:** access roads, utilities, power capacity, energy supply.
-- **Tenants and contracts:** terms, notice periods, options – they determine when which space becomes free.
+- **Tenants and contracts:** terms, notice periods and options. They determine when which space becomes free.
 - **Market:** regional demand for production, storage, office or residential space; achievable rents.
 
-The outcome is a site balance sheet: what is worth keeping, what is reserve, what is risk?
+The outcome is a site balance sheet showing what is worth keeping, where the reserves are and where the risks lie.
 
-## Phase 2: Use strategy – where do we want to go?
+## Phase 2: Use strategy
 
 The owners define what the site should be in fifteen years: a production base for own use, a business park for SMEs, a mixed quarter or a combination. This includes target return, risk appetite and time horizon. Scenarios (“optimise existing”, “densify”, “transform”) are compared with rough figures.
 
-## Phase 3: Master plan – the robust structure
+## Phase 3: Master plan
 
 The master plan defines what should no longer change and leaves open what may:
 
@@ -46,18 +46,18 @@ The master plan defines what should no longer change and leaves open what may:
 | Open spaces, stormwater retention, service corridors | Sequence of later stages |
 | Energy and utilities concept | Tenant fit-outs |
 
-Site-wide energy supply – a heat network using waste heat, photovoltaics on all roofs and a self-consumption community – is now often a competitive advantage in letting.
+Site-wide energy supply, for example a heat network using waste heat, photovoltaics on all roofs and a self-consumption community, is now often a competitive advantage in letting.
 
 ## Phase 4: Secure planning rights
 
-If standard rules suffice, stages can proceed directly with building applications. Otherwise a special development plan or rezoning is needed. These procedures take two to five years, require close cooperation with municipality and canton and trigger a value-capture levy where additional use is granted. Early dialogue with authorities and neighbours is not courtesy here but risk management.
+If standard rules suffice, stages can proceed directly with building applications. Otherwise a special development plan or rezoning is needed. These procedures take two to five years, require close cooperation with municipality and canton and trigger a value-capture levy where additional use is granted. Early dialogue with authorities and neighbours is more than courtesy here. It is part of risk management.
 
 ## Phase 5: Economics and phasing
 
 Each stage should be financeable on its own and leave the site in working order. A proven sequence:
 
 1. **Quick wins in existing buildings:** let vacant space, renew roofs and fit PV, tidy up access.
-2. **First new-build stage** on free or soon-to-be-free land – ideally with an anchor tenant.
+2. **First new-build stage** on free or soon-to-be-free land, ideally with an anchor tenant.
 3. **Decanting:** existing tenants move into the new building; old buildings become free for refurbishment or replacement.
 4. **Further stages** according to demand.
 
@@ -69,4 +69,4 @@ Site developments rarely fail on technology, often on organisation. They need an
 
 ## Our role
 
-As overall project managers we accompany sites over years – from analysis through refurbishment of existing buildings to new construction. Knowledge of buildings, tenants and authority contacts stays in one place.
+As overall project managers we accompany sites over years, from analysis through refurbishment of existing buildings to new construction. Knowledge of buildings, tenants and authority contacts stays in one place.

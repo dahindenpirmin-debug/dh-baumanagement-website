@@ -11,7 +11,7 @@ faq:
   - q: "What does a commercial hall cost per square metre?"
     a: "As a rough guide for the building (BKP 2, incl. VAT): CHF 900 to 1,600 per m² for basic warehouses and CHF 1,400 to 2,400 per m² for heated commercial and production halls. Ground conditions, crane runways, sprinklers, office share and building services shift the figure considerably."
   - q: "Steel, concrete or timber?"
-    a: "Steel is fast and flexible for long spans, precast concrete is robust and brings fire resistance, timber scores on sustainability, prefabrication and working environment. A hybrid is often economical. Loads, fire protection, construction time and future adaptability decide."
+    a: "Steel is fast and flexible for long spans, precast concrete is robust and brings fire resistance, timber scores on sustainability, prefabrication and working environment. A hybrid is often economical. The choice depends on loads, fire protection, construction time and future adaptability."
   - q: "Does an industrial operation need special permits?"
     a: "Yes. In addition to the building permit, industrial operations need plan approval under the Labour Act and an operating permit before start-up. Environmental permits may be added depending on the activity."
 ---
@@ -28,7 +28,7 @@ The most expensive mistakes in hall construction are made in the brief, not on s
 
 ## Step 2: Plot and constraints
 
-Not every industrial zone is the same. Check permitted use and noise sensitivity level, heights and setbacks, lorry access (swept paths, waiting areas), ground and groundwater, entries in the register of contaminated sites, natural hazards, and capacity of power, water and sewers. The power supply is now often the critical path: transformer stations and grid reinforcement have long lead times.
+Not every industrial zone is the same. Check permitted use and noise sensitivity level, heights and setbacks, lorry access (swept paths, waiting areas), ground and groundwater, entries in the register of contaminated sites, natural hazards, and capacity of power, water and sewers. The power supply is now often the critical path, because transformer stations and grid reinforcement have long lead times.
 
 ## Step 3: Structure and envelope
 
@@ -53,7 +53,7 @@ Halls suit package awards: groundworks and slab; structure and envelope as a sys
 
 ## Step 6: Commissioning and relocation
 
-Plan the machine move as a sub-project of its own: what keeps running at the old site, what moves when, where do you build stock in advance? Operating permit, crane and fire protection acceptance and staff instruction must be in place before the first production day.
+Plan the machine move as a sub-project of its own, setting out what keeps running at the old site, what moves when and where stock is built up in advance. Operating permit, crane and fire protection acceptance and staff instruction must be in place before the first production day.
 
 ## The five most common pitfalls
 
