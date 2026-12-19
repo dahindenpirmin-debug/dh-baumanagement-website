@@ -433,14 +433,27 @@ ${cta(lang)}`;
 }
 
 const teamImg = (m) => (m.bild ? ['team/' + m.bild, m.bild].find((f) => exists('src/images/' + f)) : null);
-const teamCards = (lang) => `<div class="team">${TEAM.map((m) => { const f = teamImg(m); return `<article class="member">${f ? `<img src="${img('/images/' + f, 440, 440)}" alt="${esc(m.name)}, ${esc(m.rolle[lang])}" loading="lazy" width="220" height="220">` : `<div class="avatar" aria-hidden="true">${m.name.split(' ').map((w) => w[0]).join('')}</div>`}<h3>${esc(m.name)}</h3><p>${esc(m.rolle[lang])}</p></article>`; }).join('')}</div>`;
+// Über uns: Köpfe anklickbar, darunter je ein Infobereich (Martin beim Laden offen, ohne JS alle offen)
+const mSlug = (m) => m.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const initials = (m) => m.name.split(' ').map((w) => w[0]).join('');
+const teamInteractive = (lang) => {
+  const t = T[lang], h = t.home, more = lang === 'de' ? 'Profil' : 'Profile';
+  const heads = TEAM.map((m, i) => { const f = teamImg(m), id = mSlug(m); return `<div class="member" style="--i:${i}"><button type="button" class="member-btn" id="mb-${id}" aria-expanded="${i === 0}" aria-controls="info-${id}">${f ? `<img src="${img('/images/' + f, 440, 440)}" alt="" loading="lazy" width="220" height="220">` : `<span class="avatar" aria-hidden="true">${initials(m)}</span>`}<span class="member-name">${esc(m.name)}</span><span class="member-role">${esc(m.rolle[lang])}</span><span class="member-more">${more}</span></button></div>`; }).join('');
+  const infos = TEAM.map((m, i) => {
+    const id = mSlug(m), bio = m.bio && m.bio[lang];
+    const pic = teamImg(m) ? '/images/' + teamImg(m) : null;
+    const big = i === 0 ? `<img src="${img(PORTRAIT, 600, 720)}" alt="${esc(m.name)}, ${esc(m.rolle[lang])}" loading="lazy" width="600" height="720">` : (pic ? `<img src="${img(pic, 440, 440)}" alt="${esc(m.name)}, ${esc(m.rolle[lang])}" loading="lazy" width="440" height="440">` : `<span class="avatar big" aria-hidden="true">${initials(m)}</span>`);
+    const text = bio ? (Array.isArray(bio) ? bio : [bio]).map((x) => `<p>${x}</p>`).join('') : (i === 0 ? `<p class="quote">${h.quote}</p><p>${h.about}</p>` : '');
+    const btns = `<p class="btns"><a class="btn" href="${u(lang, '/kontakt/')}">${t.nav.kontakt}</a>${i === 0 ? `<a class="btn ghost" href="tel:${SITE.phoneIntl}">${SITE.phone}</a>` : ''}</p>`;
+    return `<section class="member-info${i === 0 ? ' lead-member' : ''}" id="info-${id}" style="--i:${i}" aria-labelledby="mh-${id}"><div class="split">${big}<div><h2 id="mh-${id}">${esc(m.name)}</h2><p class="tag">${esc(m.rolle[lang])}</p>${text}${btns}</div></div></section>`;
+  }).join('');
+  return `<div class="team team-x" data-team>${heads}${infos}</div>`;
+};
 function buildUeber(lang) {
   const t = T[lang], k = t.ueber, h = t.home, paths = { de: '/ueber-uns/', en: '/en/ueber-uns/' };
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.ueber, paths[lang]]];
   const body = `${pageHead(k.h1, k.lead, crumbs)}
-<section><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamCards(lang)}</div></section>
-<section class="about"><div class="wrap split"><img src="${img(PORTRAIT, 600, 720)}" alt="Martin Dahinden, ${TEAM[0].rolle[lang]}" loading="lazy" width="600" height="720">
-  <div><h2>Martin Dahinden</h2><p class="tag">${TEAM[0].rolle[lang]}</p><p class="quote">${h.quote}</p><p>${h.about}</p><p class="btns"><a class="btn" href="${u(lang, '/kontakt/')}">${t.nav.kontakt}</a><a class="btn ghost" href="tel:${SITE.phoneIntl}">${SITE.phone}</a></p></div></div></section>
+<section class="team-sec"><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamInteractive(lang)}</div></section>
 <section class="alt" id="werte"><div class="wrap"><h2>${t.werte.h}</h2><p class="lead">${t.werte.lead}</p>
 <div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body"><h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
 ${profileBox(lang)}

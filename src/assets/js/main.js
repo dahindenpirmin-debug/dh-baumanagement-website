@@ -213,3 +213,28 @@
   }
   links.forEach(function (a, n) { a.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); open(n); }); });
 })();
+
+// Über uns: Teamköpfe anklickbar, je ein Infobereich (nur einer offen). Ohne JS bleiben alle Bereiche sichtbar.
+(function () {
+  document.querySelectorAll('[data-team]').forEach(function (box) {
+    var btns = [].slice.call(box.querySelectorAll('.member-btn'));
+    var info = function (b) { return document.getElementById(b.getAttribute('aria-controls')); };
+    var set = function (b, open) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); var el = info(b); if (el) el.hidden = !open; };
+    btns.forEach(function (b) { set(b, b.getAttribute('aria-expanded') === 'true'); });
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var open = b.getAttribute('aria-expanded') !== 'true';
+        btns.forEach(function (x) { set(x, x === b && open); });
+        var el = info(b);
+        if (open && el && window.innerWidth < 900) {
+          // Köpfe sichtbar lassen: die Reihe oben ausrichten, wenn der Infobereich sonst zu weit unten beginnt
+          var r = el.getBoundingClientRect();
+          if (r.top > window.innerHeight * 0.7) {
+            var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            b.parentNode.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+  });
+})();
