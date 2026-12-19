@@ -1,22 +1,22 @@
 ---
 id: "grossprojekte"
-title: "Large projects and multi-year building programmes: organisation, control, reporting"
-description: "How large construction projects and multi-year programmes are run: project organisation, decision bodies, cost and schedule control, risk management and reporting to board and bank."
+title: "Running large projects: organisation, control, reporting"
+description: "How large construction projects and multi-year programmes are run: organisation, decision bodies, cost, schedule, risk and reporting to board and bank."
 category: "Project sizes"
 date: "2026-11-25"
-summary: "Large projects above ten million francs and multi-year building programmes rarely fail on construction technology. The more common causes are unclear responsibilities, late decisions and a lack of transparency. They need a project organisation with defined authorities, phase gates, integrated cost, schedule and risk control, and short, regular reporting that shows deviations early."
+summary: "Large projects above ten million francs rarely fail on technology, more often on unclear responsibilities, late decisions and lack of transparency. They need clear authorities, phase gates, joint control of cost, schedule and risk, and a short, regular report."
 faq:
   - q: "What belongs in a project report?"
-    a: "On a few pages: an overall assessment with traffic lights, cost forecast against budget, schedule status against milestones, the main risks with measures, decisions required from the owner, and changes since the last report."
+    a: "A few pages with an overall assessment with traffic lights, cost forecast against budget, schedule status against milestones, the main risks with measures, decisions required from the owner, and changes since the last report."
   - q: "What is a project manual?"
-    a: "The project’s rulebook: goals, organisation, authorities, procedures for changes, invoices and drawing approvals, meeting rhythm, filing structure and communication channels. It is drawn up at the start and updated as needed."
+    a: "The project’s rulebook, covering goals, organisation, authorities, procedures for changes, invoices and drawing approvals, meeting rhythm, filing structure and communication channels. It is drawn up at the start and updated as needed."
   - q: "How much contingency does a large project need?"
-    a: "Besides the general contingency of around 5% for new builds, a risk-based contingency has proven sound: individual risks are rated by probability and cost impact and totalled. Expected inflation over the project duration is shown in addition."
+    a: "Besides the general contingency of around 5% for new builds, a contingency from the rated individual risks (probability times cost impact). Expected inflation over the duration is shown as well."
 ---
 
 ## What makes large projects different
 
-As a project grows, so does the number of parties, interfaces and decisions. A new production building for thirty million francs quickly involves twenty design firms, fifty contractors and a dozen internal stakeholder groups. Then there is duration. Over five years, people, prices and sometimes corporate strategy change.
+As a project grows, so does the number of parties and decisions. A new production building for thirty million francs quickly involves twenty design firms, fifty contractors and a dozen internal stakeholder groups. Over five years, people, prices and sometimes strategy change too.
 
 ## Project organisation
 
@@ -37,7 +37,7 @@ Each phase ends with an approval request to the steering committee: project stat
 
 **Cost.** A budget structure covering construction, operating equipment, relocation, fees, contingencies and inflation. Monthly forecast of final cost, with approved, notified and expected changes tracked separately.
 
-**Schedule.** Master programme with the owner’s milestones, with design and construction programmes beneath. A milestone trend analysis adds to this. A milestone that shifts from report to report is an early warning sign, long before the completion date officially slips.
+**Schedule.** Master programme with the owner’s milestones, with design and construction programmes beneath. A milestone that shifts from report to report is an early warning sign, long before the completion date officially slips.
 
 **Risks.** Risk register with probability, impact, owner and measure. The ten largest risks belong in every report.
 
@@ -55,7 +55,7 @@ A good monthly or quarterly report fits on two to four pages:
 4. Top risks and measures.
 5. Decisions required before the next report.
 
-The traffic light has to be honest. If a project reports green for twelve months and then turns red, the problem lay in the reporting, not only in the costs. Banks and investors therefore increasingly require independent construction controlling.
+The traffic light has to be honest. If a project turns red after twelve months of green, the problem lay in the reporting. Banks and investors therefore increasingly require independent construction controlling.
 
 ## Multi-year programmes
 
@@ -69,7 +69,7 @@ Owners delivering several projects over years, such as a phased refurbishment, a
 
 ## Commissioning as a project of its own
 
-For complex buildings, commissioning planning starts a year before occupation: tests of individual systems, integrated tests, authority inspections, training, trial operation, relocation. Treating it as an appendix to construction is paid for with delays to the start of production.
+For complex buildings, commissioning planning starts a year before occupation: tests of individual systems, integrated tests, authority inspections, training, trial operation, relocation. Treating it as an appendix is paid for with a late start of production.
 
 ## Our contribution
 

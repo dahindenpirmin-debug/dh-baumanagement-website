@@ -4,19 +4,19 @@ title: "Bauherrenvertretung: Wann sie sich lohnt und was sie leistet"
 description: "Was eine Bauherrenvertretung macht, wann sie sich für KMU, Investoren und Private rechnet und wie das Mandat sauber geregelt wird."
 category: "Grundlagen"
 date: "2026-11-25"
-summary: "Eine Bauherrenvertretung nimmt die Aufgaben wahr, die sonst bei der Bauherrschaft selbst liegen: Ziele formulieren, Planer und Unternehmer auswählen, Entscheide vorbereiten, Kosten, Termine und Qualität überwachen. Sie lohnt sich vor allem dann, wenn der Bauherrschaft Zeit oder Fachwissen fehlen. Typisch ist das bei KMU, die neben dem Tagesgeschäft bauen, und bei Projekten mit General- oder Totalunternehmer."
+summary: "Eine Bauherrenvertretung übernimmt Aufgaben der Bauherrschaft, etwa Planer und Unternehmer auswählen, Entscheide vorbereiten und Kosten, Termine und Qualität überwachen. Sie lohnt sich, wenn Zeit oder Fachwissen fehlen, typisch bei KMU und beim Bauen mit General- oder Totalunternehmer."
 faq:
   - q: "Was kostet eine Bauherrenvertretung?"
-    a: "Üblich ist eine Vergütung nach Zeitaufwand oder als Pauschale. Als grobe Orientierung werden häufig rund 1.5 bis 3 % der Bausumme genannt; bei kleinen oder komplexen Projekten liegt der Anteil höher. Massgebend ist der vereinbarte Leistungsumfang."
+    a: "Üblich ist eine Vergütung nach Aufwand oder pauschal. Als grobe Orientierung gelten oft rund 1.5 bis 3 % der Bausumme, bei kleinen oder komplexen Projekten mehr. Massgebend ist der Leistungsumfang."
   - q: "Darf die Bauherrenvertretung für mich Verträge unterschreiben?"
-    a: "Nur wenn Sie ihr dafür eine Vollmacht erteilen. In der Praxis bewährt sich eine abgestufte Kompetenzregelung: Die Vertretung bereitet vor und empfiehlt, die Bauherrschaft unterschreibt Verträge und gibt Nachträge ab einem definierten Betrag frei."
+    a: "Nur mit Vollmacht. Bewährt ist eine abgestufte Regelung. Die Vertretung bereitet vor und empfiehlt, die Bauherrschaft unterschreibt Verträge und gibt Nachträge ab einem festen Betrag frei."
   - q: "Brauche ich eine Bauherrenvertretung, wenn ich mit einem Totalunternehmer baue?"
-    a: "Gerade dann. Der TU plant und baut aus einer Hand, vertritt aber seine eigenen Interessen. Eine unabhängige Vertretung prüft Baubeschrieb, Vertrag, Planfreigaben, Bemusterungen, Nachträge und die Abnahme."
+    a: "Gerade dann. Der TU plant und baut, vertritt aber seine eigenen Interessen. Eine unabhängige Vertretung prüft Baubeschrieb, Vertrag, Planfreigaben, Bemusterungen, Nachträge und Abnahme."
 ---
 
 ## Wofür es sie braucht
 
-Einige Aufgaben kann der Bauherrschaft niemand abnehmen. Sie muss sagen, was sie braucht, festlegen, was es kosten darf, und rechtzeitig entscheiden. Andere Aufgaben lassen sich delegieren, gehören aber nicht in die Hände des Auftragnehmers selbst. Dazu gehört etwa die Prüfung, ob der Planer seine Leistung vollständig erbringt oder ob ein Nachtrag des Unternehmers berechtigt ist.
+Einige Aufgaben kann der Bauherrschaft niemand abnehmen. Sie muss sagen, was sie braucht, was es kosten darf, und rechtzeitig entscheiden. Andere Aufgaben lassen sich delegieren, aber nicht an den Auftragnehmer selbst, etwa die Prüfung, ob ein Nachtrag des Unternehmers berechtigt ist.
 
 Grosse Unternehmen haben dafür eine eigene Bauabteilung. KMU, Stiftungen, Genossenschaften und private Bauherrschaften haben sie nicht. Die Bauherrenvertretung ist ihre «Bauabteilung auf Zeit».
 
@@ -44,8 +44,8 @@ Das Baumanagement erbringt selbst Planungs- und Bauleitungsleistungen. Die Bauhe
 
 ## So regeln Sie das Mandat
 
-Halten Sie im Auftrag fest: Leistungen pro SIA-Phase, Kompetenzen (bis zu welchem Betrag darf die Vertretung freigeben?), Reporting-Rhythmus, Honorar und Kostendach sowie die Person, die das Mandat persönlich führt. Ebenso wichtig ist die Unabhängigkeit. Die Bauherrenvertretung darf keine Provisionen oder Beteiligungen von Planern und Unternehmern annehmen.
+Halten Sie im Auftrag fest, welche Leistungen pro SIA-Phase gelten, bis zu welchem Betrag die Vertretung freigeben darf, wie oft sie berichtet, das Honorar mit Kostendach und wer das Mandat persönlich führt. Die Vertretung darf keine Provisionen oder Beteiligungen von Planern und Unternehmern annehmen.
 
 ## Was sie nicht ersetzt
 
-Die Bauherrenvertretung nimmt Arbeit ab, nicht Verantwortung für Grundsatzentscheide. Budget, Standard und Prioritäten bleiben Sache der Bauherrschaft. Gute Vertreter machen diese Entscheide leichter, indem sie die Folgen in Franken und Wochen beziffern.
+Budget, Standard und Prioritäten bleiben Sache der Bauherrschaft. Eine gute Vertretung macht diese Entscheide leichter, indem sie die Folgen in Franken und Wochen beziffert.

@@ -4,19 +4,19 @@ title: "Die SIA-Phasen einfach erklärt: von der Idee bis zum Betrieb"
 description: "Die sechs Phasen nach SIA 112 mit ihren Teilphasen, Ergebnissen und Entscheiden der Bauherrschaft, mit der Kostengenauigkeit pro Phase."
 category: "Grundlagen"
 date: "2026-11-25"
-summary: "Die Norm SIA 112 (Modell Bauplanung) gliedert Bauprojekte in sechs Phasen: Strategische Planung, Vorstudien, Projektierung, Ausschreibung, Realisierung und Bewirtschaftung. Am Ende jeder Teilphase steht ein Entscheid der Bauherrschaft. Wer diese Meilensteine kennt, weiss, wann welche Kostengenauigkeit erwartet werden darf und wann Änderungen noch günstig sind."
+summary: "Die Norm SIA 112 gliedert Bauprojekte in sechs Phasen, von der strategischen Planung bis zur Bewirtschaftung. Am Ende jeder Teilphase entscheidet die Bauherrschaft. Wer die Phasen kennt, weiss, wie genau die Kosten jeweils sind und wann Änderungen noch günstig sind."
 faq:
   - q: "In welcher Phase wird die Baubewilligung eingeholt?"
-    a: "In der Teilphase 33 (Bewilligungsverfahren), nach dem Bauprojekt. Das Baugesuch basiert auf dem Bauprojekt bzw. einem Auflageprojekt."
+    a: "In der Teilphase 33 (Bewilligungsverfahren), nach dem Bauprojekt. Das Baugesuch beruht auf dem Bauprojekt oder einem Auflageprojekt."
   - q: "Wann stehen die Kosten verbindlich fest?"
-    a: "Nach dem Kostenvoranschlag am Ende des Bauprojekts liegt die Genauigkeit üblicherweise bei ±10 %. Wirklich gesichert sind die Kosten erst, wenn der Grossteil der Arbeiten ausgeschrieben und vergeben ist."
+    a: "Der Kostenvoranschlag am Ende des Bauprojekts ist üblicherweise auf ±10 % genau. Gesichert sind die Kosten erst, wenn der Grossteil der Arbeiten vergeben ist."
   - q: "Sind die SIA-Phasen gesetzlich vorgeschrieben?"
-    a: "Nein. Die SIA-Ordnungen sind private Regelwerke und gelten, wenn sie vertraglich vereinbart werden. In der Schweizer Baupraxis sind sie aber der allgemein verwendete Standard."
+    a: "Nein. Die SIA-Ordnungen sind private Regelwerke und gelten, wenn sie vertraglich vereinbart sind. In der Schweizer Baupraxis sind sie aber Standard."
 ---
 
 ## Wozu das Phasenmodell dient
 
-Bauen ist eine Abfolge von Entscheiden, die immer teurer zu korrigieren sind. Eine Wand im Vorprojekt zu verschieben kostet einen Strich; auf der Baustelle kostet es Wochen. Das Phasenmodell des Schweizerischen Ingenieur- und Architektenvereins (SIA 112, Modell Bauplanung) schafft deshalb klare Haltepunkte: Am Ende jeder Teilphase liegt ein definiertes Ergebnis vor, und die Bauherrschaft entscheidet, ob und wie es weitergeht.
+Je später ein Entscheid korrigiert wird, desto teurer ist es. Eine Wand im Vorprojekt zu verschieben kostet einen Strich, auf der Baustelle kostet es Wochen. Das Phasenmodell des Schweizerischen Ingenieur- und Architektenvereins (SIA 112, Modell Bauplanung) schafft deshalb Haltepunkte. Am Ende jeder Teilphase liegt ein Ergebnis vor, und die Bauherrschaft entscheidet, wie es weitergeht.
 
 ## Die sechs Phasen im Überblick
 
@@ -31,11 +31,11 @@ Bauen ist eine Abfolge von Entscheiden, die immer teurer zu korrigieren sind. Ei
 
 ## Was in jeder Phase wirklich zählt
 
-**Phase 1 und 2: Strategie und Vorstudien.** In diesen Phasen sind Entscheide noch am günstigsten. Geklärt wird, ob überhaupt gebaut werden soll, was das Grundstück zulässt und was das Vorhaben kosten darf. Ein sauberes Projektpflichtenheft (Raumprogramm, Qualitäten, Budget, Termine) ist die beste Versicherung gegen spätere Nachträge.
+**Phase 1 und 2: Strategie und Vorstudien.** Hier sind Entscheide am günstigsten. Geklärt wird, ob gebaut werden soll, was das Grundstück zulässt und was das Vorhaben kosten darf. Ein sauberes Projektpflichtenheft (Raumprogramm, Qualitäten, Budget, Termine) ist die beste Versicherung gegen spätere Nachträge.
 
 **Phase 3: Projektierung.** Im Vorprojekt werden Varianten geprüft, im Bauprojekt wird die gewählte Lösung durchgearbeitet: Konstruktion, Haustechnik, Materialien, Kostenvoranschlag. Danach folgt das Baugesuch.
 
-**Phase 4: Ausschreibung.** Leistungsverzeichnisse werden erstellt und Offerten eingeholt. Jetzt zeigt der Markt, ob die Kosten stimmen. Weicht der Offertvergleich vom Kostenvoranschlag ab, muss man sofort reagieren, etwa Leistungen anpassen, Varianten prüfen oder die Reserven neu beurteilen.
+**Phase 4: Ausschreibung.** Offerten werden eingeholt, und der Markt zeigt, ob die Kosten stimmen. Weichen sie vom Kostenvoranschlag ab, muss man sofort reagieren, etwa Leistungen anpassen, Varianten prüfen oder Reserven neu beurteilen.
 
 **Phase 5: Realisierung.** Dazu gehören Ausführungspläne, Baustelle, Kostenkontrolle, Abnahmen und Schlussabrechnung. Änderungen der Bauherrschaft sind hier am teuersten und sollten nur mit beziffertem Nachtrag freigegeben werden.
 
@@ -49,4 +49,4 @@ Bauen ist eine Abfolge von Entscheiden, die immer teurer zu korrigieren sind. Ei
 
 ## Unser Tipp
 
-Verlangen Sie am Ende jeder Teilphase ein kurzes Dossier: Stand Projekt, Kosten, Termine, Risiken, anstehende Entscheide. Ein formeller Phasenabschluss dauert eine Sitzung und verhindert, dass ein Projekt ohne Freigabe weiterläuft.
+Verlangen Sie am Ende jeder Teilphase ein kurzes Dossier mit Stand, Kosten, Terminen, Risiken und anstehenden Entscheiden. Ein formeller Phasenabschluss dauert eine Sitzung und verhindert, dass ein Projekt ohne Freigabe weiterläuft.

@@ -1,23 +1,23 @@
 ---
 id: "terminplanung"
-title: "Scheduling a construction project: how to keep your move-in date"
-description: "How long does a construction project in Switzerland really take? Benchmarks by project size, critical path, float, and the decisions that drive the schedule."
+title: "Scheduling a building project: keeping your move-in date"
+description: "How long a construction project in Switzerland really takes: benchmarks by project size, critical path, float and the decisions that drive the schedule."
 category: "Fundamentals"
 date: "2026-11-25"
 tool: "dauer"
-summary: "Construction time is only part of project duration. From first idea to occupation, a small conversion takes around 12 to 15 months, a medium-sized new build two to two and a half years, and large commercial or site projects four years or more. Schedules are kept mainly by timely owner decisions, a clean permit procedure and early ordering of key trades."
+summary: "From first idea to occupation, a small conversion takes around 12 to 15 months, a medium-sized new build two to two and a half years and large projects four years or more. Schedules are kept by timely decisions, a clean permit application and early ordering of key trades."
 faq:
   - q: "What is the critical path?"
-    a: "The chain of activities that follow each other without float and therefore determine the end of the project. If an activity on the critical path slips by a week, occupation slips by a week."
+    a: "The chain of activities without float that determines the end of the project. If one of them slips by a week, occupation slips by a week."
   - q: "How much float should be planned?"
-    a: "For new builds, a declared reserve of around 5 to 10% of construction time before the move-in date has proven sound; for work in existing buildings rather 10 to 15%. The float should sit visibly at the end, not hidden in individual activities."
+    a: "Around 5 to 10% of construction time for new builds, rather 10 to 15% for existing buildings. The float belongs visibly at the end, not hidden in individual activities."
   - q: "Can a general contractor shorten construction time?"
-    a: "Hardly the pure construction time; that depends on construction method and drying times. Time is gained rather by overlapping design and construction, prefabrication and early decisions."
+    a: "Hardly the pure construction time, which depends on method and drying times. Time is gained by overlapping design and construction, prefabrication and early decisions."
 ---
 
 ## Project duration is more than construction time
 
-When owners talk about the date, they mean moving in or starting production. The road there consists of five blocks, and the site is only the last of them.
+The date that counts is moving in or starting production. The road there has five blocks, and the site is only the last.
 
 | Block | Small project (up to approx. CHF 1m) | Medium project (CHF 1–10m) | Large project (over CHF 10m) |
 |---|---|---|---|
@@ -38,19 +38,19 @@ These are benchmarks without objections and without special land-use planning. P
 
 ## What really endangers the schedule
 
-**Late decisions.** Every decision, whether on the kitchen, floor finishes, machine layout or tenant fit-out, has a latest date after which it holds up the works. A decision schedule with deadlines is the owner’s most effective scheduling tool.
+**Late decisions.** Every decision, for example on kitchen, floors or machine layout, has a latest date after which it holds up the works. A decision schedule with deadlines is the owner’s most effective scheduling tool.
 
 **Lead times.** Lifts, windows, air handling units, transformer stations, steelwork or fire doors have lead times of several months. These trades must be tendered and awarded early, if necessary ahead of the rest.
 
 **Utilities and third parties.** Power connection, water, district heating and road works lie with utilities and the municipality. Their deadlines are in no works contract, yet often determine occupation.
 
-**Weather and drying.** Concrete in winter and screeds before parquet need their time, and there is no negotiating with that. Realistic programmes include drying times instead of buying them at the end with dehumidifiers.
+**Weather and drying.** Concrete in winter and screeds before parquet need their time. Realistic programmes include this instead of buying it back at the end with dehumidifiers.
 
 **Commissioning.** In technically demanding buildings, integrated tests of fire protection, ventilation and building automation take several weeks. They belong before occupation, not after.
 
 ## Securing dates by contract
 
-Works contracts should fix intermediate and completion dates. Liquidated damages only work if dates are clearly defined and the owner has met its own obligations, such as drawings, decisions and preceding works, on time. Record delays promptly in the site meeting minutes.
+Works contracts should fix intermediate and completion dates. Liquidated damages only work if dates are clear and the owner has delivered drawings, decisions and preceding works on time. Record delays at once in the site meeting minutes.
 
 ## Our approach
 

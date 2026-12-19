@@ -1,10 +1,10 @@
 ---
 id: "baubewilligung-zuerich"
-title: "Building permits in the Canton of Zurich: process, deadlines and differences from Lucerne"
-description: "How the building permit procedure works in the Canton of Zurich: eBaugesucheZH, profiles, 20-day public notice, request for the decision, appeal, plus tips for owners."
+title: "Building permits in the Canton of Zurich: process and deadlines"
+description: "How the building permit procedure works in the Canton of Zurich: eBaugesucheZH, profiles, 20-day notice, request for the decision and appeal."
 category: "Fundamentals"
 date: "2026-11-25"
-summary: "In the Canton of Zurich the application is filed with the municipal building office, marked out on site and publicly notified for 20 days. Unlike many cantons there is no objection stage: anyone wishing to contest the project must request delivery of the building decision within those 20 days and may then appeal to the Building Appeals Court within 30 days. Small projects that affect no third-party interests can use a notification procedure with a 30-day processing period."
+summary: "In the Canton of Zurich the application goes to the municipal building office, is marked out on site and publicly notified for 20 days. There is no objection stage. Anyone wishing to contest requests the decision within 20 days and may then appeal within 30 days. Small projects use a notification procedure with a 30-day period."
 faq:
   - q: "Can neighbours object to a building application in the Canton of Zurich?"
     a: "Not by objection. Affected parties request delivery of the building decision within 20 days of public notice. Only those who have done so may appeal to the Building Appeals Court within 30 days of the decision."
@@ -18,7 +18,7 @@ faq:
 
 **1. Preliminary checks.** Check the municipal building and zoning regulations, setbacks, building heights, density, building lines, noise, heritage and townscape inventories. In the City of Zurich and the lakeside municipalities an early conversation with the building office pays off for larger projects.
 
-**2. Filing.** The application goes to the building office of the municipality, which also coordinates with the cantonal agencies. Filing increasingly takes place via the eBaugesucheZH platform; from 1 April 2027 it is mandatory for all applications.
+**2. Filing.** The application goes to the building office of the municipality, which also coordinates with the cantonal agencies. Filing via eBaugesucheZH is becoming the norm and is mandatory for all applications from 1 April 2027.
 
 **3. Profiles.** The project is marked out on site so that position and height are visible.
 
@@ -70,7 +70,7 @@ Owners building in both cantons should not transfer the terms: a Zurich request 
 
 ## Planning time realistically
 
-On top of the procedure itself come preparing the application, the 20-day notice, the 30-day appeal period where the decision was requested, and fulfilling the conditions before release. An appeal extends the procedure by months. For a medium-sized project we recommend allowing at least six months between filing and start on site, and preparing the tender in parallel.
+Add the time to prepare the application, the 20-day notice, any 30-day appeal period and meeting the conditions. An appeal adds months. For a medium-sized project, allow at least six months between filing and start on site and prepare the tender in parallel.
 
 ## Our contribution
 

@@ -1,32 +1,32 @@
 ---
 id: "mittlere-projekte"
-title: "Mittelgrosse Projekte: Mehrfamilienhaus-Neubau von der Machbarkeit bis zur Übergabe"
-description: "Wie ein Mehrfamilienhaus-Neubau für Investoren, Genossenschaften und private Bauherrschaften abläuft: Wirtschaftlichkeit, Projektorganisation, Kosten, Termine, Vermarktung, Übergabe."
+title: "Neubau eines Mehrfamilienhauses: von der Idee bis zur Übergabe"
+description: "Wie ein Mehrfamilienhaus-Neubau abläuft: Wirtschaftlichkeit, Organisation, Kosten, Termine, Vermarktung und Übergabe."
 category: "Projektgrössen"
 date: "2026-11-25"
-summary: "Ein Mehrfamilienhaus mit einer Bausumme von einigen Millionen Franken dauert von der Machbarkeit bis zum Bezug rund zweieinhalb Jahre. Wichtig sind eine tragfähige Wirtschaftlichkeitsrechnung vor dem Planungsstart, ein auf die Zielgruppe abgestimmter Wohnungsmix, eine klare Projektorganisation und ein Kostenmanagement, das Käufer- oder Mieterwünsche sauber vom Grundausbau trennt."
+summary: "Ein Mehrfamilienhaus für einige Millionen Franken braucht von der Machbarkeit bis zum Bezug rund zweieinhalb Jahre. Wichtig sind eine Wirtschaftlichkeitsrechnung vor dem Planungsstart, ein passender Wohnungsmix, eine klare Organisation und eine saubere Trennung von Grundausbau und Käuferwünschen."
 faq:
   - q: "Wie lange dauert der Bau eines Mehrfamilienhauses?"
-    a: "Die reine Bauzeit beträgt je nach Grösse, Untergeschossen und Bauweise rund 14 bis 20 Monate. Mit Projektierung, Bewilligung und Ausschreibung sind ab Planungsstart zweieinhalb bis drei Jahre realistisch."
+    a: "Die reine Bauzeit beträgt je nach Grösse, Untergeschossen und Bauweise rund 14 bis 20 Monate, ab Planungsstart sind zweieinhalb bis drei Jahre realistisch."
   - q: "Stockwerkeigentum oder Mietwohnungen?"
-    a: "Der Verkauf im Stockwerkeigentum bringt früh Liquidität und Gewinn, erfordert aber Käuferbetreuung und Gewährleistung gegenüber vielen Parteien. Mietwohnungen bringen langfristigen Ertrag und Wertsteigerung, binden jedoch Kapital. Standort, Finanzierung und Strategie der Eigentümerschaft entscheiden."
+    a: "Stockwerkeigentum bringt früh Liquidität und Gewinn, verlangt aber Käuferbetreuung und Gewährleistung gegenüber vielen Parteien. Mietwohnungen bringen langfristigen Ertrag, binden aber Kapital. Standort, Finanzierung und Strategie entscheiden."
   - q: "Was ist bei Käuferwünschen zu beachten?"
-    a: "Sie brauchen einen festen Prozess: definierter Grundausbau mit Budgetpositionen, Stichtage für Änderungen je Bauphase, schriftliche Mehr- und Minderkostenofferten und Freigabe vor Ausführung. Ohne Stichtage gefährden Käuferwünsche den Bezugstermin aller."
+    a: "Es braucht einen definierten Grundausbau mit Budgetpositionen, Stichtage für Änderungen, schriftliche Mehr- und Minderkostenofferten und eine Freigabe vor Ausführung. Ohne Stichtage gefährden Käuferwünsche den Bezugstermin aller."
 ---
 
 ## Die Grössenordnung
 
-Mittelgrosse Projekte, typischerweise ein Mehrfamilienhaus mit 6 bis 40 Wohnungen oder ein kleineres Gewerbegebäude, liegen zwischen der Übersichtlichkeit eines Umbaus und der Organisation eines Grossprojekts. Sie brauchen ein vollständiges Planerteam, ein strukturiertes Kosten- und Terminmanagement und meist Fremdfinanzierung, aber keine eigene Projektbürokratie.
+Gemeint ist typischerweise ein Mehrfamilienhaus mit 6 bis 40 Wohnungen oder ein kleineres Gewerbegebäude. Es braucht ein vollständiges Planerteam, ein strukturiertes Kosten- und Terminmanagement und meist Fremdfinanzierung, aber keine eigene Projektbürokratie.
 
 ## 1. Wirtschaftlichkeit zuerst
 
-Vor dem ersten Strich steht die Rechnung:
+Vor dem ersten Strich steht die Rechnung.
 
 - **Anlagekosten:** Land, Erstellungskosten, Baunebenkosten, Finanzierung während der Bauzeit, Vermarktung.
 - **Ertrag:** realisierbare Hauptnutzfläche mal Marktmiete oder Verkaufspreis.
 - **Kennzahlen:** Bruttorendite bzw. Entwicklungsgewinn, Kosten pro Quadratmeter Hauptnutzfläche, Flächeneffizienz (Hauptnutzfläche im Verhältnis zur Geschossfläche).
 
-Die Flächeneffizienz wird oft unterschätzt. Ein kompakter Baukörper mit effizienter Erschliessung bringt mehr vermietbare Fläche pro investiertem Franken als jede Einsparung beim Ausbau.
+Die Flächeneffizienz wird oft unterschätzt. Ein kompakter Baukörper bringt mehr vermietbare Fläche pro Franken als jede Einsparung beim Ausbau.
 
 ## 2. Wohnungsmix und Standard
 
@@ -43,11 +43,11 @@ Wohnungsmix, Wohnungsgrössen und Ausbaustandard richten sich nach Standort und 
 | Fachplaner | Tragwerk, Haustechnik, Bauphysik, Brandschutz, Geologie |
 | Vermarktung | Positionierung, Verkauf oder Erstvermietung |
 
-Wichtig ist eine Stelle für die Gesamtkoordination der Fachplaner, besonders der Haustechnik: Steigzonen, Durchbrüche und Technikräume sind die häufigste Quelle von Kollisionen.
+Eine Stelle muss die Fachplaner koordinieren, besonders die Haustechnik. Steigzonen, Durchbrüche und Technikräume sind die häufigste Quelle von Kollisionen.
 
 ## 4. Kosten und Vergabe
 
-In dieser Grössenordnung sind sowohl Einzelvergabe als auch GU üblich. Mit Einzelvergabe behält die Bauherrschaft Einfluss auf Qualität und Unternehmerwahl und profitiert von Vergabeerfolgen; der GU bietet früh einen Fixpreis. Bei Stockwerkeigentum mit vielen Käuferwünschen ist die Flexibilität der Einzelvergabe oft ein Vorteil.
+Üblich sind Einzelvergabe und GU. Mit Einzelvergabe behält die Bauherrschaft Einfluss auf Qualität und Unternehmerwahl und profitiert von Vergabeerfolgen, der GU bietet früh einen Fixpreis. Bei Stockwerkeigentum mit vielen Käuferwünschen ist die Flexibilität der Einzelvergabe oft ein Vorteil.
 
 Der Kostenvoranschlag wird nach der Vergabe von Baumeister, Fenstern, Haustechnik und Fassade revidiert. Dann sind rund zwei Drittel der Kosten durch Verträge gesichert.
 

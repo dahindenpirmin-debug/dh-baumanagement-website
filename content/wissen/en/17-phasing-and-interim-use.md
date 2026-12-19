@@ -1,22 +1,22 @@
 ---
 id: "etappierung"
-title: "Phasing and interim use: how a site funds itself during development"
-description: "How to cut stages on a commercial or industrial site, how interim uses secure income, and what to watch for in contracts, permits and infrastructure in Switzerland."
+title: "Phasing and interim use in site development"
+description: "How to cut stages on a commercial site, how interim uses secure income, and what to watch for in contracts, permits and infrastructure."
 category: "Site development"
 date: "2026-11-25"
-summary: "Phasing makes a long-term site development financeable and controllable: each stage is a self-contained project with its own budget, permit and working infrastructure. Interim uses secure income and activity until construction starts, but require fixed-term leases, a check under building law and clear rules on investment and reinstatement."
+summary: "Stages make a long site development financeable and controllable. Each is a self-contained project with its own budget, permit and working infrastructure. Interim uses bring income until construction starts, but need fixed-term leases, a permit check and clear rules on investment and reinstatement."
 faq:
   - q: "Does an interim use need a building permit?"
     a: "Often yes. A change of use generally requires a permit even where little is altered physically, for example when a warehouse becomes an event venue or sports facility. Fire protection, escape routes, noise and parking are reassessed."
   - q: "How do I stop interim users from blocking the development?"
-    a: "With fixed-term leases and a clearly communicated end date, early information and realistic deadlines. Commercial tenants may in some circumstances request an extension of the lease; allow for this in the schedule and structure it properly in legal terms."
+    a: "With fixed-term leases, a clearly communicated end date and realistic deadlines. Commercial tenants may in some cases request an extension, which schedule and lease must allow for."
   - q: "How large should a stage be?"
     a: "Large enough to work economically and operationally on its own, and small enough to be let and financed in the current market. In practice the size often follows an anchor tenant or the area that will be absorbed in two to three years."
 ---
 
 ## What stages are for
 
-Hardly any owner can or wants to rebuild an entire site in one go. Stages spread investment and risk, keep existing buildings earning, and allow lessons from each stage to feed into the next. The precondition is a master plan ensuring that the sum of stages forms a working whole.
+Hardly any owner rebuilds an entire site in one go. Stages spread investment and risk, keep existing buildings earning and let each stage inform the next. A master plan ensures that the stages form a working whole.
 
 ## How to cut stages
 
@@ -42,7 +42,7 @@ Each stage ends in a defined state:
 
 ## Interim use: income instead of vacancy
 
-Years often lie between the last regular tenant moving out and the start of construction. Vacancy costs money for heating, insurance and security, and brings vandalism and a loss of image. Interim uses generate income during this time.
+Years often lie between the last tenant moving out and the start of construction. Vacancy costs heating, insurance and security and invites vandalism. Interim uses generate income during this time.
 
 | Suitable interim uses | What to watch |
 |---|---|
@@ -62,7 +62,7 @@ Years often lie between the last regular tenant moving out and the start of cons
 
 ### Permits and safety
 
-Clarify early with the municipality whether the interim use requires a permit and whether a time-limited permit is possible. The owner remains responsible for building safety: electrical installations, fire protection and structural safety must suffice for the new use. A short safety walk-through with a record before move-in is worthwhile.
+Clarify early with the municipality whether the interim use requires a permit and whether a time-limited permit is possible. The owner remains responsible for safety. Electrics, fire protection and structure must suffice for the new use. A short safety walk-through with a record before move-in is worthwhile.
 
 ## Do not forget the existing buildings
 

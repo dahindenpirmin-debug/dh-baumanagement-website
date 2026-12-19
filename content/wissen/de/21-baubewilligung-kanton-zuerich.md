@@ -1,17 +1,17 @@
 ---
 id: "baubewilligung-zuerich"
-title: "Baubewilligung im Kanton Zürich: Ablauf, Fristen und Unterschiede zu Luzern"
-description: "So läuft das Baubewilligungsverfahren im Kanton Zürich: eBaugesucheZH, Aussteckung, 20 Tage Auflage, Zustellungsbegehren, Rekurs, dazu Tipps für Bauherrschaften."
+title: "Baubewilligung im Kanton Zürich: Ablauf und Fristen"
+description: "So läuft das Baubewilligungsverfahren im Kanton Zürich: eBaugesucheZH, Aussteckung, 20 Tage Auflage, Zustellungsbegehren und Rekurs, mit Tipps."
 category: "Grundlagen"
 date: "2026-11-25"
-summary: "Im Kanton Zürich wird das Baugesuch beim Bauamt der Standortgemeinde eingereicht, ausgesteckt und während 20 Tagen öffentlich bekannt gemacht. Anders als in vielen Kantonen gibt es keine Einsprache: Wer sich wehren will, muss innert dieser 20 Tage die Zustellung des baurechtlichen Entscheids verlangen und kann danach innert 30 Tagen Rekurs beim Baurekursgericht erheben. Für kleine Vorhaben ohne Drittinteressen gibt es das Anzeigeverfahren mit einer Behandlungsfrist von 30 Tagen."
+summary: "Im Kanton Zürich geht das Baugesuch an das Bauamt der Gemeinde, wird ausgesteckt und 20 Tage öffentlich bekannt gemacht. Eine Einsprache gibt es nicht. Wer sich wehren will, verlangt innert 20 Tagen den Entscheid und kann danach innert 30 Tagen Rekurs erheben. Kleine Vorhaben laufen im Anzeigeverfahren mit 30 Tagen Frist."
 faq:
   - q: "Gibt es im Kanton Zürich eine Einsprache gegen Baugesuche?"
     a: "Nein. Betroffene verlangen innert 20 Tagen seit der öffentlichen Bekanntmachung die Zustellung des baurechtlichen Entscheids. Nur wer das getan hat, kann nach dem Entscheid innert 30 Tagen Rekurs beim Baurekursgericht erheben."
   - q: "Muss das Baugesuch in Zürich elektronisch eingereicht werden?"
-    a: "Viele Gemeinden nehmen Baugesuche bereits über die Plattform eBaugesucheZH entgegen. Ab dem 1. April 2027 müssen im Kanton Zürich sämtliche Baugesuche über diese Plattform eingereicht werden."
+    a: "Viele Gemeinden nehmen Gesuche bereits über eBaugesucheZH entgegen. Ab dem 1. April 2027 müssen alle Baugesuche im Kanton Zürich über diese Plattform eingereicht werden."
   - q: "Was ist das Anzeigeverfahren?"
-    a: "Ein vereinfachtes Verfahren für kleinere Bauvorhaben, bei denen keine Interessen Dritter berührt werden. Aussteckung und öffentliche Bekanntmachung entfallen, die Behandlungsfrist beträgt 30 Tage."
+    a: "Ein vereinfachtes Verfahren für kleinere Vorhaben, die keine Interessen Dritter berühren. Aussteckung und Bekanntmachung entfallen, die Behandlungsfrist beträgt 30 Tage."
 ---
 
 ## Der Ablauf in sechs Schritten
@@ -37,7 +37,7 @@ In den meisten Kantonen erheben Nachbarn während der Auflage Einsprache. Züric
 | Zustellung des baurechtlichen Entscheids verlangen | 20 Tage seit der öffentlichen Bekanntmachung | Nachbarn und andere Betroffene |
 | Rekurs beim Baurekursgericht | 30 Tage seit Zustellung des Entscheids | wer die Zustellung verlangt hat, und die Bauherrschaft selbst |
 
-Für Bauherrschaften hat das eine praktische Folge: Nach Ablauf der 20 Tage wissen sie, ob überhaupt jemand rekursberechtigt ist. Hat niemand die Zustellung verlangt, entfällt das Risiko eines Nachbarrekurses in aller Regel.
+Für die Bauherrschaft heisst das, dass sie nach 20 Tagen weiss, ob jemand rekursberechtigt ist. Hat niemand die Zustellung verlangt, entfällt das Risiko eines Nachbarrekurses in aller Regel.
 
 ## Welches Verfahren gilt?
 
@@ -47,7 +47,7 @@ Für Bauherrschaften hat das eine praktische Folge: Nach Ablauf der 20 Tage wiss
 | Anzeigeverfahren | kleinere Vorhaben, die keine Interessen Dritter berühren | ohne Aussteckung und Bekanntmachung, Behandlungsfrist 30 Tage |
 | Meldeverfahren | bestimmte Anlagen, etwa Solaranlagen | Meldung spätestens 30 Tage vor Baubeginn |
 
-Welches Verfahren im Einzelfall anwendbar ist, entscheidet das Bauamt. Eine kurze Anfrage vor der Planung spart Zeit.
+Welches Verfahren gilt, entscheidet das Bauamt. Eine kurze Anfrage vor der Planung spart Zeit.
 
 ## Unterschiede zum Kanton Luzern
 
@@ -70,8 +70,8 @@ Wer in beiden Kantonen baut, sollte die Begriffe nicht übertragen: Ein Zürcher
 
 ## Zeit realistisch einplanen
 
-Zur reinen Verfahrensdauer kommen die Erarbeitung des Gesuchs, die 20 Tage Auflage, bei einem Zustellungsbegehren die 30 Tage Rekursfrist und die Erfüllung der Auflagen vor der Baufreigabe. Wird Rekurs erhoben, verlängert sich das Verfahren um Monate. Wir empfehlen, im Terminplan zwischen Baueingabe und Baubeginn bei einem mittleren Projekt mindestens ein halbes Jahr vorzusehen und die Ausschreibung parallel vorzubereiten.
+Zum Verfahren kommen die Erarbeitung des Gesuchs, die 20 Tage Auflage, allenfalls die 30 Tage Rekursfrist und die Erfüllung der Auflagen. Ein Rekurs verlängert das Verfahren um Monate. Planen Sie bei einem mittleren Projekt zwischen Baueingabe und Baubeginn mindestens ein halbes Jahr ein und bereiten Sie die Ausschreibung parallel vor.
 
 ## Unser Beitrag
 
-Wir koordinieren Planer und Bauamt, bereiten die Unterlagen für die Eingabe vor, führen den Terminplan über Auflage und Rekursfrist und stimmen die Ausschreibung so ab, dass nach der Baufreigabe ohne Verzug begonnen werden kann.
+Wir koordinieren Planer und Bauamt, bereiten die Eingabe vor, führen den Terminplan über Auflage und Rekursfrist und stimmen die Ausschreibung so ab, dass nach der Baufreigabe sofort begonnen werden kann.

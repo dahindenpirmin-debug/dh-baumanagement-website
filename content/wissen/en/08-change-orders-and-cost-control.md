@@ -1,17 +1,17 @@
 ---
 id: "nachtraege"
-title: "Change orders and cost control: keeping the construction budget in hand"
-description: "How change orders arise, how to review them, and how a monthly cost control with forecast is structured, with practical guidance for owners building in Switzerland."
+title: "Change orders and cost control: keeping the budget in hand"
+description: "How change orders arise, how to review them and what a monthly cost control with forecast looks like."
 category: "Costs & contracts"
 date: "2026-11-25"
-summary: "Change orders (Nachträge) arise from owner changes, design gaps or unforeseen conditions. They are not a sign of a bad project, but they need a fixed process: notify in writing, check entitlement and price, approve before execution. Together with a monthly cost control showing awards, change orders and forecast, the owner keeps the final cost in view at all times."
+summary: "Change orders arise from owner changes, design gaps or surprises on site. They are notified in writing, checked and approved before the work is done. With a monthly cost control and forecast, the owner keeps the final cost in view."
 faq:
   - q: "Do I have to pay every change order?"
     a: "No. A change order is only owed if the work is not already included in the contract and was ordered by the owner or its authorised site manager, or if contract or law provides for additional payment. Entitlement is checked first, then price."
   - q: "How are change order prices determined?"
-    a: "Under SIA 118, primarily from the unit prices and pricing basis of the original offer. It is therefore worth requesting the contractor’s price analysis and daywork rates at award."
+    a: "Under SIA 118, mainly from the unit prices and pricing of the original offer. Ask for the price analysis and daywork rates at award."
   - q: "What is daywork?"
-    a: "Work paid by time and materials (hours, material, plant) rather than fixed prices. It should only be carried out on the site manager’s instruction and documented with daily or weekly signed reports."
+    a: "Work paid by time and materials (hours, material, plant). It should only be done on the site manager’s instruction, with daily or weekly signed reports."
 ---
 
 ## Where change orders come from
@@ -55,7 +55,7 @@ The most important figure is the **forecast**, not payments to date. A project t
 
 ## Contingency and award savings
 
-When work is let below estimate, the saving should not seep away silently. We carry them together with the contingency as a separate item. The owner then decides consciously whether the money covers extra cost elsewhere, funds additional wishes or is saved.
+When work is let below estimate, the saving should not seep away silently. We carry it with the contingency as a separate item, so the owner decides consciously how the money is used.
 
 ## Invoice checking
 

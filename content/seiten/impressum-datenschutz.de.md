@@ -45,11 +45,11 @@ Die Online-Rechner rechnen direkt in Ihrem Browser. Ihre Eingaben erreichen uns 
 
 Diese Website setzt keine Cookies zu Analyse- oder Werbezwecken und verwendet kein Tracking. Schriften, Skripte und Karten liefern wir von unserem eigenen Auftritt aus; es werden keine Inhalte von Google Fonts, Google Maps oder sozialen Netzwerken eingebettet. Erst wenn Sie einen Link zu einem solchen Anbieter anklicken, gelten dessen Bestimmungen.
 
-Um ein Rechner-Resultat ins Kontaktformular zu übernehmen, wird es kurzzeitig im Zwischenspeicher Ihres Browsers abgelegt und danach gelöscht. Die Formulare enthalten eine einfache Sicherheitsfrage als Spamschutz. Sie wird in Ihrem Browser geprüft.
+Um ein Rechner-Resultat ins Kontaktformular zu übernehmen, wird es kurzzeitig im Zwischenspeicher Ihres Browsers abgelegt und danach gelöscht. Die Formulare enthalten eine einfache Sicherheitsfrage gegen Spam, die Ihr Browser prüft.
 
 ### Hosting und Bekanntgabe ins Ausland
 
-Die Website wird von Netlify, Inc. (USA) bereitgestellt. Der Anbieter bearbeitet in unserem Auftrag die Verbindungsdaten sowie die über die Formulare übermittelten Angaben und leitet uns diese per E-Mail weiter. Dabei können Daten in den USA und in weiteren Ländern bearbeitet werden, in denen der Anbieter oder seine Unterauftragnehmer Rechenzentren betreiben. Netlify prüft die über die Formulare eingehenden Angaben zudem automatisch auf Spam, bevor sie an uns weitergeleitet werden. Wir geben Ihre Daten sonst nicht an Dritte weiter, ausser wenn es für die Bearbeitung Ihrer Anfrage nötig ist oder wir gesetzlich dazu verpflichtet sind.
+Die Website wird von Netlify, Inc. (USA) bereitgestellt. Netlify bearbeitet in unserem Auftrag die Verbindungsdaten und die Formularangaben, prüft diese automatisch auf Spam und leitet sie uns per E-Mail weiter. Dabei können Daten in den USA und in weiteren Ländern bearbeitet werden, in denen der Anbieter oder seine Unterauftragnehmer Rechenzentren betreiben. Wir geben Ihre Daten sonst nicht an Dritte weiter, ausser wenn es für die Bearbeitung Ihrer Anfrage nötig ist oder wir gesetzlich dazu verpflichtet sind.
 
 ### E-Mail
 

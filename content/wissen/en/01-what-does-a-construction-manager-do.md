@@ -1,23 +1,23 @@
 ---
 id: "baumanagement"
 title: "What does a construction manager do in Switzerland?"
-description: "Construction management (Baumanagement) explained: tasks from cost planning to acceptance, and how it differs from architect, site manager, general contractor and owner’s representative."
+description: "Construction management explained: tasks from cost planning to acceptance, and how it differs from architect, general contractor and owner’s representative."
 category: "Fundamentals"
 date: "2026-11-25"
 featured: true
-summary: "In Switzerland, a construction manager (Baumanagement) runs the organisational, financial and scheduling side of a building project: planning and controlling costs, tendering works, coordinating designers and contractors, managing the site and ensuring proper acceptance. The architect designs and the construction manager delivers, while the decisions stay with the owner."
+summary: "A construction manager plans and controls costs, tenders the works, manages the site and ensures proper acceptance. The architect designs, the construction manager delivers, and the owner makes the decisions."
 faq:
   - q: "What is the difference between construction management and site management?"
-    a: "Site management (Bauleitung) supervises execution on site. Construction management is broader: it also covers cost planning, tendering, award, contracts, scheduling and cost control across the whole project."
+    a: "Site management (Bauleitung) supervises execution on site. Construction management also covers cost planning, tendering, award, contracts and scheduling across the whole project."
   - q: "Do I need a construction manager if I have an architect?"
-    a: "Many architecture firms provide both. For projects under cost or schedule pressure, for commercial and industrial buildings, or where the architect specialises in design, delivery is often awarded to a specialised construction manager."
+    a: "Many architecture firms provide both. Under cost or schedule pressure, for commercial and industrial buildings, or where the firm specialises in design, delivery often goes to a separate construction manager."
   - q: "How much does construction management cost?"
-    a: "The fee depends on construction cost, complexity and scope and is agreed on a time basis or as a lump sum. A clear scope of services by SIA phase is important so that offers can be compared."
+    a: "The fee depends on construction cost, complexity and scope and is agreed on a time basis or as a lump sum. A clear scope by SIA phase makes offers comparable."
 ---
 
 ## What it is about
 
-A construction manager makes sure that drawings become a building within the agreed budget, on the agreed date and at the quality ordered. The construction manager is where owner, architect, specialist engineers, authorities and contractors come together.
+A construction manager makes sure that drawings become a building within the agreed budget, date and quality. It coordinates owner, architect, engineers, authorities and contractors.
 
 ## Core tasks
 
@@ -42,7 +42,7 @@ A construction manager makes sure that drawings become a building within the agr
 | Owner’s representative | Represents the owner towards all parties, steers and controls | Owner |
 | General / total contractor | Owes the finished building at a price and date | The contractor itself |
 
-The main difference is that the construction manager acts as a fiduciary on the owner’s side and does not earn a margin on the contractors’ work. Savings from tendering go entirely to the owner. In the general contractor model the owner buys price certainty and gives up transparency and influence in return.
+The construction manager acts as a fiduciary on the owner’s side and earns no margin on the contractors’ work. That is the main difference. Savings go entirely to the owner. In the general contractor model the owner buys price certainty and gives up transparency and influence in return.
 
 ## When a specialised construction manager pays off
 
@@ -53,4 +53,4 @@ The main difference is that the construction manager acts as a fiduciary on the 
 
 ## How to recognise good construction management
 
-Good construction management updates the cost report every month, keeps minutes with clear actions and dates, and reviews change orders before the work is done. The site manager is present on site and not just available by phone. When selecting, ask for comparable references and for the person who will actually run your project.
+Good construction management updates the cost report every month, keeps minutes with clear actions and reviews change orders before the work is done. The site manager is present on site. When selecting, ask for comparable references and for the person who will actually run your project.

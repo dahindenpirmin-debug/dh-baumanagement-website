@@ -49,7 +49,7 @@ To carry a calculator result over into the contact form, it is stored briefly in
 
 ### Hosting and disclosure abroad
 
-The website is provided by Netlify, Inc. (USA). On our behalf, the provider processes connection data and the details submitted through the forms and forwards them to us by email. Data may be processed in the USA and in other countries where the provider or its sub-processors operate data centres. Netlify also automatically checks the details submitted through the forms for spam before forwarding them to us. Otherwise we do not pass your data on to third parties unless this is necessary to handle your enquiry or we are legally obliged to do so.
+The website is provided by Netlify, Inc. (USA). On our behalf, Netlify processes connection data and form submissions, checks them automatically for spam and forwards them to us by email. Data may be processed in the USA and in other countries where the provider or its sub-processors operate data centres. Otherwise we do not pass your data on to third parties unless this is necessary to handle your enquiry or we are legally obliged to do so.
 
 ### Email
 

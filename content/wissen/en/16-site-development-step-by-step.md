@@ -1,24 +1,24 @@
 ---
 id: "arealentwicklung"
-title: "Site development step by step: from legacy estate to a location with a future"
-description: "How industrial and commercial sites in Switzerland are developed over years: analysis, use strategy, master plan, planning law, economics, phasing and organisation."
+title: "Site development step by step"
+description: "How industrial and commercial sites are developed over years: analysis, use strategy, master plan, planning law, phasing and organisation."
 category: "Site development"
 date: "2026-11-25"
 featured: true
 tool: "areal"
-summary: "A site development consists of many individual projects spread over ten years or more. It starts with an honest analysis of existing assets, law and market, moves through a use strategy to a master plan, and is delivered in stages that each stand on their own feet. Success factors are robust access, flexible building plots, ongoing income from existing buildings and an ownership that decides for the long term."
+summary: "A site development consists of many projects over ten years or more. It starts with an analysis of buildings, law and market, moves through a use strategy to a master plan and is delivered in self-supporting stages. Good access, flexible plots, ongoing income and an ownership able to decide are key."
 faq:
   - q: "How long does a site development take?"
-    a: "From first analysis to completion of the last stage, usually ten to twenty years. First measures in existing buildings are often visible after one to two years; if rezoning or a special land-use plan is needed, several years of planning procedure are added."
+    a: "Usually ten to twenty years to the last stage. First measures are often visible after one to two years. Rezoning or a special land-use plan adds several years."
   - q: "Does a site development require rezoning?"
-    a: "Not necessarily. Many sites can be densified and renewed within the existing industrial zone. Rezoning or a special development plan becomes necessary when new uses such as housing are added or standard rules are insufficient. Planning gains trigger a value-capture levy."
+    a: "Not necessarily. Many sites can be densified and renewed within the existing industrial zone. Rezoning or a special development plan is needed when housing is added, for example, or standard rules are insufficient. Planning gains trigger a value-capture levy."
   - q: "What is a master plan?"
     a: "An informal plan that sets the long-term structure of the site: access, building plots, open spaces, distribution of uses and stages. It is not legally binding but guides every individual project and underpins discussions with authorities."
 ---
 
 ## What distinguishes site development from a construction project
 
-A construction project has a start, a budget and a handover. A site lives on while it is being rebuilt: tenants come and go, markets change, and so do regulations. What is needed is therefore a structure that allows for different developments, not a finished picture.
+A construction project has a start, a budget and a handover. A site lives on while it is being rebuilt, as tenants, markets and regulations change. What is needed is a structure that allows for different developments, not a finished picture.
 
 ## Phase 1: Analysis
 
@@ -50,7 +50,7 @@ Site-wide energy supply, for example a heat network using waste heat, photovolta
 
 ## Phase 4: Secure planning rights
 
-If standard rules suffice, stages can proceed directly with building applications. Otherwise a special development plan or rezoning is needed. These procedures take two to five years, require close cooperation with municipality and canton and trigger a value-capture levy where additional use is granted. Early dialogue with authorities and neighbours is more than courtesy here. It is part of risk management.
+If standard rules suffice, stages can proceed directly with building applications. Otherwise a special development plan or rezoning is needed. These procedures take two to five years, require close cooperation with municipality and canton and trigger a value-capture levy where additional use is granted. Early dialogue with authorities and neighbours reduces the risk.
 
 ## Phase 5: Economics and phasing
 
@@ -65,7 +65,7 @@ The investment appraisal shows cost, income and funding need per stage, and the 
 
 ## Phase 6: Organisation
 
-Site developments rarely fail on technology, often on organisation. They need an ownership capable of deciding, an overall project manager as permanent point of contact, and annual site reporting: status of master plan, letting, investments, risks, next steps.
+Site developments rarely fail on technology, often on organisation. They need an ownership capable of deciding, an overall project manager as permanent point of contact, and an annual report on master plan, letting, investments, risks and next steps.
 
 ## Our role
 

@@ -1,22 +1,22 @@
 ---
 id: "abnahme"
-title: "Acceptance and defects in Swiss construction: what applies since 2026"
-description: "The acceptance procedure, defect rights under the Code of Obligations and SIA 118, and the changes to Swiss construction contract law since 1 January 2026: 60-day notice period, mandatory right to rectification."
+title: "Acceptance and defects: what applies since 2026"
+description: "Acceptance, defect rights under the Code of Obligations and SIA 118, and what applies since 1 January 2026: 60-day notice period, mandatory rectification."
 category: "Costs & contracts"
 date: "2026-11-25"
-summary: "On acceptance the building passes into the owner’s care and the defect periods start to run. For contracts concluded from 1 January 2026, a statutory 60-day notice period applies to buildings and cannot be shortened, and the right to rectification free of charge can no longer be excluded. SIA Standard 118 additionally grants a two-year notice period; defect claims for buildings become time-barred after five years."
+summary: "On acceptance the owner takes over the work and the defect periods start. For contracts from 1 January 2026 a mandatory 60-day notice period applies to buildings, and the right to free rectification can no longer be excluded. SIA 118 adds a two-year notice period; claims become time-barred after five years."
 faq:
   - q: "Does the new law apply to my existing contract?"
-    a: "The revised provisions apply to contracts concluded on or after 1 January 2026. Earlier contracts remain under the previous law. There, defects must in principle be notified immediately on discovery unless SIA 118 has been agreed."
+    a: "The new law applies to contracts from 1 January 2026. Earlier contracts remain under the previous law, where defects must in principle be notified immediately on discovery unless SIA 118 has been agreed."
   - q: "What is the difference between acceptance and handover?"
     a: "Acceptance is the legal inspection and taking-over of the work from the contractor. Handover to users, tenants or buyers is a separate step with its own record."
   - q: "May I withhold payment because of defects?"
-    a: "With material defects, acceptance can be deferred. With minor defects the work is accepted and a reasonable amount retained until rectification. In addition, a guarantee from a financial institution usually secures the defect rights."
+    a: "With material defects, acceptance can be deferred. With minor defects the work is accepted and a reasonable amount retained until rectification. A bank guarantee usually secures the defect rights as well."
 ---
 
 ## Why acceptance matters so much
 
-Three things happen at once on acceptance: the work is deemed delivered, risk passes to the owner, and the notice and limitation periods begin. A carefully prepared acceptance is therefore much more than a formality. For quality, it is the most important moment in the whole project.
+On acceptance the work is deemed delivered, risk passes to the owner, and the notice and limitation periods begin. For quality, it is therefore the most important moment in the whole project.
 
 ## Procedure under SIA 118
 
@@ -40,7 +40,7 @@ With separate trades, acceptance takes place trade by trade. Technical systems a
 | Limitation | five years for immovable works | five years from acceptance |
 | Deliberately concealed defects | ten years | ten years |
 
-The 60-day period is mandatory: shorter periods in contracts or general terms are ineffective.
+The 60-day period is mandatory. Shorter periods in contracts or general terms are ineffective.
 
 ## What else the 2026 revision brings
 
@@ -60,4 +60,4 @@ Where there is a defect, the owner may under the Code of Obligations demand rect
 
 ## Before the warranty expires
 
-We recommend a systematic inspection about three months before the two-year notice period ends, and another before the five years expire. Defects documented and notified by then remain secured; the guarantee is only released after rectification.
+We recommend an inspection about three months before the two-year notice period ends, and another before the five years expire. What is documented and notified by then remains secured, and the guarantee is only released after rectification.

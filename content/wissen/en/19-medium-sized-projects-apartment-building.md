@@ -1,22 +1,22 @@
 ---
 id: "mittlere-projekte"
-title: "Medium-sized projects: building an apartment block from feasibility to handover"
-description: "How a new apartment building in Switzerland proceeds for investors, cooperatives and private owners: economics, project organisation, cost, schedule, marketing, handover."
+title: "Building an apartment block: from idea to handover"
+description: "How a new apartment building proceeds: economics, organisation, cost, schedule, marketing and handover, for investors, cooperatives and private owners."
 category: "Project sizes"
 date: "2026-11-25"
-summary: "An apartment building costing a few million francs takes around two and a half years from feasibility to occupation. What matters is a sound financial appraisal before design starts, a unit mix matched to the target group, a clear project organisation and cost management that cleanly separates buyer or tenant options from the base specification."
+summary: "An apartment building costing a few million francs takes around two and a half years from feasibility to occupation. What matters is a financial appraisal before design starts, a suitable unit mix, clear organisation and a clean separation of base specification and buyer options."
 faq:
   - q: "How long does it take to build an apartment block?"
-    a: "Pure construction time is roughly 14 to 20 months depending on size, basements and construction method. Including design, permit and tendering, two and a half to three years from the start of design is realistic."
+    a: "Pure construction time is roughly 14 to 20 months depending on size, basements and construction method. From the start of design, two and a half to three years is realistic."
   - q: "Condominiums or rental apartments?"
     a: "Selling as condominiums brings early liquidity and profit but requires buyer management and warranty towards many parties. Rental brings long-term income and appreciation but ties up capital. Location, financing and the owner’s strategy decide."
   - q: "What should be considered with buyer options?"
-    a: "They need a fixed process: a defined base specification with allowances, cut-off dates for changes per construction stage, written offers for extra and reduced cost, and approval before execution. Without cut-off dates, buyer options endanger everyone’s move-in date."
+    a: "You need a defined base specification with allowances, cut-off dates for changes, written offers for extra and reduced cost, and approval before execution. Without cut-off dates, buyer options endanger everyone’s move-in date."
 ---
 
 ## The order of magnitude
 
-Medium-sized projects, typically an apartment building with 6 to 40 units or a smaller commercial building, sit between the clarity of a conversion and the organisation of a large project. They need a full design team, structured cost and schedule management and usually external financing, but no project bureaucracy of their own.
+This typically means an apartment building with 6 to 40 units or a smaller commercial building. It needs a full design team, structured cost and schedule management and usually external financing, but no project bureaucracy of their own.
 
 ## 1. Economics first
 
@@ -47,7 +47,7 @@ One party must coordinate all engineers, especially building services: risers, p
 
 ## 4. Cost and procurement
 
-At this scale both separate trades and a general contractor are common. With separate trades the owner keeps influence on quality and choice of firms and benefits from award savings; the general contractor offers an early fixed price. For condominiums with many buyer options, the flexibility of separate trades is often an advantage.
+Both separate trades and a general contractor are common. With separate trades the owner keeps influence on quality and choice of firms and benefits from award savings; the general contractor offers an early fixed price. For condominiums with many buyer options, the flexibility of separate trades is often an advantage.
 
 The cost plan is revised after awarding groundworks and structure, windows, building services and façade. By then around two-thirds of the cost is secured by contract.
 
