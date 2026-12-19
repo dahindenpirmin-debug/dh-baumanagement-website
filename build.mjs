@@ -40,6 +40,8 @@ const VER = crypto.createHash('md5').update(['src/assets/css/style.css', 'src/as
 function write(urlPath, html) {
   const file = path.join(OUT, urlPath.endsWith('/') ? urlPath + 'index.html' : urlPath);
   fs.mkdirSync(path.dirname(file), { recursive: true });
+  // Satzregel: «&» nie allein am Zeilenende – im HTML-Text geschütztes Leerzeichen nach & (nicht in <script>)
+  if (file.endsWith('.html')) html = html.split(/(<script[\s\S]*?<\/script>)/).map((part, i) => (i % 2 ? part : part.replace(/&amp; /g, '&amp;&nbsp;').replace(/ & /g, ' &amp;&nbsp;'))).join('');
   fs.writeFileSync(file, html);
 }
 function parseCSV(text) {
@@ -225,7 +227,7 @@ const grafik = (name, lang, alt) => (exists(`src/images/grafiken/${name}-${lang}
 const profileUrl = (lang, v) => '/downloads/' + profileFile(lang, v);
 const anyVol = () => projects.some((p) => p.vol);
 const profileBox = (lang) => `<section class="alt"><div class="wrap download"><div><h2>${T[lang].profil.h}</h2><p>${T[lang].profil.p}</p></div><div class="btns"><a class="btn ghost" href="${profileUrl(lang)}" download>${T[lang].profil.b1}</a><a class="btn ghost" href="${profileUrl(lang, 'portfolio')}" download>${T[lang].profil.b2}</a></div></div></section>`;
-const pageHead = (h1, lead, crumbs) => `<section class="page-head"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
+const pageHead = (h1, lead, crumbs) => `<section class="page-head"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1${String(h1).split(/\s+/).some((w) => w.length >= 20) ? ' class="long"' : ''}>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
 
 /* ---------- Bausteine ---------- */
 const KT = { ZH: 'Zürich', BE: 'Bern', LU: 'Luzern', UR: 'Uri', SZ: 'Schwyz', OW: 'Obwalden', NW: 'Nidwalden', GL: 'Glarus', ZG: 'Zug', FR: 'Freiburg', SO: 'Solothurn', BS: 'Basel-Stadt', BL: 'Basel-Landschaft', SH: 'Schaffhausen', AR: 'Appenzell Ausserrhoden', AI: 'Appenzell Innerrhoden', SG: 'St. Gallen', GR: 'Graubünden', AG: 'Aargau', TG: 'Thurgau', TI: 'Tessin', VD: 'Waadt', VS: 'Wallis', NE: 'Neuenburg', GE: 'Genf', JU: 'Jura' };

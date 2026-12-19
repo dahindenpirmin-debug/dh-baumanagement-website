@@ -196,7 +196,6 @@ address { font-style: normal; margin-bottom: 1em; }
 @media (max-width: 700px) {
   body { font-size: 16px; }
   .hero h1 { max-width: none; }
-  h1 { hyphens: auto; }
   section { padding: 44px 0; }
   .wrap { padding: 0 18px; }
   .bar { min-height: 64px; } .logo img { height: 34px; }
@@ -497,3 +496,9 @@ section[id^="thema-"] .card .tag { display: none; } /* Thema steht schon als Abs
 .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 input, select, textarea { scroll-margin-top: 110px; } /* Fokus auf ein Fehlerfeld: nicht unter dem festen Kopf */
+/* Keine Trennung mitten im Wort (auch nicht in Titeln); sehr lange Wörter im Titel: kleinere Schrift auf dem Handy */
+h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
+@media (max-width: 480px) { h1.long { font-size: clamp(1.3rem, 6.3vw, 1.7rem); } }
+a[href^="tel:"] { white-space: nowrap; }
+@media (max-width: 900px) { .logo { padding: 5px 0; } }
+@media (max-width: 700px) { .res-head span, .seg legend, .field span { font-size: .85rem; } }
