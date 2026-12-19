@@ -232,9 +232,8 @@ address { font-style: normal; margin-bottom: 1em; }
 .grafik-sec { padding-bottom: 0; }
 
 /* Kategorie-Illustrationen: goldenes Objekt auf kleiner blauer Kachel */
-.art { display: flex; align-items: center; justify-content: center; width: 76px; height: 76px; border-radius: 8px; background: var(--ink); margin-bottom: 16px; flex: none; }
-.art svg { width: 54px; height: auto; display: block; }
-.service .art { width: 96px; height: 96px; } .service .art svg { width: 70px; }
+.art { display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; border-radius: 8px; background: var(--ink); margin-bottom: 18px; flex: none; }
+.art svg { width: 68px; height: auto; display: block; }
 .ph { background: var(--ink); } .ph svg { width: 42%; height: auto; }
 .grafik img { max-width: 940px; margin: 0 auto; }
 
@@ -272,7 +271,7 @@ address { font-style: normal; margin-bottom: 1em; }
 .art { --art-bg: #f5f3ee; background: var(--art-bg); }
 .alt .art, .card .art { --art-bg: #f5f3ee; }
 .alt .card .art { --art-bg: #f5f3ee; }
-.service .art { width: 104px; height: 104px; } .service .art svg { width: 78px; }
+.service .art { width: 112px; height: 112px; } .service .art svg { width: 92px; }
 .ph { --art-bg: #f5f3ee; background: var(--art-bg); }
 
 /* Karte: Kantone anklickbar, Zoom */
@@ -463,7 +462,7 @@ html.lb-open { overflow: hidden; }
   /* Karten mit Illustration: Bild links, Text rechts (kürzere Seiten auf dem Handy) */
   .card-body:has(> .art) { display: grid; grid-template-columns: 64px 1fr; column-gap: 16px; align-content: start; padding: 18px; }
   .card-body > .art { grid-row: 1 / span 3; width: 64px; height: 64px; margin: 0; }
-  .card-body > .art svg { width: 46px; }
+  .card-body > .art svg { width: 54px; }
   .card-body:has(> .art) > * { grid-column: 2; } .card-body:has(> .art) > .art { grid-column: 1; }
   .card-body:has(> .art) h3 { font-size: 1.08rem; }
   /* Galerie: zwei Spalten, erstes Bild breit */
@@ -544,3 +543,38 @@ a[href^="tel:"] { white-space: nowrap; }
 .zg-nav-sec { padding-top: 40px; padding-bottom: 48px; }
 .zg-nav .card { text-decoration: none; color: inherit; }
 .zg-nav .card:hover h3 { color: var(--accent-dark); }
+
+/* Runde 2 Design: Illustrationen einheitlich, Karte und Filter nebeneinander, Tippflächen */
+.zg-head { display: flex; align-items: center; gap: 20px; margin-bottom: .6em; }
+.zg-head .art { margin: 0; width: 76px; height: 76px; } .zg-head .art svg { width: 62px; }
+.zg-sec .zg-head h2 { margin: 0; }
+.pdflink { margin: 14px 0 0; }
+.pdflink a { color: var(--accent-dark); font-weight: 600; display: inline-flex; align-items: center; min-height: 44px; }
+.thanks { display: flex; gap: 32px; align-items: flex-start; }
+.thanks > .art { width: 112px; height: 112px; margin: 0; } .thanks > .art svg { width: 92px; }
+.thanks .btns { margin: 0; align-self: center; }
+.thanks h2 { margin-top: .4em; }
+@media (max-width: 700px) {
+  .thanks { flex-direction: column; gap: 18px; }
+  .thanks > .art { width: 84px; height: 84px; } .thanks > .art svg { width: 68px; }
+  .zg-head { gap: 14px; } .zg-head .art { width: 60px; height: 60px; } .zg-head .art svg { width: 48px; }
+  .reg-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .reg-grid .card-body { padding: 16px 14px; } .reg-grid h3 { font-size: 1rem; }
+  .reg-grid .more { white-space: nowrap; font-size: .875rem; }
+}
+/* Karte: unsichtbare Trefferfläche je Punkt (Handy ca. 44 px), am Desktop klein */
+.refmap .pin circle.hit { fill: transparent; stroke: none; pointer-events: all; }
+@media (hover: hover) and (pointer: fine) { .refmap .pin circle.hit { r: 13px; } }
+.refmap .pin:hover circle.hit, .refmap .pin:focus circle.hit, .refmap .pin.sel circle.hit { fill: transparent; stroke: none; }
+/* Projekte am Desktop: Karte links, Suche und Filter rechts */
+@media (min-width: 1100px) {
+  .reftop { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 40px; align-items: center; margin-bottom: 36px; }
+  .reftop .refmap { max-width: none; margin: 0; }
+  .reftop .reffilter { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .reftop .reffilter input, .reftop .reffilter #f-kt { grid-column: 1 / -1; }
+  .reftop .reffilter input, .reftop .reffilter select { padding: 12px 14px; }
+  .reftop .refbar { margin: 18px 0 0; }
+}
+.alt .zg-head .art { --art-bg: #fff; }
+/* Kurze Seiten (Danke, 404): Fusszeile bleibt unten */
+body { display: flex; flex-direction: column; min-height: 100vh; } body > main { flex: 1 0 auto; }
