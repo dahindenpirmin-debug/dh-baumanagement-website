@@ -537,3 +537,10 @@ a[href^="tel:"] { white-space: nowrap; }
   .zg-sec .card.project h3 { font-size: 1rem; }
   .zg-sec .card.project h3::after { display: none; }
 }
+
+/* Kundengruppen: vier Kacheln wie «Unsere Kompetenz», kurze Texte */
+.zg-grid .card h3 { font-size: 1.05rem; hyphens: manual; overflow-wrap: normal; }
+.zg-grid .card p { margin-bottom: 0; }
+.zg-nav-sec { padding-top: 40px; padding-bottom: 48px; }
+.zg-nav .card { text-decoration: none; color: inherit; }
+.zg-nav .card:hover h3 { color: var(--accent-dark); }

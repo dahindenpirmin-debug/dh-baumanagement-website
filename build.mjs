@@ -274,7 +274,7 @@ const toolCard = (tl, lang) => `<article class="card"><a href="${u(lang, `/tools
 // Zielgruppen: Kacheln (Startseite) und Seite /fuer-wen/
 const zgUrl = (lang, id) => u(lang, '/fuer-wen/') + (id ? '#' + id : '');
 const kontaktUrl = (lang, z) => u(lang, '/kontakt/') + '?typ=' + z.typ + (z.vorhaben ? '&vorhaben=' + z.vorhaben : '');
-const zgHome = (lang) => { const z = T[lang].zielgruppen; return `<section class="alt zg"><div class="wrap"><div class="h-row"><h2>${z.h}</h2><a href="${zgUrl(lang)}">${z.mehr} →</a></div><p class="lead">${z.lead}</p><div class="grid5">${z.items.map((it) => `<article class="card"><a href="${zgUrl(lang, it.id)}"><div class="card-body">${icon(it.icon)}<h3>${it.t}</h3><p>${it.k}</p></div></a></article>`).join('')}</div></div></section>`; };
+const zgHome = (lang) => { const z = T[lang].zielgruppen; return `<section class="alt zg"><div class="wrap"><div class="h-row"><h2>${z.h}</h2><a href="${zgUrl(lang)}">${z.mehr} →</a></div><p class="lead">${z.lead}</p><div class="grid4 zg-grid">${z.items.map((it) => `<article class="card"><a href="${zgUrl(lang, it.id)}"><div class="card-body">${icon(it.icon)}<h3>${it.t}</h3><p>${it.k}</p></div></a></article>`).join('')}</div></div></section>`; };
 
 /* ---------- Seiten ---------- */
 function buildHome(lang) {
@@ -322,7 +322,7 @@ function buildFuerWen(lang) {
     const refs = it.refs.map((s) => projects.find((p) => p.slug === s)).filter(Boolean);
     const art = it.wissen && articles[lang].find((a) => a.id === it.wissen);
     return `<section id="${it.id}" class="zg-sec${i % 2 ? '' : ' alt'}"><div class="wrap">
-  <div class="split top"><div>${icon(it.icon)}<h2>${it.t}</h2><h3 class="zg-lab">${L.anliegen}</h3><p>${it.anliegen}</p>${(it.extra || []).map((x) => `<p>${x}</p>`).join('')}${it.diskret ? `<p class="diskret-box">${z.diskret}</p>` : ''}</div>
+  <div class="split top"><div><h2>${it.t}</h2><h3 class="zg-lab">${L.anliegen}</h3><p>${it.anliegen}</p>${(it.extra || []).map((x) => `<p>${x}</p>`).join('')}${it.diskret ? `<p class="diskret-box">${z.diskret}</p>` : ''}</div>
   <div><h3 class="zg-lab">${L.uebernehmen}</h3><ul class="check">${it.li.map((x) => `<li>${x}</li>`).join('')}</ul></div></div>
   <h3 class="zg-lab">${L.ablauf}</h3><ol class="steps">${it.ablauf.map(([a, b]) => `<li><strong>${a}</strong><span>${b}</span></li>`).join('')}</ol>
   ${refs.length ? `<h3 class="zg-lab">${L.refs}</h3><div class="grid3">${refs.map((p) => projectCard(p, lang)).join('')}</div>` : ''}
@@ -330,7 +330,7 @@ function buildFuerWen(lang) {
 </div></section>`;
   };
   const body = `${pageHead(z.h, z.lead, crumbs)}
-<section class="topics"><div class="wrap"><nav class="filter" aria-label="${L.nav}">${z.items.map((it) => `<a class="chip" href="#${it.id}">${it.t}</a>`).join('')}</nav></div></section>
+<section class="zg-nav-sec"><div class="wrap"><nav class="grid4 zg-grid zg-nav" aria-label="${L.nav}">${z.items.map((it) => `<a class="card" href="#${it.id}"><div class="card-body">${icon(it.icon)}<h3>${it.t}</h3><p>${it.k}</p></div></a>`).join('')}</nav></div></section>
 ${z.items.map(sec).join('\n')}
 ${cta(lang)}`;
   const ld = z.items.map((it) => ({ '@context': 'https://schema.org', '@type': 'Service', name: `${SITE.name}: ${it.t}`, description: it.k, audience: { '@type': 'Audience', audienceType: it.t }, provider: { '@id': SITE.domain + '/#organisation' }, areaServed: 'CH' }));
