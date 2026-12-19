@@ -454,7 +454,8 @@ html.lb-open { overflow: hidden; }
 @media (min-width: 901px) and (max-width: 1140px) { #nav ul { gap: 18px; } #nav a { font-size: .86rem; letter-spacing: .06em; } .bar { gap: 18px; } }
 @media (max-width: 900px) { .bar { gap: 10px; } .burger { flex: none; } }
 @media (max-width: 380px) { .logo img { height: 30px; } }
-@media (min-width: 1000px) { .site-footer .cols { grid-template-columns: repeat(5, auto); justify-content: space-between; } }
+@media (min-width: 701px) and (max-width: 1099px) { .site-footer .cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .site-footer .cols { grid-template-columns: repeat(5, auto); justify-content: space-between; column-gap: 36px; } }
 @media (max-width: 900px) { .site-footer a { display: inline-flex; align-items: center; min-height: 40px; } }
 @media (max-width: 700px) {
   .site-footer .cols { grid-template-columns: 1fr 1fr; gap: 22px 16px; }
@@ -486,3 +487,13 @@ html.lb-open { overflow: hidden; }
 .h-row > a { display: inline-block; padding: 10px 0; }
 @media (max-width: 900px) { address a { display: inline-block; padding: 9px 0; } }
 @media (max-width: 700px) { .res-grid span { font-size: .85rem; } }
+section[id^="thema-"] .card .tag { display: none; } /* Thema steht schon als Abschnittstitel */
+.tool-result { scroll-margin-top: 84px; }
+/* Grossansicht: Pfeile auch über hellen Bildern sichtbar */
+.lb button { background: rgba(14, 47, 71, .78); border: 1px solid rgba(255, 255, 255, .35); }
+/* Menüknopf: Kreuz, solange das Menü offen ist */
+.burger span { transition: transform .2s, opacity .2s; }
+.burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+input, select, textarea { scroll-margin-top: 110px; } /* Fokus auf ein Fehlerfeld: nicht unter dem festen Kopf */

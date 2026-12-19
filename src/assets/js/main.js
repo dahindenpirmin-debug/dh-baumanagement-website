@@ -5,6 +5,10 @@
     var open = nav.classList.toggle('open');
     burger.setAttribute('aria-expanded', open);
   });
+  // Menü mit Escape schliessen, Fokus zurück auf den Menüknopf
+  if (burger) document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); burger.focus(); }
+  });
 
   // Referenzen: Suche, Filter (Kategorie, Art, Kanton, Jahre), Karte und Ansicht (Kacheln/Tabelle)
   var grid = document.getElementById('p-grid'), table = document.getElementById('p-table');
