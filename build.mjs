@@ -109,6 +109,7 @@ function loadProjects() {
   rows = rows.filter((r) => !r.versteckt);
   return rows.map((r, i) => {
     if (!r.slug) throw new Error(`projekte.csv Zeile ${i + 2}: slug fehlt`);
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.slug)) throw new Error(`Projekt «${r.slug}»: slug darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten`);
     if (!CATS[r.kategorie]) throw new Error(`projekte.csv «${r.slug}»: unbekannte kategorie «${r.kategorie}» (erlaubt: ${Object.keys(CATS).join(', ')})`);
     if (!TYPES[r.projektart]) throw new Error(`projekte.csv «${r.slug}»: unbekannte projektart «${r.projektart}» (erlaubt: ${Object.keys(TYPES).join(', ')})`);
     let bilder = r.bilder ? r.bilder.split('|').map((b) => b.trim()).filter(Boolean).map((b) => (b.startsWith('wix:') ? WIX + b.slice(4) : /^https?:/.test(b) ? b : `/images/projekte/${r.slug}/${b}`)) : [];
@@ -528,6 +529,10 @@ ${REGIONEN.map((r) => `- [${r.title.de}](${abs(`/regionen/${r.slug.de}/`)}): ${r
 `);
   write('/llms-full.txt', LANGS.flatMap((l) => articles[l].map((a) => `# ${a.title}\n\nURL: ${abs(a.url)}\nSprache: ${l}\nKurzfassung: ${a.summary}\n\n${a.md.trim()}\n\n${(a.faq || []).map((f) => `F: ${f.q}\nA: ${f.a}`).join('\n\n')}`)).join('\n\n---\n\n'));
   write('/site.webmanifest', JSON.stringify({ name: SITE.name, short_name: 'DH Baumanagement', start_url: '/', display: 'browser', background_color: '#0e2f47', theme_color: '#0e2f47', icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }, null, 1));
+
+  // Kontaktstelle für Sicherheitshinweise (RFC 9116), Ablauf ein Jahr nach dem Build
+  const ablauf = new Date(Date.now() + 365 * 864e5).toISOString().replace(/\.\d+Z$/, 'Z');
+  write('/.well-known/security.txt', `Contact: mailto:${SITE.email}\nExpires: ${ablauf}\nPreferred-Languages: de, en\nCanonical: ${SITE.domain}/.well-known/security.txt\n`);
   write('/_redirects', `# Alte Wix-Adressen
 /dhreferenzen /projekte/ 301
 /en/dhreferenzen /en/projekte/ 301

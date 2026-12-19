@@ -22,16 +22,17 @@
   <!-- Anmeldung -->
   <section id="v-login" hidden>
     <h1>Anmelden</h1>
-    <p class="lead">Die Referenzen liegen im GitHub-Repository der Website. Zum Speichern braucht dieser Bereich einen persönlichen Zugriffsschlüssel (Token), der nur in diesem Browser gespeichert wird.</p>
+    <p class="lead">Die Referenzen liegen im GitHub-Repository der Website. Zum Speichern braucht dieser Bereich einen persönlichen Zugriffsschlüssel (Token), der nur in diesem Browser bleibt: ohne Häkchen bis zum Schliessen des Fensters, mit Häkchen dauerhaft.</p>
     <form id="login" class="a-form narrow">
       <label>GitHub-Token<input type="password" id="token" autocomplete="off" required placeholder="github_pat_…"></label>
+      <label class="check"><input type="checkbox" id="merken"> Auf diesem Gerät angemeldet bleiben (nur auf eigenen Geräten)</label>
       <button class="btn" type="submit">Anmelden</button>
     </form>
     <details class="a-help"><summary>So erstellen Sie den Token (einmalig, 2 Minuten)</summary>
       <ol>
         <li>Auf github.com anmelden, oben rechts auf das Profilbild, dann <strong>Settings</strong>.</li>
         <li>Ganz unten links <strong>Developer settings</strong>, dann <strong>Personal access tokens → Fine-grained tokens → Generate new token</strong>.</li>
-        <li>Name z. B. «DH Website Admin», Ablauf nach Wunsch (z. B. 1 Jahr).</li>
+        <li>Name z. B. «DH Website Admin», Ablauf höchstens 1 Jahr (danach neuen Token erstellen).</li>
         <li><strong>Repository access:</strong> «Only select repositories» und nur <code id="repo-name">das Website-Repository</code> wählen.</li>
         <li><strong>Permissions → Repository permissions → Contents:</strong> «Read and write». Sonst nichts.</li>
         <li><strong>Generate token</strong>, den Schlüssel kopieren und hier einfügen.</li>

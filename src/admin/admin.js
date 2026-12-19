@@ -11,7 +11,14 @@
   /* ---------- Hilfen ---------- */
   function status(msg, kind) { var s = $('status'); s.hidden = !msg; s.textContent = msg || ''; s.className = 'a-status' + (kind ? ' ' + kind : ''); if (msg) s.scrollIntoView({ block: 'nearest' }); }
   function show(id) { ['v-login', 'v-list', 'v-edit'].forEach(function (v) { $(v).hidden = v !== id; }); $('logout').hidden = id === 'v-login'; window.scrollTo(0, 0); }
-  function store(v) { try { if (v === null) localStorage.removeItem(KEY); else if (v !== undefined) localStorage.setItem(KEY, v); else return localStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+  // Token nur auf Wunsch dauerhaft (localStorage), sonst nur bis zum Schliessen des Tabs (sessionStorage)
+  function store(v, merken) {
+    try {
+      if (v === undefined) return sessionStorage.getItem(KEY) || localStorage.getItem(KEY) || '';
+      sessionStorage.removeItem(KEY); localStorage.removeItem(KEY);
+      if (v !== null) (merken ? localStorage : sessionStorage).setItem(KEY, v);
+    } catch (e) { return ''; }
+  }
   function gh(path, opt) {
     opt = opt || {};
     return fetch(API + path, { method: opt.method || 'GET', headers: { Authorization: 'Bearer ' + token, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, body: opt.body ? JSON.stringify(opt.body) : undefined })
@@ -27,16 +34,18 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   /* ---------- Anmeldung ---------- */
-  function login(t) {
+  function login(t, merken) {
+    if (!/^github_pat_[A-Za-z0-9_]{20,}$/.test(t)) return Promise.reject(new Error('Bitte einen «Fine-grained token» verwenden (beginnt mit github_pat_). Klassische Tokens geben Zugriff auf alle Repositories.'));
     token = t;
     return gh(repo()).then(function (r) {
       if (!r.permissions || !r.permissions.push) throw new Error('Der Token hat keine Schreibrechte auf dieses Repository (Contents: Read and write).');
-      store(t); status(''); return loadList();
+      if (merken !== undefined) store(t, merken);
+      $('token').value = ''; status(''); return loadList();
     });
   }
   $('login').addEventListener('submit', function (e) {
     e.preventDefault(); status('Anmeldung wird geprüft …');
-    login($('token').value.trim()).catch(function (err) { token = ''; status('Anmeldung fehlgeschlagen: ' + err.message, 'err'); });
+    login($('token').value.trim(), $('merken').checked).catch(function (err) { token = ''; status('Anmeldung fehlgeschlagen: ' + err.message, 'err'); });
   });
   $('logout').addEventListener('click', function () { store(null); token = ''; $('token').value = ''; status('Abgemeldet.'); show('v-login'); });
 
