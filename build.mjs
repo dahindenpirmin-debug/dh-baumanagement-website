@@ -203,7 +203,8 @@ ${lds.map((l) => `<script type="application/ld+json">${JSON.stringify(l).replace
     <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="${t.menu}"><span></span><span></span><span></span></button>
     <nav id="nav" aria-label="${lang === 'de' ? 'Hauptnavigation' : 'Main navigation'}">
       <ul>${nav.map(([k, p]) => `<li><a href="${u(lang, p)}"${active === k ? ' aria-current="page"' : ''}>${t.nav[k]}</a></li>`).join('')}
-      <li class="lang"><a href="${paths[other]}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a></li></ul>
+      <li class="lang"><a href="${paths[other]}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a></li>
+      <li class="portal"><a href="${SITE.portal}" rel="noopener" title="${lang === 'de' ? 'Anmeldung für Kunden und Mitarbeitende' : 'Sign-in for clients and staff'}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>${lang === 'de' ? 'DH-Portal' : 'Client portal'}</a></li></ul>
     </nav>
   </div>
 </header>
@@ -216,7 +217,7 @@ ${body}
     <div><a href="tel:${SITE.phoneIntl}">${SITE.phone}</a><br><a href="mailto:${SITE.email}">${SITE.email}</a><br><a href="${SITE.linkedin}" rel="noopener">LinkedIn</a></div>
     <div>${[nav[0], ['fuerwen', '/fuer-wen/'], ...nav.slice(1)].map(([k, p]) => `<a href="${u(lang, p)}">${t.nav[k]}</a>`).join('<br>')}</div>
     <div><strong>${RT[lang].nav}</strong><br>${REGIONEN.map((r) => `<a href="${regUrl(r, lang)}">${r.name[lang]}</a>`).join('<br>')}</div>
-    <div><a href="${profileUrl(lang)}" download>${t.profil.b}</a><br><a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a><br>${SITE.uid}<br>© ${new Date().getFullYear()} ${SITE.name}</div>
+    <div><a href="${profileUrl(lang)}" download>${t.profil.b}</a><br><a href="${SITE.portal}" rel="noopener">${lang === 'de' ? 'DH-Portal (Login)' : 'Client portal (sign-in)'}</a><br><a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a><br>${SITE.uid}<br>© ${new Date().getFullYear()} ${SITE.name}</div>
   </div>
 </footer>
 <script src="/assets/js/main.js?v=${VER}" defer></script>
@@ -522,7 +523,7 @@ function buildKontakt(lang) {
     <label class="field"><span>${f.art}</span><select name="vorhaben"><option value="">${f.waehlen}</option>${f.arts.map((x) => { const [k, a] = Array.isArray(x) ? x : ['', x]; return `<option${k ? ` data-v="${k}"` : ''}>${a}</option>`; }).join('')}</select></label>
     <label class="field"><span>${f.msg} *</span><textarea name="nachricht" rows="7" required></textarea><small class="hint">${f.hint}</small></label>
     <p class="pflicht">${f.pflicht}</p>
-    <p class="disclaimer">${f.privacy} <a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a></p>
+    <p class="disclaimer">${f.privacy} <a href="${SITE.portal}" rel="noopener">${lang === 'de' ? 'DH-Portal (Login)' : 'Client portal (sign-in)'}</a><br><a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a></p>
     <button class="btn" type="submit">${f.send}</button>
     <p class="contact-msg" role="alert" hidden></p>
   </form>
