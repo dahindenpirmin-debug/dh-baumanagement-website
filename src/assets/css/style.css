@@ -578,3 +578,11 @@ a[href^="tel:"] { white-space: nowrap; }
 .alt .zg-head .art { --art-bg: #fff; }
 /* Kurze Seiten (Danke, 404): Fusszeile bleibt unten */
 body { display: flex; flex-direction: column; min-height: 100vh; } body > main { flex: 1 0 auto; }
+
+/* DH-Portal (Login für Kunden und Mitarbeitende) oben rechts */
+#nav .portal a { display: inline-flex; align-items: center; gap: 7px; background: var(--ink); color: #fff; border: 1px solid var(--ink); padding: 7px 14px; border-radius: var(--radius); letter-spacing: .06em; }
+#nav .portal a:hover { background: #163d5b; border-color: #163d5b; }
+#nav .portal svg { color: var(--accent); flex: none; }
+@media (max-width: 900px) { #nav .portal { margin-top: 10px; } #nav .portal a { display: inline-flex; padding: 10px 16px; border-bottom: 1px solid var(--ink); } }
+#nav a { white-space: nowrap; }
+@media (min-width: 1141px) and (max-width: 1480px) { #nav ul { gap: 20px; } }

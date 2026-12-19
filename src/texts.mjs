@@ -4,6 +4,7 @@ export const SITE = {
   domain: 'https://www.dh-baumanagement.ch',
   street: 'Dorfstrasse 3', zip: '6022', city: 'Grosswangen', region: 'LU', country: 'CH',
   phone: '041 982 01 45', phoneIntl: '+41419820145',
+  portal: 'https://portal.dh-baumanagement.ch/',
   email: 'info@dh-baumanagement.ch',
   uid: 'CHE-274.853.539',
   linkedin: 'https://www.linkedin.com/company/dh-baumanagement-ag/',
