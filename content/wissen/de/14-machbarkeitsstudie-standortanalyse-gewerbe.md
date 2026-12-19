@@ -1,22 +1,22 @@
 ---
 id: "machbarkeit"
 title: "Machbarkeitsstudie für Gewerbebauten: Was sie klären muss"
-description: "Inhalt, Ablauf und Nutzen einer Machbarkeitsstudie für Gewerbe- und Industrieprojekte: Baurecht, Baugrund, Erschliessung, Volumenstudie, Kosten, Termine, Risiken."
+description: "Inhalt und Nutzen einer Machbarkeitsstudie für Gewerbe- und Industrieprojekte: Baurecht, Baugrund, Erschliessung, Volumen, Kosten, Termine, Risiken."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Eine Machbarkeitsstudie beantwortet vor dem Landkauf oder Planungsstart, ob ein Vorhaben auf einem bestimmten Grundstück baurechtlich, technisch, wirtschaftlich und terminlich umsetzbar ist. Für ein Gewerbe- oder Industrieprojekt umfasst sie Nutzungsanforderungen, Zonen- und Umweltrecht, Baugrund, Erschliessung, eine Volumenstudie, eine Grobkostenschätzung mit rund ±25 % sowie einen Terminrahmen und eine Risikoliste. Sie kostet einen Bruchteil eines Vorprojekts und verhindert Fehlinvestitionen."
+summary: "Eine Machbarkeitsstudie klärt vor Landkauf oder Planungsstart, ob ein Vorhaben auf einem Grundstück rechtlich, technisch, finanziell und zeitlich umsetzbar ist. Sie liefert eine Volumenstudie, eine Grobkostenschätzung auf rund ±25 %, einen Terminrahmen und eine Risikoliste und kostet einen Bruchteil eines Vorprojekts."
 faq:
   - q: "Wie lange dauert eine Machbarkeitsstudie?"
-    a: "Für ein überschaubares Gewerbeprojekt in der Regel vier bis acht Wochen. Sind Baugrunduntersuchungen, Verkehrsgutachten oder Abklärungen mit Behörden nötig, entsprechend länger."
+    a: "Für ein überschaubares Gewerbeprojekt meist vier bis acht Wochen, mit Baugrunduntersuchung, Verkehrsgutachten oder Behördenabklärungen länger."
   - q: "Wann sollte ich eine Machbarkeitsstudie machen?"
-    a: "Vor verbindlichen Entscheiden: vor dem Kauf eines Grundstücks, vor der Unterzeichnung eines Baurechts- oder Mietvertrags, vor der Vergabe von Planungsaufträgen. Beim Landkauf lässt sich oft ein Kaufrecht oder ein Vorbehalt vereinbaren, bis die Studie vorliegt."
+    a: "Vor verbindlichen Entscheiden, also vor Landkauf, Baurechts- oder Mietvertrag und vor der Vergabe von Planungsaufträgen. Beim Landkauf lässt sich oft ein Kaufrecht oder Vorbehalt vereinbaren, bis die Studie vorliegt."
   - q: "Ersetzt die Machbarkeitsstudie das Vorprojekt?"
     a: "Nein. Sie klärt, ob und unter welchen Bedingungen ein Projekt möglich ist. Das Vorprojekt entwickelt danach die konkrete Lösung."
 ---
 
 ## Wozu sie dient
 
-Ein Grundstück kann in der Arbeitszone liegen, einen fairen Preis haben und gut an die Autobahn angebunden sein, und trotzdem scheitert das Vorhaben. Gründe können die Lärmempfindlichkeitsstufe sein, ein Gewässerraum quer über die Parzelle, fehlende Stromkapazität oder ein Baugrund, der eine Pfählung für eine halbe Million verlangt. Die Machbarkeitsstudie macht solche Punkte sichtbar, solange ein Nein noch nichts kostet.
+Ein Grundstück kann in der Arbeitszone liegen, fair kosten und gut erschlossen sein, und das Vorhaben scheitert trotzdem, etwa an der Lärmempfindlichkeitsstufe, einem Gewässerraum, fehlender Stromkapazität oder einem Baugrund, der eine Pfählung für eine halbe Million verlangt. Die Studie zeigt solche Punkte, solange ein Nein noch nichts kostet.
 
 ## Die sieben Bausteine
 
@@ -36,7 +36,7 @@ Ein Grundstück kann in der Arbeitszone liegen, einen fairen Preis haben und gut
 
 ## Ergebnis und Entscheidungsgrundlage
 
-Die Studie endet mit einer klaren Aussage:
+Die Studie endet mit einer klaren Aussage.
 
 | Ergebnis | Bedeutung |
 |---|---|
@@ -48,7 +48,7 @@ Dazu gehören die Empfehlung für das weitere Vorgehen und eine Liste der Punkte
 
 ## Standortvergleich
 
-Stehen mehrere Grundstücke zur Wahl, lohnt sich eine Nutzwertanalyse: Kriterien wie Landpreis, Baukosten, Erschliessung, Verfügbarkeit von Fachkräften, Erweiterungsmöglichkeit und Zeit bis zur Baureife werden gewichtet und bewertet. Das Verfahren macht den Entscheid nachvollziehbar, gerade gegenüber Verwaltungsrat oder Bank.
+Bei mehreren Grundstücken lohnt sich eine Nutzwertanalyse. Kriterien wie Landpreis, Baukosten, Erschliessung, Fachkräfte, Erweiterung und Zeit bis zur Baureife werden gewichtet und bewertet. Das macht den Entscheid für Verwaltungsrat oder Bank nachvollziehbar.
 
 ## Typische Ausschlusskriterien
 
@@ -60,4 +60,4 @@ Stehen mehrere Grundstücke zur Wahl, lohnt sich eine Nutzwertanalyse: Kriterien
 
 ## Unser Vorgehen
 
-Wir starten mit einem halbtägigen Workshop zum Pflichtenheft, holen die Grundlagen bei Gemeinde, Kanton und Werken ein, erstellen mit einem Planungspartner die Volumenstudie und fassen das Ergebnis mit Kosten und Terminen auf wenigen Seiten zusammen.
+Wir starten mit einem halbtägigen Workshop zum Pflichtenheft, holen die Grundlagen bei Gemeinde, Kanton und Werken ein, erstellen mit einem Planungspartner die Volumenstudie und fassen alles mit Kosten und Terminen auf wenigen Seiten zusammen.

@@ -1,17 +1,17 @@
 ---
 id: "nachtraege"
 title: "Nachträge und Kostenkontrolle: So bleibt die Bausumme im Griff"
-description: "Wie Nachträge entstehen, wie man sie prüft und wie eine monatliche Kostenkontrolle mit Prognose aufgebaut ist, erklärt für Bauherrschaften."
+description: "Wie Nachträge entstehen, wie man sie prüft und wie eine monatliche Kostenkontrolle mit Prognose aussieht."
 category: "Kosten & Verträge"
 date: "2026-11-25"
-summary: "Nachträge entstehen aus Bestellungsänderungen, Planungslücken oder unvorhergesehenen Verhältnissen. Sie sind kein Zeichen eines schlechten Projekts, aber sie brauchen einen festen Prozess: schriftlich anmelden, Anspruch und Preis prüfen, vor der Ausführung freigeben. Zusammen mit einer monatlichen Kostenkontrolle, die Vergaben, Nachträge und Prognose zeigt, behält die Bauherrschaft die Endkosten jederzeit im Blick."
+summary: "Nachträge entstehen aus Änderungswünschen, Planungslücken oder Überraschungen auf dem Bau. Sie werden schriftlich angemeldet, geprüft und vor der Ausführung freigegeben. Mit einer monatlichen Kostenkontrolle samt Prognose behält die Bauherrschaft die Endkosten im Blick."
 faq:
   - q: "Muss ich jeden Nachtrag bezahlen?"
-    a: "Nein. Geschuldet ist ein Nachtrag nur, wenn die Leistung nicht bereits im Vertrag enthalten ist und von der Bauherrschaft oder ihrer bevollmächtigten Bauleitung bestellt wurde oder wenn der Vertrag bzw. das Gesetz einen Mehrvergütungsanspruch vorsieht. Zuerst wird der Anspruch dem Grunde nach geprüft, dann der Preis."
+    a: "Nein. Geschuldet ist ein Nachtrag nur, wenn die Leistung nicht im Vertrag enthalten ist und von der Bauherrschaft oder ihrer bevollmächtigten Bauleitung bestellt wurde, oder wenn Vertrag oder Gesetz eine Mehrvergütung vorsehen. Zuerst wird der Anspruch geprüft, dann der Preis."
   - q: "Wie werden Nachtragspreise bestimmt?"
-    a: "Nach SIA 118 primär anhand der Einheitspreise und der Kalkulationsgrundlagen des ursprünglichen Angebots. Deshalb lohnt es sich, bei der Vergabe die Preisanalyse des Unternehmers und Regieansätze einzufordern."
+    a: "Nach SIA 118 vor allem anhand der Einheitspreise und Kalkulation des ursprünglichen Angebots. Verlangen Sie deshalb bei der Vergabe die Preisanalyse und die Regieansätze."
   - q: "Was sind Regiearbeiten?"
-    a: "Arbeiten, die nach Aufwand (Stunden, Material, Geräte) statt nach festen Preisen abgerechnet werden. Sie sollten nur auf Anordnung der Bauleitung ausgeführt und mit täglich oder wöchentlich visierten Rapporten belegt werden."
+    a: "Arbeiten, die nach Aufwand (Stunden, Material, Geräte) abgerechnet werden. Sie sollten nur auf Anordnung der Bauleitung und mit täglich oder wöchentlich visierten Rapporten ausgeführt werden."
 ---
 
 ## Woher Nachträge kommen
@@ -22,7 +22,7 @@ faq:
 4. **Behördliche Auflagen** nach Vertragsschluss.
 5. **Störungen im Bauablauf:** Behinderungen, verspätete Vorleistungen, Beschleunigungsmassnahmen.
 
-Die ersten beiden Ursachen lassen sich stark reduzieren, wenn das Projekt vor der Ausschreibung fertig entschieden ist und die Leistungsverzeichnisse sorgfältig erstellt sind.
+Die ersten beiden Ursachen lassen sich stark reduzieren, wenn das Projekt vor der Ausschreibung fertig entschieden ist und die Leistungsverzeichnisse sorgfältig sind.
 
 ## Der Nachtragsprozess in fünf Schritten
 
@@ -55,7 +55,7 @@ Die wichtigste Zahl ist die **Prognose**, nicht der Zahlungsstand. Ein Projekt, 
 
 ## Reserve und Vergabeerfolge
 
-Wird eine Arbeit günstiger vergeben als veranschlagt, sollte dieser Vergabegewinn nicht still im Projekt versickern. Wir führen sie zusammen mit der Reserve in einer eigenen Position. So entscheidet die Bauherrschaft bewusst, ob das Geld für Mehrkosten an anderer Stelle, für Zusatzwünsche oder als Einsparung verwendet wird.
+Wird eine Arbeit günstiger vergeben als veranschlagt, soll dieser Vergabegewinn nicht still versickern. Wir führen ihn mit der Reserve in einer eigenen Position. So entscheidet die Bauherrschaft bewusst, wofür das Geld verwendet wird.
 
 ## Rechnungsprüfung
 

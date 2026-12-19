@@ -1,22 +1,22 @@
 ---
 id: "bauherrenvertretung"
 title: "Owner’s representative: when it pays off and what it delivers"
-description: "What an owner’s representative (Bauherrenvertretung) does in Switzerland, when it pays off for SMEs, investors and private owners, and how to set up the mandate."
+description: "What an owner’s representative does in Switzerland, when it pays off for SMEs, investors and private owners, and how to set up the mandate."
 category: "Fundamentals"
 date: "2026-11-25"
-summary: "An owner’s representative takes on the tasks that otherwise sit with the owner: defining goals, selecting designers and contractors, preparing decisions, and monitoring cost, schedule and quality. It pays off above all when the owner lacks time or specialist knowledge. This is typically the case for SMEs building alongside daily business, and for projects with a general or total contractor."
+summary: "An owner’s representative takes on the owner’s tasks, such as selecting designers and contractors, preparing decisions and monitoring cost, schedule and quality. It pays off when time or expertise is lacking, typically for SMEs and when building with a general or total contractor."
 faq:
   - q: "What does an owner’s representative cost?"
-    a: "Fees are usually time-based or a lump sum. As a rough guide, around 1.5 to 3% of construction cost is often quoted; the share is higher for small or complex projects. The agreed scope is decisive."
+    a: "Fees are usually time-based or a lump sum. As a rough guide, around 1.5 to 3% of construction cost is often quoted, more for small or complex projects. The scope is decisive."
   - q: "Can the owner’s representative sign contracts for me?"
-    a: "Only if you grant a power of attorney. In practice a tiered authority works well: the representative prepares and recommends, the owner signs contracts and approves change orders above a defined amount."
+    a: "Only with a power of attorney. A tiered arrangement works well. The representative prepares and recommends, the owner signs contracts and approves change orders above a set amount."
   - q: "Do I need an owner’s representative if I build with a total contractor?"
-    a: "Especially then. The total contractor designs and builds from one source but represents its own interests. An independent representative reviews the specification, contract, drawing approvals, sample selections, change orders and acceptance."
+    a: "Especially then. The total contractor designs and builds but represents its own interests. An independent representative reviews the specification, contract, drawing approvals, sample selections, change orders and acceptance."
 ---
 
 ## Why it is needed
 
-Some tasks nobody can take off the owner. The owner has to say what is needed, set what it may cost and decide in time. Other tasks can be delegated but should not be left to the supplier itself, such as checking whether the designer has delivered its full scope or whether a contractor’s change order is justified.
+Some tasks nobody can take off the owner. The owner has to say what is needed, what it may cost, and decide in time. Other tasks can be delegated, but not to the supplier itself, such as checking whether a contractor’s change order is justified.
 
 Large companies have an in-house construction department for this. SMEs, foundations, cooperatives and private owners do not. The owner’s representative is their construction department for the duration of the project.
 
@@ -44,8 +44,8 @@ The construction manager itself provides design-stage and site management servic
 
 ## Setting up the mandate
 
-Record in the appointment: services per SIA phase, authority limits (up to what amount may the representative approve?), reporting rhythm, fee and cap, and the person who will personally run the mandate. Independence matters just as much. The representative must not accept commissions or interests from designers or contractors.
+Record in the appointment the services per SIA phase, the amount up to which the representative may approve, how often it reports, the fee with a cap and who personally runs the mandate. The representative must not accept commissions or interests from designers or contractors.
 
 ## What it does not replace
 
-An owner’s representative takes work off your hands, not responsibility for fundamental decisions. Budget, standard and priorities remain with the owner. Good representatives make those decisions easier by putting the consequences in francs and weeks.
+Budget, standard and priorities remain with the owner. A good representative makes those decisions easier by putting the consequences in francs and weeks.

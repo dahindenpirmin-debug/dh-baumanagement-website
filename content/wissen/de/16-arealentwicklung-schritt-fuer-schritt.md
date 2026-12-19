@@ -1,24 +1,24 @@
 ---
 id: "arealentwicklung"
-title: "Arealentwicklung Schritt für Schritt: vom Bestandsareal zum Standort mit Zukunft"
-description: "Wie Industrie- und Gewerbeareale über Jahre entwickelt werden: Analyse, Nutzungsstrategie, Masterplan, Planungsrecht, Wirtschaftlichkeit, Etappen und Organisation."
+title: "Arealentwicklung Schritt für Schritt"
+description: "Wie Industrie- und Gewerbeareale über Jahre entwickelt werden: Analyse, Nutzungsstrategie, Masterplan, Planungsrecht, Etappen und Organisation."
 category: "Arealentwicklung"
 date: "2026-11-25"
 featured: true
 tool: "areal"
-summary: "Eine Arealentwicklung besteht aus vielen einzelnen Projekten, die sich über zehn und mehr Jahre erstrecken. Sie beginnt mit einer ehrlichen Analyse von Bestand, Recht und Markt, führt über eine Nutzungsstrategie zu einem Masterplan und wird in Etappen umgesetzt, die sich jeweils selbst tragen. Erfolgsfaktoren sind eine robuste Erschliessung, flexible Baufelder, ein laufender Ertrag aus dem Bestand und eine Trägerschaft, die langfristig entscheidet."
+summary: "Eine Arealentwicklung besteht aus vielen Projekten über zehn und mehr Jahre. Sie beginnt mit einer Analyse von Bestand, Recht und Markt, führt über eine Nutzungsstrategie zum Masterplan und wird in Etappen umgesetzt, die sich selbst tragen. Wichtig sind gute Erschliessung, flexible Baufelder, laufender Ertrag und eine entscheidungsfähige Trägerschaft."
 faq:
   - q: "Wie lange dauert eine Arealentwicklung?"
-    a: "Von der ersten Analyse bis zum Abschluss der letzten Etappe meist zehn bis zwanzig Jahre. Erste Massnahmen im Bestand sind oft nach ein bis zwei Jahren sichtbar; braucht es eine Umzonung oder einen Sondernutzungsplan, kommen mehrere Jahre Planungsverfahren dazu."
+    a: "Bis zur letzten Etappe meist zehn bis zwanzig Jahre. Erste Massnahmen im Bestand sind oft nach ein bis zwei Jahren sichtbar. Braucht es eine Umzonung oder einen Sondernutzungsplan, kommen mehrere Jahre dazu."
   - q: "Braucht es für eine Arealentwicklung eine Umzonung?"
-    a: "Nicht zwingend. Viele Areale lassen sich innerhalb der bestehenden Arbeitszone verdichten und erneuern. Eine Umzonung oder ein Bebauungs- bzw. Gestaltungsplan wird nötig, wenn neue Nutzungen wie Wohnen dazukommen oder die Regelbauweise nicht ausreicht. Bei Planungsvorteilen fällt eine Mehrwertabgabe an."
+    a: "Nicht zwingend. Viele Areale lassen sich in der bestehenden Arbeitszone verdichten. Nötig wird sie oder ein Bebauungs- oder Gestaltungsplan, wenn etwa Wohnen dazukommt oder die Regelbauweise nicht reicht. Bei Planungsvorteilen fällt eine Mehrwertabgabe an."
   - q: "Was ist ein Masterplan?"
-    a: "Ein informelles Planwerk, das die langfristige Struktur des Areals festlegt: Erschliessung, Baufelder, Freiräume, Nutzungsverteilung und Etappen. Er ist rechtlich nicht verbindlich, dient aber als Leitlinie für jedes Einzelprojekt und als Grundlage für Gespräche mit Behörden."
+    a: "Ein informeller Plan für die langfristige Struktur des Areals mit Erschliessung, Baufeldern, Freiräumen, Nutzungen und Etappen. Er ist rechtlich nicht verbindlich, aber Leitlinie für jedes Einzelprojekt und Grundlage für Gespräche mit Behörden."
 ---
 
 ## Was eine Arealentwicklung von einem Bauprojekt unterscheidet
 
-Ein Bauprojekt hat einen Anfang, ein Budget und eine Schlüsselübergabe. Ein Areal lebt weiter, während es umgebaut wird: Mieter kommen und gehen, Märkte ändern sich, Vorschriften ebenfalls. Gefragt ist deshalb eine Struktur, die verschiedene Entwicklungen zulässt, und kein fertiges Bild.
+Ein Bauprojekt hat einen Anfang, ein Budget und eine Schlüsselübergabe. Ein Areal lebt weiter, während es umgebaut wird, Mieter, Märkte und Vorschriften ändern sich. Gefragt ist deshalb eine Struktur, die verschiedene Entwicklungen zulässt, kein fertiges Bild.
 
 ## Phase 1: Analyse
 
@@ -50,7 +50,7 @@ Eine Energieversorgung für das ganze Areal, etwa ein Wärmeverbund mit Abwärme
 
 ## Phase 4: Planungsrecht sichern
 
-Reicht die Regelbauweise, kann direkt mit Baugesuchen etappiert werden. Andernfalls braucht es einen Bebauungs- oder Gestaltungsplan oder eine Umzonung. Diese Verfahren dauern zwei bis fünf Jahre, verlangen eine enge Zusammenarbeit mit Gemeinde und Kanton und lösen bei Mehrnutzungen eine Mehrwertabgabe aus. Frühzeitige Gespräche mit Behörden und Nachbarschaft sind hier mehr als Höflichkeit. Sie gehören zum Risikomanagement.
+Reicht die Regelbauweise, kann direkt mit Baugesuchen etappiert werden. Andernfalls braucht es einen Bebauungs- oder Gestaltungsplan oder eine Umzonung. Diese Verfahren dauern zwei bis fünf Jahre, verlangen enge Zusammenarbeit mit Gemeinde und Kanton und lösen bei Mehrnutzungen eine Mehrwertabgabe aus. Frühe Gespräche mit Behörden und Nachbarn senken das Risiko.
 
 ## Phase 5: Wirtschaftlichkeit und Etappen
 
@@ -65,7 +65,7 @@ Die Investitionsrechnung zeigt pro Etappe Kosten, Erträge und Finanzierungsbeda
 
 ## Phase 6: Organisation
 
-Arealentwicklungen scheitern selten an der Technik, oft an der Organisation. Es braucht eine entscheidungsfähige Trägerschaft, eine Gesamtprojektleitung als ständige Ansprechstelle und ein jährliches Arealreporting: Stand Masterplan, Vermietung, Investitionen, Risiken, nächste Schritte.
+Arealentwicklungen scheitern selten an der Technik, oft an der Organisation. Es braucht eine entscheidungsfähige Trägerschaft, eine Gesamtprojektleitung als feste Ansprechstelle und einen jährlichen Bericht zu Masterplan, Vermietung, Investitionen, Risiken und nächsten Schritten.
 
 ## Unsere Rolle
 

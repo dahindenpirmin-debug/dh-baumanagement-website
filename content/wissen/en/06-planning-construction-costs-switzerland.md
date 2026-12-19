@@ -1,19 +1,19 @@
 ---
 id: "baukosten"
-title: "Planning construction costs in Switzerland: BKP, accuracy and contingencies"
-description: "How construction costs are structured and estimated in Switzerland: BKP and eBKP-H, accuracy per phase, contingencies, inflation and the most common budget traps."
+title: "Planning construction costs: BKP, accuracy, contingency"
+description: "How construction costs are structured and estimated in Switzerland: BKP and eBKP-H, accuracy per phase, contingencies, inflation and budget traps."
 category: "Costs & contracts"
 date: "2026-11-25"
 featured: true
 tool: "kosten"
-summary: "In Switzerland, construction costs are structured by the cost classification BKP or, element-based, by eBKP-H, and become more accurate with each phase: around ±25% at feasibility, ±15% at concept design, ±10% with the detailed cost plan. A sound budget covers not only the building but also preparatory works, external works, ancillary costs, contingencies and inflation. It also states clearly what is excluded."
+summary: "Construction costs are structured by BKP or eBKP-H and become more accurate with each phase, from around ±25% at feasibility to ±10% with the cost plan. A sound budget also covers preparatory and external works, ancillary costs, contingency and inflation, and states clearly what is excluded."
 faq:
   - q: "What is the difference between a cost estimate and a cost plan?"
-    a: "The cost estimate (Kostenschätzung) is produced at concept design from benchmarks and usually has an accuracy of ±15%. The cost plan (Kostenvoranschlag) is produced at detailed design, broken down by trade, and usually agreed at ±10%."
+    a: "The cost estimate (Kostenschätzung) is made at concept design from benchmarks, usually to ±15%. The cost plan (Kostenvoranschlag) is made at detailed design, broken down by trade, usually agreed at ±10%."
   - q: "How much contingency does a project need?"
-    a: "Around 5% of construction cost is usual for new builds, 10 to 15% for conversions and refurbishments, because existing buildings only reveal everything once opened up. The contingency belongs to the owner and is used only with the owner’s approval."
+    a: "Around 5% of construction cost for new builds, 10 to 15% for conversions and refurbishments, because existing buildings hold surprises. The contingency belongs to the owner and is used only with its approval."
   - q: "Do construction costs include VAT?"
-    a: "Every cost figure must say so explicitly. Private owners calculate including VAT of 8.1%; companies entitled to input tax deduction often calculate excluding it. Mix-ups are a classic budget trap."
+    a: "Every cost figure must say so. Private owners calculate including 8.1% VAT; companies entitled to deduct input tax often exclude it. Mix-ups are a classic budget trap."
 ---
 
 ## How costs are structured: BKP and eBKP-H
@@ -29,7 +29,7 @@ The **Baukostenplan (BKP)** is structured by trade and forms the backbone of ten
 | 5 | Ancillary costs (charges, connections, insurance, financing) | 4–8% |
 | 9 | Furnishings | as required |
 
-BKP 0 (land) comes on top. The **eBKP-H** is structured by building element (structure, services, façade, roof, fit-out etc.). It suits early phases because elements can be priced with benchmarks before trades are known.
+BKP 0 (land) comes on top. The **eBKP-H** is structured by building element (structure, services, façade, roof, fit-out etc.). It suits early phases because elements can already be priced with benchmarks.
 
 ## Accuracy grows with design
 
@@ -62,4 +62,4 @@ Benchmarks per square metre of floor area or per cubic metre of building volume 
 - **Manage the contingency transparently:** every draw-down is justified and approved.
 - **Approve changes only with price and schedule impact.**
 
-For a first order of magnitude you can use our construction cost calculator. It does not replace an estimate for your specific project, but it shows the range your project is likely to fall in.
+Our construction cost calculator gives a first order of magnitude. It does not replace an estimate for your specific project.

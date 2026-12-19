@@ -4,19 +4,19 @@ title: "Technische Due Diligence beim Kauf einer Gewerbeimmobilie"
 description: "Was eine technische Due Diligence prüft, wie Investitionsbedarf und Risiken beziffert werden und wie die Ergebnisse in Kaufpreis und Vertrag einfliessen."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Die technische Due Diligence (TDD) prüft vor dem Kauf den baulichen und technischen Zustand einer Liegenschaft, die Einhaltung von Vorschriften und den Investitionsbedarf der nächsten zehn Jahre. Das Ergebnis ist ein Bericht mit Ampelbewertung und bezifferten Massnahmen. Er dient als Grundlage für Kaufpreisverhandlung, Gewährleistungsklauseln und Finanzierung, nach dem Kauf auch als Unterhaltsplan."
+summary: "Die technische Due Diligence prüft vor dem Kauf den Zustand einer Liegenschaft, die Einhaltung der Vorschriften und den Investitionsbedarf der nächsten zehn Jahre. Der Bericht mit Ampelbewertung und bezifferten Massnahmen dient für Preisverhandlung, Kaufvertrag und Finanzierung und später als Unterhaltsplan."
 faq:
   - q: "Wie lange dauert eine technische Due Diligence?"
-    a: "Für eine einzelne Gewerbeliegenschaft in der Regel zwei bis vier Wochen ab Zugang zum Datenraum und zur Besichtigung. Unter Zeitdruck ist eine verkürzte Prüfung der grössten Risiken («Red-Flag-Report») in wenigen Tagen möglich."
+    a: "Für eine einzelne Gewerbeliegenschaft meist zwei bis vier Wochen ab Zugang zu Unterlagen und Objekt. Unter Zeitdruck ist eine Kurzprüfung der grössten Risiken («Red-Flag-Report») in wenigen Tagen möglich."
   - q: "Was passiert mit den Ergebnissen?"
-    a: "Erkannte Mängel und aufgestauter Unterhalt werden beziffert und führen zu einem Preisabschlag, zu Zusicherungen und Gewährleistungen im Kaufvertrag, zu einem Rückbehalt oder bei Ausschlusskriterien zum Verzicht auf den Kauf."
+    a: "Mängel und aufgestauter Unterhalt werden beziffert. Sie führen zu einem Preisabschlag, zu Zusicherungen im Kaufvertrag, zu einem Rückbehalt oder zum Verzicht auf den Kauf."
   - q: "Reicht nicht die Schätzung der Bank?"
-    a: "Die Bankschätzung beurteilt den Belehnungswert, meist ohne vertiefte technische Prüfung. Versteckter Sanierungsbedarf an Dach, Haustechnik oder wegen Schadstoffen bleibt dabei oft unentdeckt."
+    a: "Die Bank beurteilt den Belehnungswert, meist ohne vertiefte technische Prüfung. Versteckter Sanierungsbedarf an Dach, Haustechnik oder wegen Schadstoffen bleibt so oft unentdeckt."
 ---
 
 ## Warum sich die Prüfung lohnt
 
-Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wie besehen»: Die Gewährleistung für Sachmängel wird im Kaufvertrag üblicherweise weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3’000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
+Bestehende Liegenschaften werden in der Schweiz meist «wie besehen» gekauft, die Gewährleistung für Mängel ist im Kaufvertrag weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3’000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
 
 ## Prüfumfang
 
@@ -42,7 +42,7 @@ Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wi
 
 ## Der Investitionsplan
 
-Kern des Berichts ist eine Tabelle, die jede Massnahme einem Zeitraum und einer Priorität zuordnet:
+Kern des Berichts ist eine Tabelle, die jede Massnahme einem Zeitraum und einer Priorität zuordnet.
 
 - **Sofortmassnahmen (0–1 Jahr):** Sicherheit, behördliche Auflagen, akute Schäden.
 - **Kurzfristig (1–3 Jahre):** aufgestauter Unterhalt, Bauteile am Ende der Lebensdauer.
@@ -66,4 +66,4 @@ Je nach Befund empfehlen sich vertiefte Untersuchungen (Schadstoffe, Baugrund, S
 
 ## Unser Hintergrund
 
-Wir bringen Erfahrung aus der Bauleitung und aus mehrjähriger Tätigkeit als Schätzungsexperte für eine kantonale Gebäudeversicherung mit. Das hilft uns, Schäden zu erkennen und realistisch zu beziffern.
+Wir kennen die Bauleitung und haben mehrere Jahre als Schätzungsexperte für eine kantonale Gebäudeversicherung gearbeitet. Das hilft, Schäden zu erkennen und realistisch zu beziffern.

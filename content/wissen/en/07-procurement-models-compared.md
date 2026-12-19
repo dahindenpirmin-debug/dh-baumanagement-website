@@ -1,17 +1,17 @@
 ---
 id: "vergabemodelle"
-title: "Separate trades, general contractor or total contractor? Swiss procurement models compared"
-description: "Separate trade contracts, general contractor (GU) or total contractor (TU): differences in cost, risk, influence and transparency, plus a decision guide."
+title: "Separate trades, GU or TU? Procurement models compared"
+description: "Separate trades, general contractor (GU) or total contractor (TU): differences in cost, risk, influence and transparency, with a decision guide."
 category: "Costs & contracts"
 date: "2026-11-25"
-summary: "With separate trade contracts the owner signs a works contract with each contractor and keeps maximum transparency and influence. A general contractor (GU) builds from finished drawings at an agreed price; a total contractor (TU) designs and builds from one source. The more responsibility is bundled, the higher the price certainty and the lower the influence on details and choice of firms."
+summary: "With separate trades the owner has a contract with each firm and keeps the most influence. A general contractor (GU) builds from finished drawings at a fixed price; a total contractor (TU) designs and builds. The more is bundled, the safer the price and the smaller the influence."
 faq:
   - q: "Is building with a general contractor more expensive than separate trades?"
-    a: "The general contractor adds a mark-up for coordination, risk and profit, often in the mid single-digit percentage range depending on project and market. Against this stand saved coordination effort and the price guarantee. Which model closes cheaper depends strongly on the quality of the tender."
+    a: "The general contractor adds a mark-up for coordination, risk and profit, often in the mid single digits. In return you save coordination effort and get a guaranteed price. Which model ends up cheaper depends strongly on the tender."
   - q: "What is a guaranteed maximum price with open-book accounting?"
-    a: "The contractor guarantees a ceiling price and discloses all subcontracts and invoices. Savings below the ceiling are shared between owner and contractor according to an agreed formula."
+    a: "The contractor guarantees a ceiling price and discloses all subcontracts and invoices. Savings are shared by an agreed formula."
   - q: "Can I have a say in the subcontractors under a GU model?"
-    a: "Only if the contract says so. Common arrangements are nomination rights for the owner or a list of firms from which the contractor must choose. The contractor may claim extra cost or limited liability in return."
+    a: "Only if the contract says so, for example with a list of firms the contractor must choose from. The contractor may claim extra cost or limited liability in return."
 ---
 
 ## The three basic models
@@ -43,7 +43,7 @@ faq:
 
 ## How far is the design defined?
 
-A lump sum is only as good as the specification. Whatever is undefined at signing later becomes a change order or a quality dispute. Therefore:
+A lump sum is only as good as the specification. Whatever is open at signing later becomes a change order or a dispute.
 
 - **Design largely defined, few changes expected:** GU or TU plays to its strengths.
 - **Conversion of existing fabric, many unknowns:** separate trades with a properly managed contingency are usually more honest and cheaper, because the contractor need not price incalculable risk.
@@ -61,4 +61,4 @@ A lump sum is only as good as the specification. Whatever is undefined at signin
 
 ## Hybrid forms
 
-Combinations work well in practice: structure and envelope as one package, fit-out as separate trades; or a GU for the new build and separate trades for converting the existing building. It is important that the interfaces between packages are clearly described.
+Combinations also work well, such as structure and envelope as one package with fit-out as separate trades, or a GU for the new build and separate trades in the existing building. The interfaces between packages must be clearly described.

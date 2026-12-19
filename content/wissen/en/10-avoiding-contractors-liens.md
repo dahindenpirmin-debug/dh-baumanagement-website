@@ -1,22 +1,22 @@
 ---
 id: "pfandrecht"
 title: "Contractors’ liens in Switzerland: how to avoid paying twice"
-description: "What the Swiss building contractors’ lien (Bauhandwerkerpfandrecht) is, which deadlines apply and how owners protect themselves with general contractors and subcontractors."
+description: "What the Swiss contractors’ lien (Bauhandwerkerpfandrecht) is, which deadlines apply and how owners protect themselves with general contractors."
 category: "Costs & contracts"
 date: "2026-11-25"
-summary: "Tradespeople and contractors who have supplied labour, or materials and labour, on a plot can have a lien registered in the land register for unpaid claims. This includes subcontractors with whom the owner has no contract. Registration must take place no later than four months after completion of the work. Owners who pay a general contractor that fails to pay its subcontractors therefore risk paying twice."
+summary: "Contractors can register a lien in the land register for unpaid work on a plot, including subcontractors with no contract with the owner, no later than four months after completion. If a general contractor does not pay its subcontractors, the owner therefore risks paying twice."
 faq:
   - q: "Who can register a contractors’ lien?"
-    a: "Tradespeople and contractors who supplied materials and labour, or labour alone, for buildings or other works on the plot, including demolition, scaffolding or excavation support. Pure material suppliers without labour, and designers, do not have this right."
+    a: "Tradespeople and contractors who supplied materials and labour, or labour alone, for buildings or other works on the plot, including demolition, scaffolding or excavation support. Pure material suppliers and designers do not have this right."
   - q: "Until when can a lien be registered?"
-    a: "No later than four months after completion of the work. Within this period the lien must be at least provisionally entered in the land register; a mere application is not enough."
+    a: "No later than four months after completion of the work. By then it must be at least provisionally entered in the land register; a mere application is not enough."
   - q: "How do I get rid of a registered lien?"
-    a: "By paying the justified claim, by providing adequate security (for example a bank guarantee) or through court proceedings if the claim does not exist. The general contractor should be contractually obliged to discharge its subcontractors’ liens immediately."
+    a: "By paying the justified claim, by providing adequate security (for example a bank guarantee) or through court proceedings if the claim does not exist. Oblige the general contractor by contract to discharge its subcontractors’ liens at once."
 ---
 
 ## What it is about
 
-Whatever is built on a plot belongs to the landowner. The tradesperson cannot take back installed work. To compensate, the Swiss Civil Code (Art. 837 ff.) grants a claim to a statutory mortgage. If nobody pays, the lienholder can ultimately demand realisation of the property.
+Whatever is built on a plot belongs to the landowner, and the tradesperson cannot take back installed work. To compensate, the Swiss Civil Code (Art. 837 ff.) grants a claim to a statutory mortgage. If nobody pays, the lienholder can ultimately demand realisation of the property.
 
 The tricky part is that **subcontractors** have this right too. If the owner has paid the general contractor in full but the contractor has not paid its plasterer, the plasterer can still have a lien registered on the plot. To clear it, the owner may in the worst case pay a second time.
 
@@ -48,8 +48,8 @@ With separate trades the risk is lower because the owner pays each contractor it
 
 ## If a lien is filed anyway
 
-React immediately, as procedural deadlines are short. Check whether the four-month period was met, whether the claim exists and in what amount, and demand in writing that the general contractor discharge it. Engage a lawyer for the court proceedings.
+React immediately, as procedural deadlines are short. Check the four-month period and the claim, and demand in writing that the general contractor discharge it. Engage a lawyer for the court proceedings.
 
 ## Our contribution
 
-As construction managers we release payments strictly by progress, require subcontractor payment confirmations under general contractor models and monitor deadlines until final payment. This substantially reduces the risk of a lien.
+We release payments strictly by progress, require subcontractor payment confirmations under general contractor models and monitor deadlines until final payment.

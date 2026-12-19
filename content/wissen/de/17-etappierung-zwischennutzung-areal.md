@@ -1,22 +1,22 @@
 ---
 id: "etappierung"
-title: "Etappierung und Zwischennutzung: So finanziert sich ein Areal während der Entwicklung"
-description: "Wie Etappen auf einem Gewerbe- oder Industrieareal geschnitten werden, wie Zwischennutzungen Ertrag sichern und worauf bei Verträgen, Bewilligungen und Infrastruktur zu achten ist."
+title: "Etappen und Zwischennutzung bei der Arealentwicklung"
+description: "Wie Etappen auf einem Gewerbeareal geschnitten werden, wie Zwischennutzungen Ertrag sichern und was bei Verträgen, Bewilligungen und Infrastruktur gilt."
 category: "Arealentwicklung"
 date: "2026-11-25"
-summary: "Etappierung macht eine langfristige Arealentwicklung finanzierbar und steuerbar: Jede Etappe ist ein abgeschlossenes Projekt mit eigenem Budget, eigener Bewilligung und funktionierender Infrastruktur. Zwischennutzungen sichern bis zum Baubeginn Ertrag und Belebung, verlangen aber befristete Verträge, eine baurechtliche Abklärung und klare Regeln zu Investitionen und Rückbau."
+summary: "Etappen machen eine lange Arealentwicklung finanzierbar und steuerbar. Jede ist ein abgeschlossenes Projekt mit eigenem Budget, eigener Bewilligung und funktionierender Infrastruktur. Zwischennutzungen bringen bis zum Baubeginn Ertrag, brauchen aber befristete Verträge, eine Bewilligungsabklärung und klare Regeln zu Investitionen und Rückbau."
 faq:
   - q: "Braucht eine Zwischennutzung eine Baubewilligung?"
-    a: "Häufig ja. Eine Nutzungsänderung ist in der Regel auch dann bewilligungspflichtig, wenn baulich wenig verändert wird, etwa wenn aus einer Lagerhalle ein Veranstaltungsort oder eine Sportnutzung wird. Brandschutz, Fluchtwege, Lärm und Parkierung werden neu beurteilt."
+    a: "Häufig ja. Eine Nutzungsänderung ist meist auch ohne grosse bauliche Eingriffe bewilligungspflichtig, etwa wenn aus einer Lagerhalle ein Veranstaltungsort wird. Brandschutz, Fluchtwege, Lärm und Parkierung werden neu beurteilt."
   - q: "Wie verhindere ich, dass Zwischennutzer die Entwicklung blockieren?"
-    a: "Durch befristete Mietverträge mit klar kommuniziertem Enddatum, frühzeitige Information und realistische Fristen. Bei Geschäftsmieten kann der Mieter unter Umständen eine Erstreckung verlangen; dies ist bei der Terminplanung zu berücksichtigen und rechtlich sauber zu gestalten."
+    a: "Mit befristeten Mietverträgen, klar kommuniziertem Enddatum und realistischen Fristen. Bei Geschäftsmieten kann der Mieter unter Umständen eine Erstreckung verlangen, was in Terminplan und Vertrag zu berücksichtigen ist."
   - q: "Wie gross sollte eine Etappe sein?"
-    a: "So gross, dass sie für sich wirtschaftlich und betrieblich funktioniert, und so klein, dass sie in der aktuellen Marktlage vermietet und finanziert werden kann. In der Praxis orientiert sich die Grösse oft an einem Ankermieter oder an der Fläche, die in zwei bis drei Jahren absorbiert wird."
+    a: "So gross, dass sie für sich funktioniert, und so klein, dass sie im aktuellen Markt vermietet und finanziert werden kann. Oft richtet sich die Grösse nach einem Ankermieter oder nach der Fläche, die in zwei bis drei Jahren vermietet wird."
 ---
 
 ## Wozu Etappen dienen
 
-Kaum eine Eigentümerschaft kann oder will ein ganzes Areal in einem Zug neu bauen. Etappen verteilen Investition und Risiko, lassen den Bestand weiter Ertrag bringen und erlauben, aus jeder Etappe für die nächste zu lernen. Voraussetzung ist ein Masterplan, der sicherstellt, dass die Summe der Etappen ein funktionierendes Ganzes ergibt.
+Kaum eine Eigentümerschaft baut ein ganzes Areal in einem Zug neu. Etappen verteilen Investition und Risiko, der Bestand bringt weiter Ertrag, und jede Etappe lehrt etwas für die nächste. Ein Masterplan stellt sicher, dass die Etappen zusammen ein funktionierendes Ganzes ergeben.
 
 ## Wie man Etappen schneidet
 
@@ -42,7 +42,7 @@ Am Ende jeder Etappe steht ein definierter Zustand:
 
 ## Zwischennutzung: Ertrag statt Leerstand
 
-Zwischen Auszug des letzten regulären Mieters und Baubeginn liegen oft Jahre. Leerstand kostet Geld für Heizung, Versicherung und Bewachung, dazu kommen Vandalismus und Imageverlust. Zwischennutzungen bringen in dieser Zeit Ertrag.
+Zwischen dem Auszug des letzten Mieters und dem Baubeginn liegen oft Jahre. Leerstand kostet Heizung, Versicherung und Bewachung und lädt zu Vandalismus ein. Zwischennutzungen bringen in dieser Zeit Ertrag.
 
 | Geeignete Zwischennutzungen | Worauf zu achten ist |
 |---|---|
@@ -62,7 +62,7 @@ Zwischen Auszug des letzten regulären Mieters und Baubeginn liegen oft Jahre. L
 
 ### Bewilligung und Sicherheit
 
-Klären Sie mit der Gemeinde früh, ob die Zwischennutzung bewilligungspflichtig ist und ob eine befristete Bewilligung möglich ist. Der Eigentümer bleibt für die Sicherheit des Gebäudes verantwortlich: Elektroinstallationen, Brandschutz und Tragsicherheit müssen für die neue Nutzung genügen. Vor dem Einzug lohnt sich eine kurze Sicherheitsbegehung mit Protokoll.
+Klären Sie mit der Gemeinde früh, ob die Zwischennutzung bewilligungspflichtig ist und ob eine befristete Bewilligung möglich ist. Der Eigentümer bleibt für die Sicherheit verantwortlich. Elektrik, Brandschutz und Tragsicherheit müssen für die neue Nutzung genügen. Vor dem Einzug lohnt sich eine kurze Sicherheitsbegehung mit Protokoll.
 
 ## Den Bestand nicht vergessen
 
@@ -70,4 +70,4 @@ Gebäude, die in einer späten Etappe ersetzt werden, brauchen bis dahin einen M
 
 ## Kommunikation
 
-Mieter, Nachbarn und Gemeinde wollen wissen, was wann passiert. Ein einfacher, jährlich aktualisierter Etappenplan und eine Ansprechperson schaffen Vertrauen und können spätere Bewilligungsverfahren verkürzen.
+Mieter, Nachbarn und Gemeinde wollen wissen, was wann passiert. Ein jährlich aktualisierter Etappenplan und eine feste Ansprechperson schaffen Vertrauen und können spätere Bewilligungsverfahren verkürzen.

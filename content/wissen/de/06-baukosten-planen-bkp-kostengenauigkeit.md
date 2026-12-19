@@ -1,19 +1,19 @@
 ---
 id: "baukosten"
 title: "Baukosten richtig planen: BKP, Kostengenauigkeit und Reserven"
-description: "Wie Baukosten in der Schweiz gegliedert und geschätzt werden: BKP und eBKP-H, Genauigkeit je Phase, Reserven, Teuerung und die häufigsten Budgetfallen."
+description: "Wie Baukosten in der Schweiz gegliedert und geschätzt werden: BKP und eBKP-H, Genauigkeit je Phase, Reserven, Teuerung und typische Budgetfallen."
 category: "Kosten & Verträge"
 date: "2026-11-25"
 featured: true
 tool: "kosten"
-summary: "Baukosten werden in der Schweiz nach Baukostenplan (BKP) oder elementbasiert nach eBKP-H gegliedert und mit jeder Phase genauer: rund ±25 % in der Machbarkeit, ±15 % im Vorprojekt, ±10 % mit dem Kostenvoranschlag. Ein tragfähiges Budget umfasst neben dem Gebäude auch Vorbereitung, Umgebung, Baunebenkosten, Reserven und die Teuerung. Zudem hält es klar fest, was nicht enthalten ist."
+summary: "Baukosten werden nach Baukostenplan (BKP) oder eBKP-H gegliedert und mit jeder Phase genauer, von rund ±25 % in der Machbarkeit bis ±10 % im Kostenvoranschlag. Ein gutes Budget enthält auch Vorbereitung, Umgebung, Nebenkosten, Reserve und Teuerung und sagt klar, was fehlt."
 faq:
   - q: "Was ist der Unterschied zwischen Kostenschätzung und Kostenvoranschlag?"
-    a: "Die Kostenschätzung entsteht im Vorprojekt auf Basis von Kennwerten und hat üblicherweise eine Genauigkeit von ±15 %. Der Kostenvoranschlag entsteht im Bauprojekt, ist nach Arbeitsgattungen detailliert und wird üblicherweise mit ±10 % vereinbart."
+    a: "Die Kostenschätzung entsteht im Vorprojekt aus Kennwerten und ist meist auf ±15 % genau. Der Kostenvoranschlag entsteht im Bauprojekt, ist nach Arbeitsgattungen gegliedert und wird meist mit ±10 % vereinbart."
   - q: "Wie viel Reserve braucht ein Bauprojekt?"
-    a: "Bei Neubauten sind rund 5 % der Bausumme üblich, bei Umbauten und Sanierungen 10 bis 15 %, weil der Bestand erst beim Öffnen alle Informationen preisgibt. Die Reserve gehört der Bauherrschaft und wird nur mit ihrer Freigabe verwendet."
+    a: "Bei Neubauten rund 5 % der Bausumme, bei Umbauten und Sanierungen 10 bis 15 %, weil der Bestand Überraschungen bringt. Die Reserve gehört der Bauherrschaft und wird nur mit ihrer Freigabe verwendet."
   - q: "Sind Baukosten inklusive Mehrwertsteuer?"
-    a: "Das muss in jeder Kostenangabe ausdrücklich stehen. Private rechnen inklusive Mehrwertsteuer von 8.1 %; vorsteuerabzugsberechtigte Unternehmen rechnen oft exklusive. Verwechslungen sind eine klassische Budgetfalle."
+    a: "Das muss bei jeder Kostenangabe stehen. Private rechnen inklusive 8.1 % Mehrwertsteuer, vorsteuerabzugsberechtigte Unternehmen oft exklusive. Verwechslungen sind eine klassische Budgetfalle."
 ---
 
 ## Gliederung der Baukosten: BKP und eBKP-H
@@ -29,7 +29,7 @@ Der **Baukostenplan (BKP)** gliedert nach Arbeitsgattungen und ist das Rückgrat
 | 5 | Baunebenkosten (Gebühren, Anschlüsse, Versicherungen, Finanzierung) | 4–8 % |
 | 9 | Ausstattung | nach Bedarf |
 
-BKP 0 (Grundstück) kommt hinzu. Der **eBKP-H** gliedert nach Bauteilen (Konstruktion, Technik, Fassade, Dach, Ausbau usw.). Er eignet sich für frühe Phasen, weil sich Elemente mit Kennwerten hinterlegen lassen, bevor Arbeitsgattungen bekannt sind.
+BKP 0 (Grundstück) kommt hinzu. Der **eBKP-H** gliedert nach Bauteilen (Konstruktion, Technik, Fassade, Dach, Ausbau usw.). Er eignet sich für frühe Phasen, weil Bauteile schon mit Kennwerten gerechnet werden können.
 
 ## Genauigkeit wächst mit der Planung
 
@@ -40,7 +40,7 @@ BKP 0 (Grundstück) kommt hinzu. Der **eBKP-H** gliedert nach Bauteilen (Konstru
 | Bauprojekt | Kostenvoranschlag | ±10 % |
 | Nach Vergabe der Hauptarbeiten | Revidierter Kostenvoranschlag | ±5 % |
 
-Die Bandbreite ist keine Reserve. Ein Kostenvoranschlag von CHF 5 Mio. mit ±10 % kann korrekt bei CHF 5.5 Mio. abschliessen. Wer ein hartes Kostendach hat, muss es vom oberen Rand her planen.
+Die Bandbreite ist keine Reserve. Ein Kostenvoranschlag von CHF 5 Mio. mit ±10 % kann korrekt bei CHF 5.5 Mio. abschliessen. Wer ein festes Kostendach hat, plant vom oberen Rand her.
 
 ## Kennwerte richtig lesen
 
@@ -62,4 +62,4 @@ Kennwerte pro Quadratmeter Geschossfläche oder pro Kubikmeter Gebäudevolumen (
 - **Reserve transparent führen:** Jede Entnahme wird begründet und freigegeben.
 - **Änderungen nur mit Preis und Terminfolge** freigeben.
 
-Für eine erste Grössenordnung können Sie unseren Baukosten-Rechner verwenden. Er ersetzt keine Kostenschätzung am konkreten Projekt, zeigt aber, in welchem Rahmen sich Ihr Vorhaben bewegt.
+Eine erste Grössenordnung liefert unser Baukosten-Rechner. Er ersetzt keine Kostenschätzung am konkreten Projekt.

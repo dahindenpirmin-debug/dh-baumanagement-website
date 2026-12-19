@@ -1,22 +1,22 @@
 ---
 id: "due-diligence"
-title: "Technical due diligence when buying commercial property in Switzerland"
+title: "Technical due diligence when buying commercial property"
 description: "What technical due diligence examines, how investment needs and risks are quantified, and how the findings feed into purchase price and contract."
 category: "Commercial & industrial"
 date: "2026-11-25"
-summary: "Technical due diligence (TDD) examines, before purchase, the structural and technical condition of a property, its regulatory compliance and the investment needed over the next ten years. The result is a report with traffic-light ratings and priced measures. It underpins price negotiation, warranty clauses and financing, and after the purchase it serves as a maintenance plan."
+summary: "Technical due diligence examines, before purchase, the condition of a property, its compliance and the investment needed over the next ten years. The report with traffic-light ratings and priced measures supports price negotiation, contract and financing, and later serves as a maintenance plan."
 faq:
   - q: "How long does technical due diligence take?"
-    a: "For a single commercial property, usually two to four weeks from access to the data room and the inspection. Under time pressure, a shortened review of the biggest risks (red-flag report) is possible within days."
+    a: "For a single commercial property, usually two to four weeks from access to documents and building. Under time pressure, a shortened review of the biggest risks (red-flag report) is possible within days."
   - q: "What happens with the findings?"
-    a: "Identified defects and deferred maintenance are priced and lead to a price reduction, to representations and warranties in the purchase agreement, to a retention or, where exclusion criteria exist, to walking away."
+    a: "Defects and deferred maintenance are priced. They lead to a price reduction, representations in the purchase agreement, a retention or walking away."
   - q: "Isn’t the bank’s valuation enough?"
     a: "The bank’s valuation assesses lending value, usually without in-depth technical review. Hidden refurbishment needs in the roof, building services or due to hazardous materials often go undetected."
 ---
 
 ## Why the review pays off
 
-Buyers of existing property in Switzerland generally buy “as seen”: liability for material defects is usually largely excluded in the purchase agreement. Whatever is not identified before notarisation is borne by the buyer. A leaking 3,000 m² flat roof, a chiller with a refrigerant that is no longer permitted, or asbestos-containing floor coverings can quickly mean a six-figure sum.
+Existing property in Switzerland is usually bought “as seen”, with liability for defects largely excluded in the purchase agreement. Whatever is not identified before notarisation is borne by the buyer. A leaking 3,000 m² flat roof, a chiller with a refrigerant that is no longer permitted, or asbestos-containing floor coverings can quickly mean a six-figure sum.
 
 ## Scope of review
 
@@ -66,4 +66,4 @@ Depending on findings, further investigations (hazardous materials, ground, stru
 
 ## Our background
 
-We bring experience from site management and from several years as a valuation expert for a cantonal building insurer. This helps us to spot damage and to price it realistically.
+We know site management and spent several years as a valuation expert for a cantonal building insurer. This helps us spot damage and price it realistically.

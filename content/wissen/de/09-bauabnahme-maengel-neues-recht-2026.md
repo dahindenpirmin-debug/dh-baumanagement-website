@@ -1,22 +1,22 @@
 ---
 id: "abnahme"
 title: "Bauabnahme und Mängel: Was seit 2026 gilt"
-description: "Ablauf der Bauabnahme, Mängelrechte nach OR und SIA 118 und die Neuerungen im Bauvertragsrecht seit 1. Januar 2026: 60 Tage Rügefrist, zwingendes Nachbesserungsrecht."
+description: "Ablauf der Bauabnahme, Mängelrechte nach OR und SIA 118 und was seit 1. Januar 2026 gilt: 60 Tage Rügefrist, zwingendes Nachbesserungsrecht."
 category: "Kosten & Verträge"
 date: "2026-11-25"
-summary: "Mit der Abnahme geht das Werk in die Obhut der Bauherrschaft über und die Mängelfristen beginnen zu laufen. Für Verträge ab dem 1. Januar 2026 gilt bei Bauwerken eine gesetzliche Rügefrist von 60 Tagen, die nicht verkürzt werden kann, und das Recht auf unentgeltliche Nachbesserung lässt sich nicht mehr wegbedingen. Die SIA-Norm 118 gewährt zusätzlich eine zweijährige Rügefrist; Mängelrechte verjähren bei Bauwerken nach fünf Jahren."
+summary: "Mit der Abnahme übernimmt die Bauherrschaft das Werk, und die Mängelfristen beginnen. Für Verträge ab 1. Januar 2026 gilt bei Bauwerken eine zwingende Rügefrist von 60 Tagen, und das Recht auf unentgeltliche Nachbesserung kann nicht mehr ausgeschlossen werden. Die SIA 118 gewährt zusätzlich zwei Jahre Rügefrist, Mängelrechte verjähren nach fünf Jahren."
 faq:
   - q: "Gilt das neue Recht auch für meinen bestehenden Vertrag?"
-    a: "Die revidierten Bestimmungen gelten für Verträge, die ab dem 1. Januar 2026 abgeschlossen wurden. Für ältere Verträge bleibt das bisherige Recht anwendbar. Dort müssen Mängel grundsätzlich sofort nach Entdeckung gerügt werden, sofern nicht die SIA 118 vereinbart ist."
+    a: "Das neue Recht gilt für Verträge ab dem 1. Januar 2026. Für ältere Verträge gilt das bisherige Recht, Mängel müssen dort grundsätzlich sofort nach Entdeckung gerügt werden, sofern nicht die SIA 118 vereinbart ist."
   - q: "Was ist der Unterschied zwischen Abnahme und Übergabe?"
-    a: "Die Abnahme ist die rechtliche Prüfung und Entgegennahme des Werks gegenüber dem Unternehmer. Die Übergabe an Nutzer, Mieter oder Käufer ist ein separater Schritt mit eigenem Protokoll."
+    a: "Die Abnahme ist die rechtliche Prüfung und Entgegennahme des Werks gegenüber dem Unternehmer. Die Übergabe an Nutzer, Mieter oder Käufer ist ein eigener Schritt mit eigenem Protokoll."
   - q: "Darf ich bei Mängeln die Zahlung zurückhalten?"
-    a: "Bei wesentlichen Mängeln kann die Abnahme zurückgestellt werden. Bei unwesentlichen Mängeln wird abgenommen und ein angemessener Betrag bis zur Behebung zurückbehalten. Zusätzlich sichert üblicherweise eine Garantie eines Finanzinstituts die Mängelrechte ab."
+    a: "Bei wesentlichen Mängeln wird die Abnahme zurückgestellt. Bei unwesentlichen Mängeln wird abgenommen und ein angemessener Betrag bis zur Behebung zurückbehalten. Meist sichert zusätzlich eine Bankgarantie die Mängelrechte."
 ---
 
 ## Warum die Abnahme so wichtig ist
 
-Mit der Abnahme passieren drei Dinge gleichzeitig: Das Werk gilt als abgeliefert, die Gefahr geht auf die Bauherrschaft über, und die Rüge- und Verjährungsfristen beginnen. Eine sorgfältig vorbereitete Abnahme ist deshalb weit mehr als ein Formalakt. Für die Qualität ist sie der wichtigste Moment im ganzen Projekt.
+Mit der Abnahme gilt das Werk als abgeliefert, die Gefahr geht auf die Bauherrschaft über, und die Rüge- und Verjährungsfristen beginnen. Für die Qualität ist sie deshalb der wichtigste Moment im ganzen Projekt.
 
 ## Ablauf nach SIA 118
 
@@ -40,7 +40,7 @@ Bei Einzelvergaben erfolgt die Abnahme pro Arbeitsgattung. Technische Anlagen we
 | Verjährung | fünf Jahre bei unbeweglichen Werken | fünf Jahre ab Abnahme |
 | Absichtlich verschwiegene Mängel | zehn Jahre | zehn Jahre |
 
-Die 60-Tage-Frist ist zwingend: Kürzere Fristen in Verträgen oder allgemeinen Geschäftsbedingungen sind unwirksam.
+Die 60-Tage-Frist ist zwingend. Kürzere Fristen in Verträgen oder AGB sind unwirksam.
 
 ## Was die Revision 2026 sonst noch bringt
 
@@ -60,4 +60,4 @@ Liegt ein Mangel vor, kann die Bauherrschaft nach OR Nachbesserung, Minderung od
 
 ## Vor Ablauf der Garantie
 
-Wir empfehlen eine systematische Begehung rund drei Monate vor Ablauf der zweijährigen Rügefrist und eine weitere vor Ablauf der fünf Jahre. Mängel, die dann dokumentiert und gerügt sind, bleiben gesichert; die Garantie wird erst nach Behebung freigegeben.
+Wir empfehlen eine Begehung rund drei Monate vor Ablauf der zweijährigen Rügefrist und eine weitere vor Ablauf der fünf Jahre. Was dann dokumentiert und gerügt ist, bleibt gesichert, und die Garantie wird erst nach Behebung freigegeben.

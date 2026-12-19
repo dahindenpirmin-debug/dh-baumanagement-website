@@ -1,22 +1,22 @@
 ---
 id: "baubewilligung"
-title: "Baubewilligung im Kanton Luzern: Ablauf, Dauer und häufige Stolpersteine"
-description: "So läuft das Baubewilligungsverfahren im Kanton Luzern ab: Unterlagen, öffentliche Auflage, Einsprachen, Dauer und Besonderheiten bei Gewerbe- und Industriebauten."
+title: "Baubewilligung im Kanton Luzern: Ablauf und Dauer"
+description: "So läuft das Baubewilligungsverfahren im Kanton Luzern ab: Unterlagen, Auflage, Einsprachen, Dauer und Besonderheiten bei Gewerbe- und Industriebauten."
 category: "Grundlagen"
 date: "2026-11-25"
-summary: "Im Kanton Luzern wird das Baugesuch bei der Standortgemeinde eingereicht, in der Regel während 20 Tagen öffentlich aufgelegt und von der Gemeinde zusammen mit den kantonalen Fachstellen beurteilt. Für ein vollständiges Gesuch ohne Einsprachen sollten Bauherrschaften mit rund zwei bis vier Monaten rechnen; bei Gewerbe- und Industriebauten kommen zusätzliche Prüfungen wie Arbeitnehmerschutz, Umwelt und Brandschutz hinzu."
+summary: "Im Kanton Luzern geht das Baugesuch an die Standortgemeinde, liegt in der Regel 20 Tage öffentlich auf und wird mit den kantonalen Fachstellen beurteilt. Ein vollständiges Gesuch ohne Einsprachen dauert rund zwei bis vier Monate, bei Gewerbe- und Industriebauten kommen weitere Prüfungen hinzu."
 faq:
   - q: "Wie lange dauert eine Baubewilligung im Kanton Luzern?"
-    a: "Bei vollständigen Unterlagen und ohne Einsprachen meist zwei bis vier Monate ab Einreichung. Unvollständige Gesuche, kantonale Sonderbewilligungen, Einsprachen und Beschwerden können das Verfahren deutlich verlängern."
+    a: "Mit vollständigen Unterlagen und ohne Einsprachen meist zwei bis vier Monate ab Einreichung. Lücken im Gesuch, kantonale Sonderbewilligungen, Einsprachen und Beschwerden verlängern das Verfahren."
   - q: "Was ist ohne Baubewilligung erlaubt?"
-    a: "Das kantonale Recht nimmt bestimmte kleine Vorhaben von der Bewilligungspflicht aus. Die Abgrenzung ist im Einzelfall heikel, etwa bei Nutzungsänderungen ohne bauliche Massnahmen. Fragen Sie im Zweifel vor Baubeginn beim Bauamt der Gemeinde nach."
+    a: "Das kantonale Recht nimmt bestimmte kleine Vorhaben aus. Die Abgrenzung ist heikel, etwa bei Nutzungsänderungen ohne bauliche Massnahmen. Fragen Sie im Zweifel vorher beim Bauamt der Gemeinde nach."
   - q: "Wie lange ist eine Baubewilligung gültig?"
     a: "Baubewilligungen sind befristet; im Kanton Luzern muss in der Regel innert zwei Jahren mit dem Bau begonnen werden. Massgebend sind die Bewilligung selbst und das aktuelle kantonale Recht."
 ---
 
 ## Der Ablauf in sechs Schritten
 
-**1. Vorabklärung.** Bevor Pläne gezeichnet werden, klärt man Zone, Bau- und Zonenreglement, Abstände, Höhen, Überbauungsziffer, Gewässerraum, Gefahrenkarte und den Kataster der belasteten Standorte. Bei grösseren Vorhaben lohnt sich eine Voranfrage bei der Gemeinde. Sie klärt heikle Punkte, bevor Planungskosten anfallen.
+**1. Vorabklärung.** Bevor Pläne gezeichnet werden, klärt man Zone, Bau- und Zonenreglement, Abstände, Höhen, Überbauungsziffer, Gewässerraum, Gefahrenkarte und den Kataster der belasteten Standorte. Bei grösseren Vorhaben klärt eine Voranfrage bei der Gemeinde heikle Punkte, bevor Planungskosten anfallen.
 
 **2. Baugesuch erstellen.** Zum Gesuch gehören Formulare, Situationsplan des Geometers, Grundrisse, Schnitte und Fassaden, Umgebungsplan, Energie- und Brandschutznachweise sowie je nach Vorhaben weitere Unterlagen (Lärm, Entwässerung, Parkierung, Schutzraum). Im Kanton Luzern wird das Gesuch elektronisch eingereicht.
 
@@ -26,7 +26,7 @@ faq:
 
 **5. Prüfung und Koordination.** Die Gemeinde beurteilt das Gesuch; braucht es kantonale Bewilligungen oder Stellungnahmen, werden diese koordiniert eingeholt.
 
-**6. Entscheid.** Die Baubewilligung enthält Auflagen und Bedingungen. Lesen Sie diese genau. Nach Ablauf der Rechtsmittelfrist ist die Bewilligung rechtskräftig, und nach der Baufreigabe darf begonnen werden.
+**6. Entscheid.** Die Baubewilligung enthält Auflagen und Bedingungen, die Sie genau lesen sollten. Nach Ablauf der Rechtsmittelfrist ist sie rechtskräftig, nach der Baufreigabe darf begonnen werden.
 
 ## Besonderheiten bei Gewerbe und Industrie
 
@@ -46,6 +46,6 @@ faq:
 
 ## So planen Sie die Zeit richtig ein
 
-Planen Sie neben der Verfahrensdauer auch die Erarbeitung des Gesuchs (je nach Projekt ein bis drei Monate) und die Zeit zwischen Bewilligung und Baubeginn ein. In dieser Zeit werden Auflagen erfüllt, die Ausführung geplant und die Arbeiten ausgeschrieben. Ausschreiben kann man schon während des Verfahrens. Vergeben sollte man aber erst, wenn die Bewilligung rechtskräftig ist oder der Vertrag einen entsprechenden Vorbehalt enthält.
+Rechnen Sie zusätzlich mit ein bis drei Monaten für das Gesuch und mit Zeit zwischen Bewilligung und Baubeginn, um Auflagen zu erfüllen und die Ausführung zu planen. Ausschreiben kann man schon während des Verfahrens. Vergeben sollte man erst, wenn die Bewilligung rechtskräftig ist oder der Vertrag einen Vorbehalt enthält.
 
 Während der Ausführung verlangt die Gemeinde Baukontrollen, typischerweise beim Schnurgerüst, im Rohbau und vor dem Bezug. Diese Termine gehören in den Bauablauf.

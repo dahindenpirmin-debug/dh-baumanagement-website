@@ -1,22 +1,22 @@
 ---
 id: "laufender-betrieb"
-title: "Converting a building during live operations: keeping production running"
-description: "How commercial and industrial companies convert buildings while operations continue: phasing, temporary works, safety, dust and noise control, communication."
+title: "Converting during live operations: keeping production running"
+description: "How companies convert buildings while operations continue: phasing, temporary works, safety, dust and noise control, communication."
 category: "Commercial & industrial"
 date: "2026-11-25"
-summary: "When converting during live operations, the biggest risk is the business interruption rather than the construction itself. Projects therefore start from operational requirements: which systems may be down and for how long, which routes must stay open and when shutdown windows are possible. From this follow stages, temporary works and a programme aligned with shift patterns and works holidays."
+summary: "When converting during live operations, the biggest risk is the business interruption. First you clarify which systems may be down and for how long and which routes must stay open. This yields stages, temporary works and a programme aligned with shifts and works holidays."
 faq:
   - q: "Is converting during operations more expensive?"
-    a: "Yes. Construction costs are noticeably higher than in a vacated building because of phasing, temporary works, protection measures and night or weekend work. Against this stand the avoided costs of a production stoppage or relocation, which usually weigh far more."
+    a: "Yes, because of phasing, temporary works, protection measures and night or weekend work. A production stoppage or relocation, however, usually costs far more."
   - q: "Who is responsible for safety?"
-    a: "The operator and the contractors must coordinate their safety measures. In practice a joint health and safety plan is drawn up, with clear responsibilities, access rules and hot-work permits."
+    a: "Operator and contractors together. They draw up a joint safety plan with clear responsibilities, access rules and hot-work permits."
   - q: "How far ahead must it be planned?"
     a: "Shutdown windows during works holidays or public holidays often have to be fixed a year in advance, because lead times and contractor capacity are aligned with them."
 ---
 
 ## Operations set the pace
 
-On a greenfield site the construction sequence sets the programme. In a live operation it is the other way round. The starting point is therefore an operational analysis with three questions:
+On a new build the construction sequence sets the programme; in a live operation it is the other way round. Start with three questions.
 
 1. **What must never fail?** Server room, cooling, compressed air, fire alarm, dispatch.
 2. **What may be shut down as planned, and for how long?** A line during overhaul, a hall over the works holiday, a gate for one night.
@@ -47,7 +47,7 @@ For each stage, define:
 
 ## Know the existing building
 
-As-built drawings are rarely correct. Before tender, trial openings, service tracing, a hazardous-materials survey (a must to clarify for buildings from before 1990) and a structural assessment pay off. Every surprise found before start costs a fraction of what it would cost inside a shutdown window.
+As-built drawings are rarely correct. Before tender, trial openings, service tracing, a hazardous-materials survey (a must to clarify for buildings from before 1990) and a structural assessment pay off. A surprise found before start costs a fraction of what it costs inside a shutdown window.
 
 ## Plan shutdown windows meticulously
 
@@ -55,8 +55,8 @@ For critical switch-overs, for example of the main distribution board, cooling, 
 
 ## Contracts and cost
 
-Tender documents must state the operational constraints: working hours, stages, access rules, cleaning duties. Otherwise they become change orders. Allow a contingency of 10 to 15% and agree binding dates with liquidated damages for shutdown windows.
+Working hours, stages, access rules and cleaning duties belong in the tender, otherwise they become change orders. Allow a contingency of 10 to 15% and agree binding dates with liquidated damages for shutdown windows.
 
 ## Communication
 
-A short weekly alignment between site management and plant management, a three-week look-ahead and a notice for staff go a long way. People who know when it gets loud and which entrance is closed will support the conversion.
+A weekly alignment between site and plant management, a three-week look-ahead and a notice for staff go a long way. People who know when it gets loud will support the conversion.

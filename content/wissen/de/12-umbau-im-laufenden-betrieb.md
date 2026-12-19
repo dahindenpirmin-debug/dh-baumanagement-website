@@ -1,22 +1,22 @@
 ---
 id: "laufender-betrieb"
-title: "Umbau im laufenden Betrieb: So bleibt die Produktion am Laufen"
+title: "Umbau im laufenden Betrieb: So läuft die Produktion weiter"
 description: "Wie Gewerbe- und Industriebetriebe bei laufendem Betrieb umbauen: Etappierung, Provisorien, Sicherheit, Staub- und Lärmschutz, Kommunikation."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Beim Umbau im laufenden Betrieb ist der Betriebsunterbruch das grösste Risiko, weniger der Bau selbst. Am Anfang stehen deshalb die Anforderungen des Betriebs: welche Anlagen wie lange stillstehen dürfen, welche Wege frei bleiben müssen und wann Sperrfenster möglich sind. Daraus entstehen Etappen, Provisorien und ein Bauprogramm, das sich nach Schichtplan und Betriebsferien richtet."
+summary: "Beim Umbau im laufenden Betrieb ist der Betriebsunterbruch das grösste Risiko. Zuerst wird geklärt, welche Anlagen wie lange stillstehen dürfen und welche Wege frei bleiben müssen. Daraus entstehen Etappen, Provisorien und ein Bauprogramm nach Schichtplan und Betriebsferien."
 faq:
   - q: "Ist ein Umbau im laufenden Betrieb teurer?"
-    a: "Ja, die Baukosten liegen wegen Etappierung, Provisorien, Schutzmassnahmen und Nacht- oder Wochenendarbeit spürbar höher als bei einem geräumten Gebäude. Dem stehen die vermiedenen Kosten eines Produktionsunterbruchs oder einer Auslagerung gegenüber, die meist deutlich schwerer wiegen."
+    a: "Ja, wegen Etappen, Provisorien, Schutzmassnahmen und Nacht- oder Wochenendarbeit. Ein Produktionsunterbruch oder eine Auslagerung kostet aber meist deutlich mehr."
   - q: "Wer ist für die Sicherheit verantwortlich?"
-    a: "Betrieb und Bauunternehmer müssen ihre Sicherheitsmassnahmen koordinieren. In der Praxis wird ein gemeinsames Sicherheits- und Gesundheitsschutzkonzept erstellt, mit klaren Zuständigkeiten, Zutrittsregeln und Bewilligungen für Heissarbeiten."
+    a: "Betrieb und Unternehmer gemeinsam. Sie erstellen ein Sicherheitskonzept mit klaren Zuständigkeiten, Zutrittsregeln und Bewilligungen für Heissarbeiten."
   - q: "Wie lange im Voraus muss geplant werden?"
     a: "Sperrfenster in Betriebsferien oder über Feiertage müssen oft ein Jahr im Voraus feststehen, weil Lieferfristen und Unternehmerkapazitäten darauf abgestimmt werden."
 ---
 
 ## Der Betrieb gibt den Takt vor
 
-Bei einem Neubau auf der grünen Wiese bestimmt der Bauablauf das Programm. Im laufenden Betrieb ist es umgekehrt. Am Anfang steht deshalb eine Betriebsanalyse mit drei Fragen:
+Beim Neubau bestimmt der Bauablauf das Programm, im laufenden Betrieb ist es umgekehrt. Am Anfang stehen deshalb drei Fragen.
 
 1. **Was darf nie ausfallen?** Serverraum, Kälte, Druckluft, Brandmeldeanlage, Versand.
 2. **Was darf geplant ausfallen und wie lange?** Eine Linie während der Revision, eine Halle über die Betriebsferien, ein Tor für eine Nacht.
@@ -47,7 +47,7 @@ Für jede Etappe wird festgelegt:
 
 ## Den Bestand kennen
 
-Bestandspläne stimmen selten. Vor der Ausschreibung lohnen sich Sondagen, Leitungsortung, eine Schadstoffuntersuchung (bei Gebäuden mit Baujahr vor 1990 zwingend abzuklären) und eine statische Beurteilung. Jede Überraschung, die vor Baubeginn gefunden wird, kostet einen Bruchteil dessen, was sie in einem Sperrfenster kosten würde.
+Bestandspläne stimmen selten. Vor der Ausschreibung lohnen sich Sondagen, Leitungsortung, eine Schadstoffuntersuchung (bei Baujahr vor 1990 zwingend abzuklären) und eine statische Beurteilung. Eine Überraschung vor Baubeginn kostet einen Bruchteil dessen, was sie in einem Sperrfenster kostet.
 
 ## Sperrfenster minutiös planen
 
@@ -55,8 +55,8 @@ Für kritische Umschaltungen, etwa an Hauptverteilung, Kälte, Hallenkran oder T
 
 ## Verträge und Kosten
 
-In der Ausschreibung müssen die betrieblichen Einschränkungen stehen: Arbeitszeiten, Etappen, Zutrittsregeln, Reinigungspflichten. Sonst werden sie zu Nachträgen. Planen Sie eine Reserve von 10 bis 15 % ein und vereinbaren Sie für Sperrfenster verbindliche Termine mit Konventionalstrafe.
+Arbeitszeiten, Etappen, Zutrittsregeln und Reinigungspflichten gehören in die Ausschreibung, sonst werden sie zu Nachträgen. Planen Sie eine Reserve von 10 bis 15 % ein und vereinbaren Sie für Sperrfenster verbindliche Termine mit Konventionalstrafe.
 
 ## Kommunikation
 
-Ein wöchentlicher Kurzabgleich zwischen Bauleitung und Betriebsleitung, ein Dreiwochen-Vorschauplan und ein Aushang für die Mitarbeitenden helfen viel. Wer weiss, wann es laut wird und welcher Eingang gesperrt ist, trägt den Umbau mit.
+Ein wöchentlicher Abgleich zwischen Bau- und Betriebsleitung, eine Vorschau auf drei Wochen und ein Aushang für die Mitarbeitenden helfen viel. Wer weiss, wann es laut wird, trägt den Umbau mit.

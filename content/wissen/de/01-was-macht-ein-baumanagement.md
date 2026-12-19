@@ -5,23 +5,23 @@ description: "Baumanagement einfach erklärt: Aufgaben von der Kostenplanung bis
 category: "Grundlagen"
 date: "2026-11-25"
 featured: true
-summary: "Das Baumanagement führt ein Bauprojekt organisatorisch, wirtschaftlich und terminlich: Es plant und kontrolliert Kosten, schreibt Arbeiten aus, koordiniert Planer und Unternehmer, leitet die Baustelle und sorgt für eine saubere Abnahme. Der Architekt entwirft, das Baumanagement setzt um. Die Entscheide trifft weiterhin die Bauherrschaft."
+summary: "Das Baumanagement plant und kontrolliert die Kosten, schreibt die Arbeiten aus, leitet die Baustelle und sorgt für eine saubere Abnahme. Der Architekt entwirft, das Baumanagement setzt um, und die Entscheide trifft die Bauherrschaft."
 faq:
   - q: "Was ist der Unterschied zwischen Baumanagement und Bauleitung?"
-    a: "Die Bauleitung überwacht die Ausführung auf der Baustelle. Baumanagement ist breiter: Es umfasst zusätzlich Kostenplanung, Ausschreibung, Vergabe, Vertragswesen, Terminplanung und Kostenkontrolle über das ganze Projekt."
+    a: "Die Bauleitung überwacht die Ausführung auf der Baustelle. Das Baumanagement umfasst zusätzlich Kostenplanung, Ausschreibung, Vergabe, Verträge und Termine über das ganze Projekt."
   - q: "Brauche ich ein Baumanagement, wenn ich einen Architekten habe?"
-    a: "Viele Architekturbüros erbringen beide Teile. Bei Projekten mit hohem Kosten- oder Termindruck, bei Gewerbe- und Industriebauten oder wenn das Architekturbüro auf Entwurf spezialisiert ist, wird die Realisierung häufig an ein spezialisiertes Baumanagement vergeben."
+    a: "Viele Architekturbüros erbringen beides. Bei hohem Kosten- oder Termindruck, bei Gewerbe- und Industriebauten oder wenn das Büro auf Entwurf spezialisiert ist, geht die Realisierung oft an ein eigenes Baumanagement."
   - q: "Was kostet ein Baumanagement?"
-    a: "Das Honorar richtet sich nach Bausumme, Komplexität und Leistungsumfang und wird nach Aufwand oder als Pauschale vereinbart. Wichtig ist ein klarer Leistungsbeschrieb nach SIA-Phasen, damit sich die Offerten vergleichen lassen."
+    a: "Das Honorar hängt von Bausumme, Komplexität und Leistungsumfang ab und wird nach Aufwand oder pauschal vereinbart. Ein klarer Leistungsbeschrieb nach SIA-Phasen macht Offerten vergleichbar."
 ---
 
 ## Worum es geht
 
-Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird, und zwar im vereinbarten Kostenrahmen, zum vereinbarten Termin und in der bestellten Qualität. Bei ihm laufen die Fäden zwischen Bauherrschaft, Architektur, Fachplanern, Behörden und Unternehmern zusammen.
+Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird, im vereinbarten Kostenrahmen, Termin und in der bestellten Qualität. Es koordiniert Bauherrschaft, Architektur, Fachplaner, Behörden und Unternehmer.
 
 ## Die Kernaufgaben
 
-**1. Kosten planen und steuern.** Das Baumanagement erstellt Kostenschätzung und Kostenvoranschlag, gliedert sie nach Baukostenplan (BKP oder eBKP-H) und führt während der Ausführung eine laufende Kostenkontrolle mit Prognose. Die Bauherrschaft weiss jederzeit, wo das Projekt gegenüber dem Budget steht.
+**1. Kosten planen und steuern.** Das Baumanagement erstellt Kostenschätzung und Kostenvoranschlag, gliedert sie nach Baukostenplan (BKP oder eBKP-H) und führt während der Ausführung eine laufende Kostenkontrolle mit Prognose. So weiss die Bauherrschaft jederzeit, wo sie gegenüber dem Budget steht.
 
 **2. Ausschreiben und vergeben.** Für jede Arbeitsgattung werden Leistungsverzeichnisse erstellt, Offerten eingeholt, bereinigt und verglichen. Die Bauherrschaft erhält einen begründeten Vergabeantrag; den Zuschlag erteilt sie selbst.
 
@@ -42,7 +42,7 @@ Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird, und zwar im 
 | Bauherrenvertretung | Vertritt die Bauherrschaft gegenüber allen Beteiligten, steuert und kontrolliert | Bauherrschaft |
 | General-/Totalunternehmer | Schuldet das fertige Werk zu Preis und Termin | GU/TU selbst |
 
-Der wichtigste Unterschied liegt darin, dass das Baumanagement als Treuhänder auf der Seite der Bauherrschaft steht und nicht an den Unternehmerleistungen verdient. Vergabeerfolge und Einsparungen kommen vollständig der Bauherrschaft zugute. Beim GU-Modell kauft die Bauherrschaft dagegen Preissicherheit ein und gibt dafür Transparenz und Einfluss ab.
+Das Baumanagement steht als Treuhänder auf der Seite der Bauherrschaft und verdient nicht an den Unternehmerleistungen. Das ist der wichtigste Unterschied. Einsparungen gehören vollständig der Bauherrschaft. Beim GU-Modell kauft sie Preissicherheit und gibt dafür Transparenz und Einfluss ab.
 
 ## Wann lohnt sich ein spezialisiertes Baumanagement?
 
@@ -53,4 +53,4 @@ Der wichtigste Unterschied liegt darin, dass das Baumanagement als Treuhänder a
 
 ## Woran man gutes Baumanagement erkennt
 
-Ein gutes Baumanagement führt den Kostenstand monatlich nach, schreibt Protokolle mit klaren Pendenzen und Terminen und prüft Nachträge, bevor sie ausgeführt werden. Die Bauleitung ist auf der Baustelle präsent und nicht nur am Telefon erreichbar. Fragen Sie bei der Auswahl nach vergleichbaren Referenzen und nach der Person, die Ihr Projekt tatsächlich führt.
+Ein gutes Baumanagement führt den Kostenstand monatlich nach, schreibt Protokolle mit klaren Pendenzen und prüft Nachträge, bevor sie ausgeführt werden. Die Bauleitung ist auf der Baustelle präsent. Fragen Sie bei der Auswahl nach vergleichbaren Referenzen und nach der Person, die Ihr Projekt tatsächlich führt.

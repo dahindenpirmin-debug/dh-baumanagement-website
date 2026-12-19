@@ -1,17 +1,17 @@
 ---
 id: "vergabemodelle"
 title: "Einzelleistungsträger, GU oder TU? Vergabemodelle im Vergleich"
-description: "Einzelvergabe, Generalunternehmer oder Totalunternehmer: Unterschiede bei Kosten, Risiko, Einfluss und Transparenz, dazu eine Entscheidungshilfe."
+description: "Einzelvergabe, Generalunternehmer oder Totalunternehmer: Unterschiede bei Kosten, Risiko, Einfluss und Transparenz, mit Entscheidungshilfe."
 category: "Kosten & Verträge"
 date: "2026-11-25"
-summary: "Bei der Einzelvergabe schliesst die Bauherrschaft mit jedem Unternehmer einen eigenen Werkvertrag und behält maximale Transparenz und Einfluss. Der Generalunternehmer (GU) baut nach fertigen Plänen zu einem vereinbarten Preis, der Totalunternehmer (TU) plant und baut aus einer Hand. Je mehr Verantwortung gebündelt wird, desto höher ist die Preissicherheit und desto geringer der Einfluss auf Details und Unternehmerwahl."
+summary: "Bei der Einzelvergabe hat die Bauherrschaft mit jedem Unternehmer einen eigenen Vertrag und behält den grössten Einfluss. Der Generalunternehmer (GU) baut nach fertigen Plänen zum festen Preis, der Totalunternehmer (TU) plant und baut. Je mehr gebündelt wird, desto sicherer der Preis und desto kleiner der Einfluss."
 faq:
   - q: "Ist Bauen mit GU teurer als mit Einzelvergabe?"
-    a: "Der GU rechnet für Koordination, Risiko und Gewinn einen Zuschlag ein, der je nach Projekt und Marktlage häufig im mittleren einstelligen Prozentbereich liegt. Dem stehen eingesparter Koordinationsaufwand und die Preisgarantie gegenüber. Welches Modell günstiger abschliesst, hängt stark von der Qualität der Ausschreibung ab."
+    a: "Der GU rechnet für Koordination, Risiko und Gewinn einen Zuschlag ein, häufig im mittleren einstelligen Prozentbereich. Dafür entfällt Koordinationsaufwand, und der Preis ist garantiert. Welches Modell günstiger abschliesst, hängt stark von der Ausschreibung ab."
   - q: "Was bedeutet Kostendach mit offener Abrechnung?"
-    a: "Der GU oder TU garantiert einen Höchstpreis und legt alle Subunternehmerverträge und Rechnungen offen. Unterschreitungen werden nach einem vereinbarten Schlüssel zwischen Bauherrschaft und Unternehmer geteilt."
+    a: "Der GU oder TU garantiert einen Höchstpreis und legt alle Subunternehmerverträge und Rechnungen offen. Einsparungen werden nach einem vereinbarten Schlüssel geteilt."
   - q: "Kann ich beim GU-Modell die Handwerker mitbestimmen?"
-    a: "Nur, wenn es im Vertrag steht. Üblich sind Vorschlagsrechte der Bauherrschaft oder eine Unternehmerliste, aus welcher der GU wählen muss. Der GU kann dafür Mehrkosten oder eine eingeschränkte Haftung geltend machen."
+    a: "Nur, wenn es im Vertrag steht, etwa mit einer Unternehmerliste, aus welcher der GU wählen muss. Der GU kann dafür Mehrkosten oder eine eingeschränkte Haftung geltend machen."
 ---
 
 ## Die drei Grundmodelle
@@ -43,7 +43,7 @@ faq:
 
 ## Wie weit ist das Projekt definiert?
 
-Ein Pauschalpreis ist nur so gut wie der Leistungsbeschrieb. Alles, was bei Vertragsschluss nicht definiert ist, wird später zum Nachtrag oder zur Qualitätsdiskussion. Deshalb gilt:
+Ein Pauschalpreis ist nur so gut wie der Leistungsbeschrieb. Was bei Vertragsschluss offen ist, wird später zum Nachtrag oder Streitpunkt.
 
 - **Projekt weitgehend definiert, wenig Änderungen erwartet:** GU oder TU spielt seine Stärken aus.
 - **Umbau im Bestand, viele Unbekannte:** Einzelvergabe mit sauber geführter Reserve ist meist ehrlicher und günstiger, weil der Unternehmer kein unkalkulierbares Risiko einpreisen muss.
@@ -61,4 +61,4 @@ Ein Pauschalpreis ist nur so gut wie der Leistungsbeschrieb. Alles, was bei Vert
 
 ## Mischformen
 
-In der Praxis bewähren sich Kombinationen: Rohbau und Gebäudehülle als Paket, Ausbau in Einzelvergabe; oder ein GU für den Neubau und Einzelvergaben für den Umbau des Bestands. Wichtig ist, dass die Schnittstellen zwischen den Paketen klar beschrieben sind.
+Bewährt sind auch Kombinationen, etwa Rohbau und Gebäudehülle als Paket und der Ausbau in Einzelvergabe, oder ein GU für den Neubau und Einzelvergaben im Bestand. Die Schnittstellen zwischen den Paketen müssen klar beschrieben sein.

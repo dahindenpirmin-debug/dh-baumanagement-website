@@ -1,22 +1,22 @@
 ---
 id: "machbarkeit"
-title: "Feasibility studies for commercial buildings: what they must clarify"
-description: "Content, process and benefit of a feasibility study for commercial and industrial projects in Switzerland: planning law, ground, access, massing study, cost, schedule, risks."
+title: "Feasibility studies for commercial buildings"
+description: "What a feasibility study for commercial and industrial projects covers: planning law, ground, access, massing, cost, schedule and risks."
 category: "Commercial & industrial"
 date: "2026-11-25"
-summary: "A feasibility study answers, before land is bought or design starts, whether a project can be realised on a given plot in terms of planning law, technology, economics and time. For a commercial or industrial project it covers operational requirements, zoning and environmental law, ground conditions, access, a massing study, a rough cost estimate of around ±25%, a time frame and a risk list. It costs a fraction of a concept design and prevents misinvestment."
+summary: "A feasibility study clarifies, before land is bought or design starts, whether a project works on a given plot legally, technically, financially and in time. It delivers a massing study, a rough cost estimate of around ±25%, a time frame and a risk list, at a fraction of the cost of a concept design."
 faq:
   - q: "How long does a feasibility study take?"
-    a: "For a manageable commercial project, usually four to eight weeks. Longer if ground investigations, traffic reports or clarifications with authorities are needed."
+    a: "Usually four to eight weeks for a manageable commercial project, longer with ground investigations, traffic reports or authority clarifications."
   - q: "When should I commission a feasibility study?"
-    a: "Before binding decisions: before buying a plot, signing a building-lease or rental agreement, or appointing designers. When buying land, an option or a condition precedent can often be agreed until the study is available."
+    a: "Before binding decisions, such as buying a plot, signing a building lease or rental agreement, or appointing designers. When buying land, an option or a condition precedent can often be agreed until the study is available."
   - q: "Does the feasibility study replace concept design?"
     a: "No. It clarifies whether and under what conditions a project is possible. Concept design then develops the specific solution."
 ---
 
 ## What it is for
 
-A plot can be in an industrial zone, at a fair price and close to the motorway, and the project can still fail. Possible reasons are the noise sensitivity level, a watercourse corridor across the parcel, missing power capacity or ground that demands half a million in piling. The feasibility study makes such points visible while a “no” still costs nothing.
+A plot can be in an industrial zone, fairly priced and well connected, and the project can still fail, for example on the noise sensitivity level, a watercourse corridor, missing power capacity or ground that demands half a million in piling. The study shows such points while a “no” still costs nothing.
 
 ## The seven building blocks
 
@@ -48,7 +48,7 @@ It comes with a recommendation for next steps and a list of points that should b
 
 ## Comparing locations
 
-If several plots are available, a weighted scoring analysis is worthwhile: criteria such as land price, construction cost, access, availability of skilled staff, room for extension and time to readiness are weighted and scored. The method makes the decision traceable, especially towards a board or bank.
+With several plots, a weighted scoring analysis is worthwhile. Criteria such as land price, construction cost, access, skilled staff, extension and time to readiness are weighted and scored. This makes the decision traceable for a board or bank.
 
 ## Typical exclusion criteria
 
