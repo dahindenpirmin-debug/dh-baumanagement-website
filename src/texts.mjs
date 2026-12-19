@@ -139,8 +139,16 @@ export const T = {
           wissen: 'kleine-projekte', cta: 'Schaden oder Auftrag melden' },
       ],
     },
+    zusammenarbeit: { h: 'So arbeiten wir zusammen', steps: [
+      ['Erstgespräch', 'Am Telefon oder vor Ort. Das erste Gespräch ist kostenlos. Wir hören zu, schauen die Unterlagen an und sagen Ihnen, ob und wie wir helfen können.'],
+      ['Offerte', 'Leistungen und Honorar halten wir in der Offerte fest.'],
+      ['Auftrag', 'Sie erteilen uns den Auftrag. Darin halten wir fest, was Sie selbst entscheiden und was wir in Ihrem Namen freigeben dürfen.'],
+      ['Umsetzung', 'Wir führen das Projekt und berichten regelmässig über Kosten, Termine und offene Entscheide.'],
+      ['Abschluss', 'Abnahme, Mängelbehebung und Schlussabrechnung. Auf Wunsch begleiten wir auch die Garantiezeit.'],
+    ] },
     segments: {
       h: 'Unsere Schwerpunkte',
+      lead: 'Unsere zwei Schwerpunkte sind Gewerbe und Industrie sowie hochwertiger Wohnbau. Ebenso begleiten wir Mehrfamilienhäuser und Umbauten im Bestand.',
       items: [
         ['Gewerbe & Industrie', 'Produktions-, Lager- und Bürogebäude, Umbauten im laufenden Betrieb und Sanierungen mit engen Zeitfenstern. Bei grösseren Arealen begleiten wir mehrjährige Entwicklungen in Etappen, vom Bestand über den Masterplan bis zur Umsetzung. Wir wissen, dass ein Betrieb auch während des Baus laufen muss, und planen Logistik und Sicherheit danach.', '/projekte/?kategorie=gewerbe', 'gewerbe', 'Produktions-, Lager- und Bürogebäude bis zur Arealentwicklung in Etappen.'],
         ['Hochwertiger Wohnbau', 'Villen und Wohnhäuser mit hohen Ansprüchen an Architektur, Material und Ausführung. Wo viele Spezialisten an anspruchsvollen Details arbeiten, sorgen wir dafür, dass Qualität, Kosten und Termine stimmen.', '/projekte/?kategorie=wohnen&kanton=zh', 'wohnbau', 'Villen und Wohnhäuser mit hohen Ansprüchen an Architektur und Ausführung.'],
@@ -247,8 +255,16 @@ export const T = {
           wissen: 'kleine-projekte', cta: 'Report damage or a job' },
       ],
     },
+    zusammenarbeit: { h: 'How we work together', steps: [
+      ['First meeting', 'By phone or on site. The first meeting is free of charge. We listen, look at the documents and tell you whether and how we can help.'],
+      ['Quote', 'Services and fees are set out in our quote.'],
+      ['Mandate', 'You award us the mandate. It records what you decide yourself and what we may approve on your behalf.'],
+      ['Delivery', 'We run the project and report regularly on cost, schedule and open decisions.'],
+      ['Completion', 'Acceptance, remedying of defects and final account. On request we also support you during the warranty period.'],
+    ] },
     segments: {
       h: 'Our focus areas',
+      lead: 'Our two focus areas are commercial and industrial buildings and high-end residential projects. We also manage apartment buildings and conversions of existing buildings.',
       items: [
         ['Commercial & industrial', 'Production, storage and office buildings, conversions during live operations and refurbishments within tight shutdown windows. On larger sites we run multi-year, phased developments, from the existing site via the master plan to delivery. We know that a business has to keep running during construction, and we plan logistics and safety accordingly.', '/projekte/?kategorie=gewerbe', 'gewerbe', 'Production, storage and office buildings through to phased site development.'],
         ['High-end residential', 'Villas and homes with high standards of architecture, materials and workmanship. Where many specialists work on demanding details, we make sure that quality, cost and schedule are right.', '/projekte/?kategorie=wohnen&kanton=zh', 'wohnbau', 'Villas and homes with high standards of architecture and workmanship.'],
