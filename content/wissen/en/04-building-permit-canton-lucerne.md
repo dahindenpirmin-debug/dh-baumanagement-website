@@ -1,7 +1,7 @@
 ---
 id: "baubewilligung"
 title: "Building permits in the Canton of Lucerne: process, duration and pitfalls"
-description: "How the building permit procedure works in the Canton of Lucerne: documents, public notice, objections, duration – with specifics for commercial and industrial buildings."
+description: "How the building permit procedure works in the Canton of Lucerne: documents, public notice, objections, duration and specifics for commercial and industrial buildings."
 category: "Fundamentals"
 date: "2026-11-25"
 summary: "In the Canton of Lucerne the application is filed with the local municipality, as a rule put on public display for 20 days and assessed by the municipality together with cantonal agencies. For a complete application without objections, owners should allow roughly two to four months; commercial and industrial buildings involve additional reviews such as occupational safety, environment and fire protection."
@@ -16,7 +16,7 @@ faq:
 
 ## The process in six steps
 
-**1. Preliminary checks.** Before drawings are made: zone, building and zoning regulations, setbacks, heights, site coverage ratio, watercourse corridors, hazard map, register of contaminated sites. For larger projects a preliminary enquiry with the municipality is worthwhile – it settles sensitive points before design costs arise.
+**1. Preliminary checks.** Before drawings are made, check the zone, building and zoning regulations, setbacks, heights, site coverage ratio, watercourse corridors, hazard map and register of contaminated sites. For larger projects a preliminary enquiry with the municipality is worthwhile. It settles sensitive points before design costs arise.
 
 **2. Prepare the application.** It comprises forms, the surveyor’s site plan, floor plans, sections and elevations, landscape plan, energy and fire protection verifications and, depending on the project, further documents (noise, drainage, parking, shelter). In the Canton of Lucerne applications are filed electronically.
 
@@ -26,7 +26,7 @@ faq:
 
 **5. Review and coordination.** The municipality assesses the application; where cantonal permits or opinions are needed, they are obtained in a coordinated procedure.
 
-**6. Decision.** The permit contains conditions – read them carefully. Once the appeal period has expired the permit is final, and work may start after the formal release.
+**6. Decision.** The permit contains conditions. Read them carefully. Once the appeal period has expired the permit is final, and work may start after the formal release.
 
 ## Specifics for commercial and industrial projects
 
@@ -46,6 +46,6 @@ faq:
 
 ## Scheduling it properly
 
-Allow not only for the procedure itself but also for preparing the application (one to three months depending on the project) and the time between permit and start on site: fulfilling conditions, construction documents, tendering. Tendering can run in parallel with the procedure – but award only once the permit is final, or include a corresponding reservation in the contract.
+As well as the procedure itself, allow time for preparing the application (one to three months depending on the project) and for the period between permit and start on site, when conditions are met, construction documents prepared and work tendered. Tendering can run in parallel with the procedure, but award only once the permit is final, or include a corresponding reservation in the contract.
 
 During construction the municipality requires inspections, typically at setting-out, at shell completion and before occupation. These dates belong in the construction programme.

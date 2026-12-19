@@ -4,7 +4,7 @@ title: "Refurbishing a commercial property: repair, renew or replace?"
 description: "Refurbishment strategy for commercial and industrial buildings in Switzerland: condition survey, component service life, hazardous materials, energy, phasing and replacement compared."
 category: "Commercial & industrial"
 date: "2026-11-25"
-summary: "Refurbishing a commercial property starts with a condition survey and a clear view of future use: how long should the building serve, and for what? The strategy follows from that – targeted repair, comprehensive renewal or replacement. What decides are structure, clear height and loads (hard to change), the condition of envelope and services (renewable on a plan), and the hazardous materials and compliance requirements triggered by any intervention."
+summary: "Refurbishing a commercial property starts with a condition survey and a clear view of future use, that is, how long and for what the building should still serve. The strategy follows from that: targeted repair, comprehensive renewal or replacement. The deciding factors are structure, clear height and loads (hard to change), the condition of envelope and services (renewable on a plan), and the hazardous materials and compliance requirements triggered by any intervention."
 faq:
   - q: "When is replacement better than refurbishment?"
     a: "As a rule of thumb, replacement is worth examining when refurbishment costs more than roughly 60 to 70% of a comparable new build, or when structure, clear height or floor loads do not allow the future use. Business interruption, unused development potential and the embodied energy of the existing building should also be weighed."
@@ -40,11 +40,11 @@ The survey is complemented by a structural assessment (reserves, seismic safety)
 
 ## Three strategies
 
-**Repair.** Fix damage, secure function, maintain the standard. Sensible with a short horizon or good basic condition. Low investment, but no added value.
+**Repair.** Damage is fixed, function secured and the current standard maintained. This makes sense with a short horizon or a good basic condition. The investment is low, but the property gains no value.
 
-**Comprehensive renewal.** Envelope and services are taken into a new life cycle, layouts adapted, energy use cut significantly. The structure stays – and with it the embodied energy and often grandfathered rights under building law, for example on setbacks.
+**Comprehensive renewal.** Envelope and services are taken into a new life cycle, layouts adapted, energy use cut significantly. The structure is kept, and with it the embodied energy and often grandfathered rights under building law, for example on setbacks.
 
-**Replacement.** When structure, height or loads do not fit, or the plot allows far more floor area. Highest investment and longest procedure, but optimal operations.
+**Replacement.** This is an option when structure, height or loads do not fit, or when the plot allows far more floor area. Investment and procedure are the largest, but operations can be organised afresh.
 
 Often a combination is right: keep and renew the hall, replace or add a storey to the office wing.
 
@@ -58,11 +58,11 @@ Often a combination is right: keep and renew the hall, replace or add a storey t
 
 ## Linking energy and income
 
-Roof and façade renewal is the right moment for photovoltaics: scaffolding and waterproofing are needed anyway. Process waste heat, heat pumps and LED lighting often have short payback periods in commercial buildings. Subsidies from the Confederation, canton and utilities generally have to be applied for before work starts.
+Roof and façade renewal is the right moment for photovoltaics, because scaffolding and waterproofing are needed anyway. Process waste heat, heat pumps and LED lighting often have short payback periods in commercial buildings. Subsidies from the Confederation, canton and utilities generally have to be applied for before work starts.
 
 ## Phasing and financing
 
-An action plan over ten to fifteen years shows which renewals fall due when and which are sensibly bundled (for example roof, PV and lightning protection). Investments become plannable, tenants can be informed early, and value-adding portions can be separated from value-preserving ones – relevant for tax and rent setting.
+An action plan over ten to fifteen years shows which renewals fall due when and which are sensibly bundled (for example roof, PV and lightning protection). Investments become plannable, tenants can be informed early, and value-adding portions can be separated from value-preserving ones. This matters for tax and rent setting.
 
 ## Procedure in practice
 

@@ -5,19 +5,19 @@ description: "Baumanagement einfach erklärt: Aufgaben von der Kostenplanung bis
 category: "Grundlagen"
 date: "2026-11-25"
 featured: true
-summary: "Das Baumanagement führt ein Bauprojekt organisatorisch, wirtschaftlich und terminlich: Es plant und kontrolliert Kosten, schreibt Arbeiten aus, koordiniert Planer und Unternehmer, leitet die Baustelle und sorgt für eine saubere Abnahme. Der Architekt entwirft, das Baumanagement setzt um – und die Bauherrschaft behält die Entscheide in der Hand."
+summary: "Das Baumanagement führt ein Bauprojekt organisatorisch, wirtschaftlich und terminlich: Es plant und kontrolliert Kosten, schreibt Arbeiten aus, koordiniert Planer und Unternehmer, leitet die Baustelle und sorgt für eine saubere Abnahme. Der Architekt entwirft, das Baumanagement setzt um. Die Entscheide trifft weiterhin die Bauherrschaft."
 faq:
   - q: "Was ist der Unterschied zwischen Baumanagement und Bauleitung?"
     a: "Die Bauleitung überwacht die Ausführung auf der Baustelle. Baumanagement ist breiter: Es umfasst zusätzlich Kostenplanung, Ausschreibung, Vergabe, Vertragswesen, Terminplanung und Kostenkontrolle über das ganze Projekt."
   - q: "Brauche ich ein Baumanagement, wenn ich einen Architekten habe?"
     a: "Viele Architekturbüros erbringen beide Teile. Bei Projekten mit hohem Kosten- oder Termindruck, bei Gewerbe- und Industriebauten oder wenn das Architekturbüro auf Entwurf spezialisiert ist, wird die Realisierung häufig an ein spezialisiertes Baumanagement vergeben."
   - q: "Was kostet ein Baumanagement?"
-    a: "Das Honorar richtet sich nach Bausumme, Komplexität und Leistungsumfang und wird nach Aufwand oder als Pauschale vereinbart. Entscheidend ist ein klar beschriebener Leistungsbeschrieb nach SIA-Phasen, damit Offerten vergleichbar sind."
+    a: "Das Honorar richtet sich nach Bausumme, Komplexität und Leistungsumfang und wird nach Aufwand oder als Pauschale vereinbart. Wichtig ist ein klarer Leistungsbeschrieb nach SIA-Phasen, damit sich die Offerten vergleichen lassen."
 ---
 
-## Die Rolle in einem Satz
+## Worum es geht
 
-Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird – im vereinbarten Kostenrahmen, zum vereinbarten Termin und in der bestellten Qualität. Es ist die Stelle, an der alle Fäden zusammenlaufen: Bauherrschaft, Architektur, Fachplaner, Behörden und Unternehmer.
+Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird, und zwar im vereinbarten Kostenrahmen, zum vereinbarten Termin und in der bestellten Qualität. Bei ihm laufen die Fäden zwischen Bauherrschaft, Architektur, Fachplanern, Behörden und Unternehmern zusammen.
 
 ## Die Kernaufgaben
 
@@ -25,13 +25,13 @@ Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird – im verein
 
 **2. Ausschreiben und vergeben.** Für jede Arbeitsgattung werden Leistungsverzeichnisse erstellt, Offerten eingeholt, bereinigt und verglichen. Die Bauherrschaft erhält einen begründeten Vergabeantrag; den Zuschlag erteilt sie selbst.
 
-**3. Verträge führen.** Werkverträge – in der Regel auf Basis der SIA-Norm 118 – regeln Preis, Termine, Sicherheiten und Garantien. Das Baumanagement prüft Abschlagsrechnungen, Regierapporte und Nachträge, bevor bezahlt wird.
+**3. Verträge führen.** Werkverträge, in der Regel auf Basis der SIA-Norm 118, regeln Preis, Termine, Sicherheiten und Garantien. Das Baumanagement prüft Abschlagsrechnungen, Regierapporte und Nachträge, bevor bezahlt wird.
 
-**4. Termine planen.** Vom Generalterminplan bis zum Wochenprogramm: Wer arbeitet wann, was muss vorher fertig sein, wo liegt der kritische Weg?
+**4. Termine planen.** Vom Generalterminplan bis zum Wochenprogramm wird festgelegt, wer wann arbeitet, was vorher fertig sein muss und wo der kritische Weg liegt.
 
 **5. Baustelle leiten.** Die Bauleitung koordiniert die Unternehmer vor Ort, kontrolliert die Ausführung, führt Bausitzungen und dokumentiert den Baufortschritt.
 
-**6. Abnehmen und abschliessen.** Abnahmen pro Arbeitsgattung, Mängelliste, Nachverfolgung der Behebung, Schlussabrechnung, Garantiescheine und Dokumentation für den Betrieb.
+**6. Abnehmen und abschliessen.** Dazu gehören die Abnahmen pro Arbeitsgattung, die Mängelliste und die Kontrolle der Behebung, die Schlussabrechnung, die Garantiescheine und die Dokumentation für den Betrieb.
 
 ## Abgrenzung zu anderen Rollen
 
@@ -42,7 +42,7 @@ Ein Baumanagement sorgt dafür, dass aus Plänen ein Gebäude wird – im verein
 | Bauherrenvertretung | Vertritt die Bauherrschaft gegenüber allen Beteiligten, steuert und kontrolliert | Bauherrschaft |
 | General-/Totalunternehmer | Schuldet das fertige Werk zu Preis und Termin | GU/TU selbst |
 
-Der wichtigste Unterschied: Das Baumanagement steht als Treuhänder auf der Seite der Bauherrschaft und verdient nicht an den Unternehmerleistungen. Vergabeerfolge und Einsparungen kommen vollständig der Bauherrschaft zugute. Beim GU-Modell kauft die Bauherrschaft dagegen Preissicherheit ein und gibt dafür Transparenz und Einfluss ab.
+Der wichtigste Unterschied liegt darin, dass das Baumanagement als Treuhänder auf der Seite der Bauherrschaft steht und nicht an den Unternehmerleistungen verdient. Vergabeerfolge und Einsparungen kommen vollständig der Bauherrschaft zugute. Beim GU-Modell kauft die Bauherrschaft dagegen Preissicherheit ein und gibt dafür Transparenz und Einfluss ab.
 
 ## Wann lohnt sich ein spezialisiertes Baumanagement?
 
@@ -53,4 +53,4 @@ Der wichtigste Unterschied: Das Baumanagement steht als Treuhänder auf der Seit
 
 ## Woran man gutes Baumanagement erkennt
 
-Ein Kostenstand, der monatlich nachgeführt wird. Protokolle mit klaren Pendenzen und Terminen. Nachträge, die vor der Ausführung geprüft und freigegeben werden. Und eine Bauleitung, die auf der Baustelle präsent ist – nicht nur am Telefon. Fragen Sie bei der Auswahl nach vergleichbaren Referenzen und nach der Person, die Ihr Projekt tatsächlich führt.
+Ein gutes Baumanagement führt den Kostenstand monatlich nach, schreibt Protokolle mit klaren Pendenzen und Terminen und prüft Nachträge, bevor sie ausgeführt werden. Die Bauleitung ist auf der Baustelle präsent und nicht nur am Telefon erreichbar. Fragen Sie bei der Auswahl nach vergleichbaren Referenzen und nach der Person, die Ihr Projekt tatsächlich führt.

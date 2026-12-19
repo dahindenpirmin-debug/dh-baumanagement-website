@@ -1,7 +1,7 @@
 ---
 id: "terminplanung"
 title: "Terminplanung im Bauprojekt: So halten Sie den Bezugstermin"
-description: "Wie lange dauert ein Bauprojekt wirklich? Richtwerte je Projektgrösse, kritischer Weg, Puffer und die Entscheide, die den Termin bestimmen."
+description: "Wie lange ein Bauprojekt wirklich dauert: Richtwerte je Projektgrösse, kritischer Weg, Puffer und die Entscheide, die den Termin bestimmen."
 category: "Grundlagen"
 date: "2026-11-25"
 tool: "dauer"
@@ -17,7 +17,7 @@ faq:
 
 ## Projektdauer ist mehr als Bauzeit
 
-Wenn Bauherrschaften vom Termin sprechen, meinen sie den Einzug oder den Produktionsstart. Der Weg dorthin besteht aus fünf Blöcken – und die Baustelle ist nur der letzte.
+Wenn Bauherrschaften vom Termin sprechen, meinen sie den Einzug oder den Produktionsstart. Der Weg dorthin besteht aus fünf Blöcken, und die Baustelle ist nur der letzte davon.
 
 | Block | Kleines Projekt (bis ca. CHF 1 Mio.) | Mittleres Projekt (CHF 1–10 Mio.) | Grosses Projekt (über CHF 10 Mio.) |
 |---|---|---|---|
@@ -38,19 +38,19 @@ Die Werte sind Richtgrössen ohne Einsprachen und ohne Sondernutzungsplanung. Ph
 
 ## Was Termine wirklich gefährdet
 
-**Späte Entscheide.** Küche, Bodenbeläge, Maschinenlayout, Mieterausbau: Jeder Entscheid hat ein spätestes Datum, ab dem er den Bau aufhält. Ein Entscheidplan mit Fristen ist das wirksamste Terminwerkzeug der Bauherrschaft.
+**Späte Entscheide.** Jeder Entscheid, ob zur Küche, zu den Bodenbelägen, zum Maschinenlayout oder zum Mieterausbau, hat ein spätestes Datum, ab dem er den Bau aufhält. Ein Entscheidplan mit Fristen ist das wirksamste Terminwerkzeug der Bauherrschaft.
 
-**Lieferfristen.** Aufzüge, Fenster, Lüftungsgeräte, Trafostationen, Stahlbau oder Brandschutztore haben Lieferfristen von mehreren Monaten. Diese Gewerke müssen früh ausgeschrieben und vergeben werden – notfalls vor dem restlichen Paket.
+**Lieferfristen.** Aufzüge, Fenster, Lüftungsgeräte, Trafostationen, Stahlbau oder Brandschutztore haben Lieferfristen von mehreren Monaten. Diese Gewerke müssen früh ausgeschrieben und vergeben werden, notfalls vor dem restlichen Paket.
 
 **Werkleitungen und Dritte.** Stromanschluss, Wasser, Fernwärme und Strassenanpassungen liegen bei Werken und Gemeinde. Deren Fristen stehen in keinem Werkvertrag, bestimmen aber oft den Bezug.
 
-**Witterung und Trocknung.** Betonieren im Winter, Unterlagsböden vor Parkett: Die Physik lässt sich nicht verhandeln. Realistische Programme rechnen Trocknungszeiten ein, statt sie am Schluss mit Bautrocknern zu erkaufen.
+**Witterung und Trocknung.** Beton im Winter und Unterlagsböden vor dem Parkett brauchen ihre Zeit, daran lässt sich nichts verhandeln. Realistische Programme rechnen Trocknungszeiten ein, statt sie am Schluss mit Bautrocknern zu erkaufen.
 
 **Inbetriebnahme.** Bei technisch anspruchsvollen Gebäuden brauchen integrale Tests von Brandschutz, Lüftung und Gebäudeautomation mehrere Wochen. Sie gehören vor den Bezug, nicht danach.
 
 ## Termine vertraglich absichern
 
-In Werkverträgen sollten Zwischentermine und Endtermine verbindlich vereinbart sein. Konventionalstrafen wirken nur, wenn die Termine klar definiert sind und die Bauherrschaft ihre eigenen Mitwirkungspflichten – Pläne, Entscheide, Vorleistungen – rechtzeitig erfüllt hat. Dokumentieren Sie Verzögerungen deshalb zeitnah im Bausitzungsprotokoll.
+In Werkverträgen sollten Zwischentermine und Endtermine verbindlich vereinbart sein. Konventionalstrafen wirken nur, wenn die Termine klar definiert sind und die Bauherrschaft ihre eigenen Mitwirkungspflichten wie Pläne, Entscheide und Vorleistungen rechtzeitig erfüllt hat. Dokumentieren Sie Verzögerungen deshalb zeitnah im Bausitzungsprotokoll.
 
 ## Unser Vorgehen
 

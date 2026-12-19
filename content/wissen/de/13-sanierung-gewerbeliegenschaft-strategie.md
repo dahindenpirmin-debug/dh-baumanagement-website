@@ -4,7 +4,7 @@ title: "Gewerbeliegenschaft sanieren: Instandsetzen, erneuern oder ersetzen?"
 description: "Sanierungsstrategie für Gewerbe- und Industriegebäude: Zustandsanalyse, Lebensdauer der Bauteile, Schadstoffe, Energie, Etappierung und Ersatzneubau im Vergleich."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Die Sanierung einer Gewerbeliegenschaft beginnt mit einer Zustandsanalyse und einer klaren Nutzungsperspektive: Wie lange soll das Gebäude noch wofür dienen? Daraus ergibt sich die Strategie – gezielte Instandsetzung, umfassende Erneuerung oder Ersatzneubau. Entscheidend sind Tragstruktur, Raumhöhe und Lasten (schwer zu ändern), der Zustand von Hülle und Technik (planbar zu erneuern) sowie Schadstoffe und Auflagen, die bei jedem Eingriff ausgelöst werden."
+summary: "Die Sanierung einer Gewerbeliegenschaft beginnt mit einer Zustandsanalyse und einer klaren Nutzungsperspektive, also der Frage, wie lange und wofür das Gebäude noch dienen soll. Daraus ergibt sich die Strategie: gezielte Instandsetzung, umfassende Erneuerung oder Ersatzneubau. Massgebend sind Tragstruktur, Raumhöhe und Lasten (schwer zu ändern), der Zustand von Hülle und Technik (planbar zu erneuern) sowie Schadstoffe und Auflagen, die bei jedem Eingriff ausgelöst werden."
 faq:
   - q: "Ab wann lohnt sich ein Ersatzneubau statt einer Sanierung?"
     a: "Als Faustregel wird ein Ersatzneubau prüfenswert, wenn die Sanierung mehr als rund 60 bis 70 % eines vergleichbaren Neubaus kostet oder wenn Struktur, Raumhöhe oder Bodenlasten die künftige Nutzung nicht zulassen. Einzubeziehen sind auch Betriebsunterbruch, Ausnützungsreserven und die graue Energie des Bestands."
@@ -40,11 +40,11 @@ Ergänzt wird die Analyse durch eine statische Beurteilung (Tragreserven, Erdbeb
 
 ## Drei Strategien
 
-**Instandsetzen.** Schäden beheben, Funktion sichern, Standard halten. Sinnvoll bei kurzem Zeithorizont oder gutem Grundzustand. Tiefe Investition, aber kein Mehrwert.
+**Instandsetzen.** Schäden werden behoben, die Funktion gesichert und der heutige Standard gehalten. Das ist sinnvoll bei kurzem Zeithorizont oder gutem Grundzustand. Die Investition ist tief, der Wert der Liegenschaft steigt aber nicht.
 
-**Gesamterneuerung.** Hülle und Technik werden auf einen neuen Lebenszyklus gebracht, Grundrisse angepasst, Energieverbrauch deutlich gesenkt. Die Tragstruktur bleibt – und mit ihr die graue Energie und oft auch ein baurechtlicher Bestandesschutz, etwa bei Abständen.
+**Gesamterneuerung.** Hülle und Technik werden auf einen neuen Lebenszyklus gebracht, Grundrisse angepasst, Energieverbrauch deutlich gesenkt. Die Tragstruktur bleibt erhalten und mit ihr die graue Energie und oft auch ein baurechtlicher Bestandesschutz, etwa bei Abständen.
 
-**Ersatzneubau.** Wenn Struktur, Höhe oder Lasten nicht passen oder wenn das Grundstück deutlich mehr Nutzfläche zulässt. Höchste Investition und längstes Verfahren, dafür optimale Betriebsabläufe.
+**Ersatzneubau.** Er kommt in Frage, wenn Struktur, Höhe oder Lasten nicht passen oder das Grundstück deutlich mehr Nutzfläche zulässt. Investition und Verfahren sind am grössten, dafür lassen sich die Betriebsabläufe von Grund auf neu organisieren.
 
 Häufig ist eine Kombination richtig: Halle erhalten und erneuern, Bürotrakt ersetzen oder aufstocken.
 
@@ -58,11 +58,11 @@ Häufig ist eine Kombination richtig: Halle erhalten und erneuern, Bürotrakt er
 
 ## Energie und Ertrag verbinden
 
-Dach- und Fassadensanierungen sind der richtige Moment für Photovoltaik: Gerüst und Abdichtung fallen ohnehin an. Abwärme aus Prozessen, Wärmepumpen und LED-Beleuchtung haben in Gewerbebauten oft kurze Amortisationszeiten. Förderbeiträge von Bund, Kanton und Energieversorgern müssen in der Regel vor Baubeginn beantragt werden.
+Dach- und Fassadensanierungen sind der richtige Moment für Photovoltaik, weil Gerüst und Abdichtung ohnehin anfallen. Abwärme aus Prozessen, Wärmepumpen und LED-Beleuchtung haben in Gewerbebauten oft kurze Amortisationszeiten. Förderbeiträge von Bund, Kanton und Energieversorgern müssen in der Regel vor Baubeginn beantragt werden.
 
 ## Etappieren und finanzieren
 
-Eine Massnahmenplanung über zehn bis fünfzehn Jahre zeigt, welche Erneuerungen wann fällig werden und welche sinnvoll gebündelt werden (zum Beispiel Dach, PV und Blitzschutz). So werden Investitionen planbar, Mieter können frühzeitig informiert werden, und wertvermehrende Anteile lassen sich von werterhaltenden abgrenzen – das ist für Steuern und Mietzinsgestaltung relevant.
+Eine Massnahmenplanung über zehn bis fünfzehn Jahre zeigt, welche Erneuerungen wann fällig werden und welche sinnvoll gebündelt werden (zum Beispiel Dach, PV und Blitzschutz). So werden Investitionen planbar, Mieter können frühzeitig informiert werden, und wertvermehrende Anteile lassen sich von werterhaltenden abgrenzen. Das ist für die Steuern und die Mietzinsgestaltung wichtig.
 
 ## Vorgehen in der Praxis
 

@@ -4,19 +4,19 @@ title: "Technische Due Diligence beim Kauf einer Gewerbeimmobilie"
 description: "Was eine technische Due Diligence prüft, wie Investitionsbedarf und Risiken beziffert werden und wie die Ergebnisse in Kaufpreis und Vertrag einfliessen."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Die technische Due Diligence (TDD) prüft vor dem Kauf den baulichen und technischen Zustand einer Liegenschaft, die Einhaltung von Vorschriften und den Investitionsbedarf der nächsten zehn Jahre. Das Ergebnis ist ein Bericht mit Ampelbewertung und bezifferten Massnahmen. Er dient als Grundlage für Kaufpreisverhandlung, Gewährleistungsklauseln und Finanzierung – und nach dem Kauf als Unterhaltsplan."
+summary: "Die technische Due Diligence (TDD) prüft vor dem Kauf den baulichen und technischen Zustand einer Liegenschaft, die Einhaltung von Vorschriften und den Investitionsbedarf der nächsten zehn Jahre. Das Ergebnis ist ein Bericht mit Ampelbewertung und bezifferten Massnahmen. Er dient als Grundlage für Kaufpreisverhandlung, Gewährleistungsklauseln und Finanzierung, nach dem Kauf auch als Unterhaltsplan."
 faq:
   - q: "Wie lange dauert eine technische Due Diligence?"
     a: "Für eine einzelne Gewerbeliegenschaft in der Regel zwei bis vier Wochen ab Zugang zum Datenraum und zur Besichtigung. Unter Zeitdruck ist eine verkürzte Prüfung der grössten Risiken («Red-Flag-Report») in wenigen Tagen möglich."
   - q: "Was passiert mit den Ergebnissen?"
-    a: "Erkannte Mängel und aufgestauter Unterhalt werden beziffert und führen zu einem Preisabschlag, zu Zusicherungen und Gewährleistungen im Kaufvertrag, zu einem Rückbehalt oder – bei Ausschlusskriterien – zum Verzicht auf den Kauf."
+    a: "Erkannte Mängel und aufgestauter Unterhalt werden beziffert und führen zu einem Preisabschlag, zu Zusicherungen und Gewährleistungen im Kaufvertrag, zu einem Rückbehalt oder bei Ausschlusskriterien zum Verzicht auf den Kauf."
   - q: "Reicht nicht die Schätzung der Bank?"
     a: "Die Bankschätzung beurteilt den Belehnungswert, meist ohne vertiefte technische Prüfung. Versteckter Sanierungsbedarf an Dach, Haustechnik oder wegen Schadstoffen bleibt dabei oft unentdeckt."
 ---
 
 ## Warum sich die Prüfung lohnt
 
-Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wie besehen»: Die Gewährleistung für Sachmängel wird im Kaufvertrag üblicherweise weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3'000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
+Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wie besehen»: Die Gewährleistung für Sachmängel wird im Kaufvertrag üblicherweise weitgehend ausgeschlossen. Was vor der Beurkundung nicht erkannt wird, trägt die Käuferschaft. Eine undichte Flachdachfläche von 3’000 m², eine Kälteanlage mit nicht mehr zulässigem Kältemittel oder asbesthaltige Bodenbeläge können rasch einen sechsstelligen Betrag bedeuten.
 
 ## Prüfumfang
 
@@ -25,7 +25,7 @@ Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wi
 | Dokumente | Baubewilligungen und Auflagen, Pläne, Grundbuchauszug mit Dienstbarkeiten, Wartungsverträge, Prüfprotokolle, Mietverträge mit Ausbau- und Rückbaupflichten |
 | Tragstruktur | Zustand, Risse, Korrosion, Nutzlasten, Erdbebensicherheit, Umbaureserven |
 | Gebäudehülle | Dach, Fassade, Fenster, Tore, Abdichtungen, Wärmeschutz |
-| Gebäudetechnik | Heizung, Lüftung, Kälte, Sanitär, Elektro, Gebäudeautomation, Aufzüge – Alter, Zustand, Kapazität, Ersatzteilverfügbarkeit |
+| Gebäudetechnik | Heizung, Lüftung, Kälte, Sanitär, Elektro, Gebäudeautomation, Aufzüge; jeweils Alter, Zustand, Kapazität, Ersatzteilverfügbarkeit |
 | Brandschutz | Übereinstimmung mit Bewilligung und Nutzung, Fluchtwege, Brandabschnitte, Wartung der Anlagen |
 | Schadstoffe und Umwelt | Asbest, PCB, PAK; Eintrag im Kataster der belasteten Standorte; Tankanlagen |
 | Rechtskonformität | Stimmt die tatsächliche Nutzung mit der bewilligten überein? Sind Auflagen erfüllt? |
@@ -36,7 +36,7 @@ Wer in der Schweiz eine Bestandesliegenschaft kauft, kauft sie in der Regel «wi
 
 1. **Datenraum sichten** und Fragenliste an die Verkäuferschaft erstellen.
 2. **Begehung** aller Bereiche inklusive Dach, Technikräume und Untergeschosse, mit Fotodokumentation.
-3. **Gespräch mit Hauswartung oder Betreiber** – oft die ergiebigste Quelle.
+3. **Gespräch mit Hauswartung oder Betreiber.** Hier erfährt man oft am meisten.
 4. **Auswertung:** Zustand pro Bauteil, Restlebensdauer, Massnahmen und Kosten.
 5. **Bericht** mit Zusammenfassung, Ampelbewertung und Investitionsplan.
 
@@ -66,4 +66,4 @@ Je nach Befund empfehlen sich vertiefte Untersuchungen (Schadstoffe, Baugrund, S
 
 ## Unser Hintergrund
 
-Die Kombination aus Bauleitungserfahrung und mehrjähriger Tätigkeit als Schätzungsexperte für eine kantonale Gebäudeversicherung hilft uns, Schäden nicht nur zu erkennen, sondern auch realistisch zu beziffern.
+Wir bringen Erfahrung aus der Bauleitung und aus mehrjähriger Tätigkeit als Schätzungsexperte für eine kantonale Gebäudeversicherung mit. Das hilft uns, Schäden zu erkennen und realistisch zu beziffern.

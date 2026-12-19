@@ -1,7 +1,7 @@
 ---
 id: "sia-phasen"
 title: "The Swiss SIA project phases explained: from idea to operation"
-description: "The six phases under SIA 112 with their sub-phases, deliverables and owner decisions – including typical cost accuracy per phase."
+description: "The six phases under SIA 112 with their sub-phases, deliverables and owner decisions, with typical cost accuracy per phase."
 category: "Fundamentals"
 date: "2026-11-25"
 summary: "Swiss standard SIA 112 divides construction projects into six phases: strategic planning, preliminary studies, design, tendering, construction and operation. Each sub-phase ends with a decision by the owner. Knowing these milestones tells you what cost accuracy to expect at which point and when changes are still cheap."
@@ -14,7 +14,7 @@ faq:
     a: "No. SIA regulations are private standards and apply when agreed by contract. In Swiss practice, however, they are the commonly used standard."
 ---
 
-## Why phases?
+## What the phase model is for
 
 Building is a sequence of decisions that become ever more expensive to correct. Moving a wall at concept stage costs a pen stroke; on site it costs weeks. The phase model of the Swiss Society of Engineers and Architects (SIA 112) therefore creates clear stopping points: each sub-phase ends with a defined deliverable, and the owner decides whether and how to proceed.
 
@@ -31,21 +31,21 @@ Building is a sequence of decisions that become ever more expensive to correct. 
 
 ## What really matters in each phase
 
-**Phases 1 and 2 – the cheapest time for good decisions.** This is where you establish whether to build at all, what the plot allows and what the project may cost. A sound project brief (space programme, quality, budget, dates) is the best insurance against later change orders.
+**Phases 1 and 2: strategy and preliminary studies.** Decisions are still cheapest at this stage. This is where you establish whether to build at all, what the plot allows and what the project may cost. A sound project brief (space programme, quality, budget, dates) is the best insurance against later change orders.
 
-**Phase 3 – from concept to permitted project.** Options are tested in concept design; the chosen solution is worked through in detailed design: structure, building services, materials, cost plan. The permit application follows.
+**Phase 3: design.** Options are tested in concept design; the chosen solution is worked through in detailed design: structure, building services, materials, cost plan. The permit application follows.
 
-**Phase 4 – the market confirms the cost.** Bills of quantities are prepared and offers obtained. If the bid comparison deviates from the cost plan, this is the moment to react: adjust scope, test alternatives, reassess contingencies.
+**Phase 4: tendering.** Bills of quantities are prepared and offers obtained, and the market shows whether the cost estimate holds. If the bid comparison deviates from the cost plan, you need to react now, for example by adjusting scope, testing alternatives or reassessing contingencies.
 
-**Phase 5 – build, control, hand over.** Construction drawings, site, cost control, acceptance and final account. Owner changes are most expensive here and should only be released against a priced change order.
+**Phase 5: construction.** This covers construction drawings, the site, cost control, acceptance and final account. Owner changes are most expensive here and should only be released against a priced change order.
 
-**Phase 6 – the building in use.** Warranty works, maintenance planning and renewal. Thinking about operating costs in phase 3 often saves more over the life cycle than on the construction cost.
+**Phase 6: operation.** This is about warranty works, maintenance planning and renewal. Thinking about operating costs in phase 3 often saves more over the life cycle than on the construction cost.
 
 ## Typical mistakes
 
-- **Skipping phases:** going straight to detailed design without a feasibility study – and discovering months later that budget or zoning do not fit.
+- **Skipping phases:** going straight to detailed design without a feasibility study and discovering months later that budget or zoning do not fit.
 - **Postponing decisions:** open material choices drift into construction and become schedule problems.
-- **Unclear division of services:** if it is not clear who delivers which sub-phase, gaps appear – for example in the coordination of building services.
+- **Unclear division of services:** if it is not clear who delivers which sub-phase, gaps appear, for example in the coordination of building services.
 
 ## Our tip
 

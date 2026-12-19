@@ -7,7 +7,7 @@ date: "2026-11-25"
 summary: "On acceptance the building passes into the owner’s care and the defect periods start to run. For contracts concluded from 1 January 2026, a statutory 60-day notice period applies to buildings and cannot be shortened, and the right to rectification free of charge can no longer be excluded. SIA Standard 118 additionally grants a two-year notice period; defect claims for buildings become time-barred after five years."
 faq:
   - q: "Does the new law apply to my existing contract?"
-    a: "The revised provisions apply to contracts concluded on or after 1 January 2026. Earlier contracts remain under the previous law – there, defects must in principle be notified immediately on discovery unless SIA 118 has been agreed."
+    a: "The revised provisions apply to contracts concluded on or after 1 January 2026. Earlier contracts remain under the previous law. There, defects must in principle be notified immediately on discovery unless SIA 118 has been agreed."
   - q: "What is the difference between acceptance and handover?"
     a: "Acceptance is the legal inspection and taking-over of the work from the contractor. Handover to users, tenants or buyers is a separate step with its own record."
   - q: "May I withhold payment because of defects?"
@@ -16,7 +16,7 @@ faq:
 
 ## Why acceptance matters so much
 
-Three things happen at once on acceptance: the work is deemed delivered, risk passes to the owner, and the notice and limitation periods begin. A carefully prepared acceptance is therefore not a formality but the project’s most important quality moment.
+Three things happen at once on acceptance: the work is deemed delivered, risk passes to the owner, and the notice and limitation periods begin. A carefully prepared acceptance is therefore much more than a formality. For quality, it is the most important moment in the whole project.
 
 ## Procedure under SIA 118
 
@@ -28,7 +28,7 @@ Three things happen at once on acceptance: the work is deemed delivered, risk pa
    - material defects: acceptance deferred, new inspection after rectification.
 4. **Security:** the retention from interim payments is replaced by a guarantee for the duration of the notice period.
 
-With separate trades, acceptance takes place trade by trade. Technical systems are additionally tested in operation: measurement records, integrated tests, instruction of operating staff.
+With separate trades, acceptance takes place trade by trade. Technical systems are additionally tested in operation, with measurement records, integrated tests and instruction of operating staff.
 
 ## The periods at a glance
 
@@ -49,7 +49,7 @@ The 60-day period is mandatory: shorter periods in contracts or general terms ar
 
 ## Defect rights
 
-Where there is a defect, the owner may under the Code of Obligations demand rectification, a price reduction or – for serious defects – rescission, plus damages in case of fault. SIA 118 first gives the contractor the right to remedy the defect within a reasonable period.
+Where there is a defect, the owner may under the Code of Obligations demand rectification, a price reduction or, for serious defects, rescission, plus damages in case of fault. SIA 118 first gives the contractor the right to remedy the defect within a reasonable period.
 
 ## Practice: giving notice properly
 

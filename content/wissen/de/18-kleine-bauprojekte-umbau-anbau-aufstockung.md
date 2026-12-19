@@ -1,13 +1,13 @@
 ---
 id: "kleine-projekte"
 title: "Kleine Bauprojekte professionell führen: Umbau, Anbau, Aufstockung"
-description: "Warum kleine Bauvorhaben oft die anspruchsvollsten sind – und wie Umbau, Anbau oder Aufstockung mit klarem Ablauf, realistischen Reserven und guter Bauleitung gelingen."
+description: "Weshalb kleine Bauvorhaben oft besonders anspruchsvoll sind und wie Umbau, Anbau oder Aufstockung mit klarem Ablauf, realistischen Reserven und guter Bauleitung gelingen."
 category: "Projektgrössen"
 date: "2026-11-25"
-summary: "Kleine Projekte bis rund einer Million Franken haben dieselben Phasen wie grosse, aber weniger Spielraum für Fehler: Ein vergessenes Detail schlägt sofort auf Budget und Termin durch. Entscheidend sind eine gründliche Bestandsaufnahme, ein vollständig entschiedenes Projekt vor Baubeginn, eine Reserve von 10 bis 15 % und eine Bauleitung, die präsent ist. Bei Aufstockungen kommen Statik, Erdbebensicherheit und Baurecht als Schlüsselfragen hinzu."
+summary: "Kleine Projekte bis rund einer Million Franken haben dieselben Phasen wie grosse, aber weniger Spielraum für Fehler: Ein vergessenes Detail schlägt sofort auf Budget und Termin durch. Wichtig sind eine gründliche Bestandsaufnahme, ein vollständig entschiedenes Projekt vor Baubeginn, eine Reserve von 10 bis 15 % und eine Bauleitung, die präsent ist. Bei Aufstockungen kommen Statik, Erdbebensicherheit und Baurecht als Schlüsselfragen hinzu."
 faq:
   - q: "Lohnt sich bei einem kleinen Umbau eine Bauleitung?"
-    a: "Sobald mehr als drei bis vier Handwerker koordiniert werden müssen, ja. Die Bauleitung stimmt Arbeiten ab, kontrolliert die Qualität und prüft Rechnungen. Ohne sie übernimmt die Bauherrschaft diese Aufgaben selbst – meist tagsüber während der eigenen Arbeitszeit."
+    a: "Sobald mehr als drei bis vier Handwerker koordiniert werden müssen, ja. Die Bauleitung stimmt Arbeiten ab, kontrolliert die Qualität und prüft Rechnungen. Ohne sie übernimmt die Bauherrschaft diese Aufgaben selbst, meist tagsüber während der eigenen Arbeitszeit."
   - q: "Kann ich während des Umbaus im Haus wohnen bleiben?"
     a: "Bei Teilumbauten oft ja, wenn Etappen, Staubschutz und provisorische Küche oder Bad geplant sind. Bei Eingriffen in Tragstruktur, Leitungen oder bei Schadstoffsanierungen ist ein vorübergehender Auszug meist schneller, sicherer und unter dem Strich nicht teurer."
   - q: "Ist eine Aufstockung auf jedem Haus möglich?"
@@ -16,19 +16,19 @@ faq:
 
 ## Klein heisst nicht einfach
 
-Ein Badumbau, eine neue Erschliessung im Gewerberaum, ein Anbau ans Einfamilienhaus, ein zusätzliches Geschoss: Die Bausumme ist überschaubar, die Komplexität nicht. Im Bestand treffen neue Bauteile auf alte, Platz und Zeit sind knapp, und meistens wird nebenan gewohnt oder gearbeitet. Dazu kommt, dass Fixkosten wie Baustelleneinrichtung, Gerüst oder Bewilligung bei kleinen Projekten prozentual stärker ins Gewicht fallen.
+Bei einem Badumbau, einer neuen Erschliessung im Gewerberaum, einem Anbau ans Einfamilienhaus oder einem zusätzlichen Geschoss ist die Bausumme überschaubar, die Komplexität aber oft nicht. Im Bestand treffen neue Bauteile auf alte, Platz und Zeit sind knapp, und meistens wird nebenan gewohnt oder gearbeitet. Dazu kommt, dass Fixkosten wie Baustelleneinrichtung, Gerüst oder Bewilligung bei kleinen Projekten prozentual stärker ins Gewicht fallen.
 
-## Die fünf Erfolgsfaktoren
+## Worauf es ankommt
 
 **1. Bestand aufnehmen.** Pläne des Bestands, Sondagen an kritischen Stellen, Leitungsführung, Zustand von Elektrik und Sanitär. Bei Gebäuden mit Baujahr vor 1990 gehört eine Schadstoffabklärung dazu, bevor Wände, Böden oder Fassaden geöffnet werden.
 
 **2. Fertig planen, dann bauen.** Materialien, Apparate, Schalterpositionen und Farben werden vor der Ausschreibung entschieden. Jede Entscheidung auf der Baustelle kostet Zeit und Nachtragspreise.
 
-**3. Ehrliches Budget.** Kostenvoranschlag mit 10 bis 15 % Reserve und klarer Aussage, was nicht enthalten ist (Möblierung, Umzug, Ersatzunterkunft, Gartengestaltung).
+**3. Ehrliches Budget.** Der Kostenvoranschlag enthält 10 bis 15 % Reserve und sagt klar, was nicht enthalten ist (Möblierung, Umzug, Ersatzunterkunft, Gartengestaltung).
 
 **4. Wenige, passende Unternehmer.** Für kleine Projekte eignen sich regionale Betriebe, die mehrere Arbeitsgattungen abdecken. Zwei bis drei Vergleichsofferten pro Hauptgewerk genügen.
 
-**5. Präsente Bauleitung.** Bei einem achtwöchigen Umbau ist ein verlorener Tag über zwei Prozent der Bauzeit. Kurze Wege und schnelle Entscheide sind entscheidend.
+**5. Präsente Bauleitung.** Bei einem achtwöchigen Umbau ist ein verlorener Tag über zwei Prozent der Bauzeit. Deshalb braucht es kurze Wege und schnelle Entscheide.
 
 ## Typische Vorhaben im Überblick
 
@@ -43,7 +43,7 @@ Ein Badumbau, eine neue Erschliessung im Gewerberaum, ein Anbau ans Einfamilienh
 
 ## Bewilligung nicht unterschätzen
 
-Auch kleine Vorhaben sind oft bewilligungspflichtig: Änderungen an Fassade und Dach, Nutzungsänderungen, Eingriffe in die Tragstruktur, neue Fenster zu Nachbarn. Für einfache Fälle kennen die Kantone vereinfachte Verfahren. Solaranlagen auf Dächern sind in Bau- und Landwirtschaftszonen meist nur meldepflichtig. Fragen Sie vor der Planung beim Bauamt nach – das spart Wochen.
+Auch kleine Vorhaben sind oft bewilligungspflichtig: Änderungen an Fassade und Dach, Nutzungsänderungen, Eingriffe in die Tragstruktur, neue Fenster zu Nachbarn. Für einfache Fälle kennen die Kantone vereinfachte Verfahren. Solaranlagen auf Dächern sind in Bau- und Landwirtschaftszonen meist nur meldepflichtig. Fragen Sie vor der Planung beim Bauamt nach. Das spart oft Wochen.
 
 ## Besonderheiten der Aufstockung
 
@@ -55,8 +55,8 @@ Auch kleine Vorhaben sind oft bewilligungspflichtig: Änderungen an Fassade und 
 
 ## Kosten im Griff
 
-Vereinbaren Sie mit den Unternehmern wo möglich Pauschalen für klar umrissene Leistungen und Einheitspreise für Unsicheres. Regiearbeiten nur auf Anordnung und mit unterschriebenen Rapporten. Ein einseitiger Kostenstand alle zwei bis vier Wochen genügt – aber er muss kommen.
+Vereinbaren Sie mit den Unternehmern wo möglich Pauschalen für klar umrissene Leistungen und Einheitspreise für Unsicheres. Regiearbeiten nur auf Anordnung und mit unterschriebenen Rapporten. Ein einseitiger Kostenstand alle zwei bis vier Wochen genügt, er muss aber verlässlich kommen.
 
 ## Unser Ansatz
 
-Wir bieten kleine Projekte bewusst als Gesamtdienstleistung an: ein Ansprechpartner von der Bestandsaufnahme bis zur Schlussabrechnung. So bleibt der Aufwand für die Bauherrschaft klein – und das Projekt auch.
+Kleine Projekte bieten wir bewusst als Gesamtdienstleistung an, mit einem Ansprechpartner von der Bestandsaufnahme bis zur Schlussabrechnung. So bleibt der Aufwand für die Bauherrschaft gering.

@@ -1,7 +1,7 @@
 ---
 id: "baubewilligung-zuerich"
 title: "Baubewilligung im Kanton Zürich: Ablauf, Fristen und Unterschiede zu Luzern"
-description: "So läuft das Baubewilligungsverfahren im Kanton Zürich: eBaugesucheZH, Aussteckung, 20 Tage Auflage, Zustellungsbegehren, Rekurs – mit Tipps für Bauherrschaften."
+description: "So läuft das Baubewilligungsverfahren im Kanton Zürich: eBaugesucheZH, Aussteckung, 20 Tage Auflage, Zustellungsbegehren, Rekurs, dazu Tipps für Bauherrschaften."
 category: "Grundlagen"
 date: "2026-11-25"
 summary: "Im Kanton Zürich wird das Baugesuch beim Bauamt der Standortgemeinde eingereicht, ausgesteckt und während 20 Tagen öffentlich bekannt gemacht. Anders als in vielen Kantonen gibt es keine Einsprache: Wer sich wehren will, muss innert dieser 20 Tage die Zustellung des baurechtlichen Entscheids verlangen und kann danach innert 30 Tagen Rekurs beim Baurekursgericht erheben. Für kleine Vorhaben ohne Drittinteressen gibt es das Anzeigeverfahren mit einer Behandlungsfrist von 30 Tagen."
@@ -16,7 +16,7 @@ faq:
 
 ## Der Ablauf in sechs Schritten
 
-**1. Vorabklärung.** Bau- und Zonenordnung der Gemeinde, Abstände, Gebäudehöhen, Ausnützung, Baulinien, Lärm, Inventare des Ortsbild- und Denkmalschutzes. In der Stadt Zürich und in den Seegemeinden lohnt sich bei grösseren Vorhaben ein frühes Gespräch mit dem Bauamt.
+**1. Vorabklärung.** Zu klären sind Bau- und Zonenordnung der Gemeinde, Abstände, Gebäudehöhen, Ausnützung, Baulinien, Lärm, Inventare des Ortsbild- und Denkmalschutzes. In der Stadt Zürich und in den Seegemeinden lohnt sich bei grösseren Vorhaben ein frühes Gespräch mit dem Bauamt.
 
 **2. Baueingabe.** Das Gesuch geht an das Bauamt der Standortgemeinde, das auch die Gesamtkoordination mit den kantonalen Fachstellen übernimmt. Die Einreichung erfolgt zunehmend über die Plattform eBaugesucheZH; ab dem 1. April 2027 ist sie für alle Baugesuche vorgeschrieben.
 
@@ -62,7 +62,7 @@ Wer in beiden Kantonen baut, sollte die Begriffe nicht übertragen: Ein Zürcher
 
 ## Was in Zürich besonders zu beachten ist
 
-- **Dichte Nachbarschaft.** In der Stadt und entlang des Sees ist die Aufmerksamkeit hoch. Ein Gespräch mit den direkten Nachbarn vor der Aussteckung ist die wirksamste Massnahme gegen Rekurse.
+- **Dichte Nachbarschaft.** In der Stadt und entlang des Sees ist die Aufmerksamkeit hoch. Ein Gespräch mit den direkten Nachbarn vor der Aussteckung hilft oft am meisten gegen Rekurse.
 - **Baulogistik.** Enge Zufahrten, Installationsplätze auf öffentlichem Grund und Verkehrsanordnungen brauchen eigene Bewilligungen und Vorlaufzeit.
 - **Lärm und Erschütterung.** Bei innerstädtischen Baustellen und Umbauten im Betrieb gehören Arbeitszeiten und Messungen ins Konzept.
 - **Inventare und Schutzobjekte.** Viele Gebäude sind inventarisiert; Abklärungen mit der Denkmalpflege gehören in die Vorstudie.

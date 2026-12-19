@@ -4,7 +4,7 @@ title: "Umbau im laufenden Betrieb: So bleibt die Produktion am Laufen"
 description: "Wie Gewerbe- und Industriebetriebe bei laufendem Betrieb umbauen: Etappierung, Provisorien, Sicherheit, Staub- und Lärmschutz, Kommunikation."
 category: "Gewerbe & Industrie"
 date: "2026-11-25"
-summary: "Beim Umbau im laufenden Betrieb ist nicht der Bau das Hauptrisiko, sondern der Betriebsunterbruch. Erfolgreiche Projekte beginnen deshalb mit den Anforderungen des Betriebs: Welche Anlagen dürfen wie lange stillstehen, welche Wege müssen frei bleiben, wann sind Sperrfenster möglich? Daraus entstehen Etappen, Provisorien und ein Bauprogramm, das sich nach Schichtplan und Betriebsferien richtet."
+summary: "Beim Umbau im laufenden Betrieb ist der Betriebsunterbruch das grösste Risiko, weniger der Bau selbst. Am Anfang stehen deshalb die Anforderungen des Betriebs: welche Anlagen wie lange stillstehen dürfen, welche Wege frei bleiben müssen und wann Sperrfenster möglich sind. Daraus entstehen Etappen, Provisorien und ein Bauprogramm, das sich nach Schichtplan und Betriebsferien richtet."
 faq:
   - q: "Ist ein Umbau im laufenden Betrieb teurer?"
     a: "Ja, die Baukosten liegen wegen Etappierung, Provisorien, Schutzmassnahmen und Nacht- oder Wochenendarbeit spürbar höher als bei einem geräumten Gebäude. Dem stehen die vermiedenen Kosten eines Produktionsunterbruchs oder einer Auslagerung gegenüber, die meist deutlich schwerer wiegen."
@@ -14,17 +14,17 @@ faq:
     a: "Sperrfenster in Betriebsferien oder über Feiertage müssen oft ein Jahr im Voraus feststehen, weil Lieferfristen und Unternehmerkapazitäten darauf abgestimmt werden."
 ---
 
-## Der Betrieb führt, der Bau folgt
+## Der Betrieb gibt den Takt vor
 
 Bei einem Neubau auf der grünen Wiese bestimmt der Bauablauf das Programm. Im laufenden Betrieb ist es umgekehrt. Am Anfang steht deshalb eine Betriebsanalyse mit drei Fragen:
 
 1. **Was darf nie ausfallen?** Serverraum, Kälte, Druckluft, Brandmeldeanlage, Versand.
-2. **Was darf geplant ausfallen – und wie lange?** Eine Linie während der Revision, eine Halle über die Betriebsferien, ein Tor für eine Nacht.
+2. **Was darf geplant ausfallen und wie lange?** Eine Linie während der Revision, eine Halle über die Betriebsferien, ein Tor für eine Nacht.
 3. **Welche Wege sind unverzichtbar?** Fluchtwege, Staplerwege, Lastwagenzufahrt, Personaleingänge.
 
 ## Etappierung
 
-Aus der Analyse entsteht ein Etappenplan. Bewährt hat sich das Rochadeprinzip: Zuerst wird Ersatzfläche geschaffen (Anbau, Provisorium, gemietete Fläche), dann zieht ein Bereich um, der frei gewordene Bereich wird umgebaut, der nächste zieht nach. Jede Etappe hat eine definierte Übergabe an den Betrieb – mit funktionierenden Fluchtwegen, Brandschutz und Medien.
+Aus der Analyse entsteht ein Etappenplan. Bewährt hat sich das Rochadeprinzip: Zuerst wird Ersatzfläche geschaffen (Anbau, Provisorium, gemietete Fläche), dann zieht ein Bereich um, der frei gewordene Bereich wird umgebaut, der nächste zieht nach. Jede Etappe hat eine definierte Übergabe an den Betrieb, mit funktionierenden Fluchtwegen, Brandschutz und Medien.
 
 Für jede Etappe wird festgelegt:
 
@@ -51,7 +51,7 @@ Bestandspläne stimmen selten. Vor der Ausschreibung lohnen sich Sondagen, Leitu
 
 ## Sperrfenster minutiös planen
 
-Für kritische Umschaltungen – Hauptverteilung, Kälte, Hallenkran, Tor – wird ein Drehbuch im Stundenraster erstellt: Vorbereitung, Abschaltung, Arbeit, Tests, Wiederinbetriebnahme, Reserve. Dazu gehören ein Entscheidpunkt («weitermachen oder zurückbauen?») und ein Rückfallszenario. Material und Ersatzteile liegen vor Beginn vollständig auf der Baustelle.
+Für kritische Umschaltungen, etwa an Hauptverteilung, Kälte, Hallenkran oder Tor, wird ein Drehbuch im Stundenraster erstellt: Vorbereitung, Abschaltung, Arbeit, Tests, Wiederinbetriebnahme, Reserve. Dazu gehören ein Entscheidpunkt («weitermachen oder zurückbauen?») und ein Rückfallszenario. Material und Ersatzteile liegen vor Beginn vollständig auf der Baustelle.
 
 ## Verträge und Kosten
 
@@ -59,4 +59,4 @@ In der Ausschreibung müssen die betrieblichen Einschränkungen stehen: Arbeitsz
 
 ## Kommunikation
 
-Ein wöchentlicher Kurzabgleich zwischen Bauleitung und Betriebsleitung, ein Dreiwochen-Vorschauplan und ein Aushang für die Mitarbeitenden wirken Wunder. Wer weiss, wann es laut wird und welcher Eingang gesperrt ist, trägt den Umbau mit.
+Ein wöchentlicher Kurzabgleich zwischen Bauleitung und Betriebsleitung, ein Dreiwochen-Vorschauplan und ein Aushang für die Mitarbeitenden helfen viel. Wer weiss, wann es laut wird und welcher Eingang gesperrt ist, trägt den Umbau mit.
