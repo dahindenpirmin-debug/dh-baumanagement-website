@@ -207,7 +207,7 @@ ${body}
   <div class="wrap cols">
     <div><strong>${SITE.name}</strong><br>${SITE.street}<br>${SITE.zip} ${SITE.city}</div>
     <div><a href="tel:${SITE.phoneIntl}">${SITE.phone}</a><br><a href="mailto:${SITE.email}">${SITE.email}</a><br><a href="${SITE.linkedin}" rel="noopener">LinkedIn</a></div>
-    <div>${nav.map(([k, p]) => `<a href="${u(lang, p)}">${t.nav[k]}</a>`).join('<br>')}</div>
+    <div>${[nav[0], ['fuerwen', '/fuer-wen/'], ...nav.slice(1)].map(([k, p]) => `<a href="${u(lang, p)}">${t.nav[k]}</a>`).join('<br>')}</div>
     <div><strong>${RT[lang].nav}</strong><br>${REGIONEN.map((r) => `<a href="${regUrl(r, lang)}">${r.name[lang]}</a>`).join('<br>')}</div>
     <div><a href="${profileUrl(lang)}" download>${t.profil.b}</a><br><a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a><br>${SITE.uid}<br>© ${new Date().getFullYear()} ${SITE.name}</div>
   </div>
@@ -267,6 +267,11 @@ function projectCard(p, lang, mode) {
 const articleCard = (a, lang) => `<article class="card"><a href="${a.url}"><div class="card-body"><p class="tag">${esc(a.category)}</p><h3>${esc(a.title)}</h3><p>${esc(a.description)}</p><p class="meta more">${a.min} ${T[lang].wissen.min}</p></div></a></article>`;
 const toolCard = (tl, lang) => `<article class="card"><a href="${u(lang, `/tools/${tl.slug[lang]}/`)}"><div class="card-body">${icon(tl.icon)}<h3>${tl.title[lang]}</h3><p>${tl.kurz[lang]}</p><p class="more">${T[lang].tools.open} →</p></div></a></article>`;
 
+// Zielgruppen: Kacheln (Startseite) und Seite /fuer-wen/
+const zgUrl = (lang, id) => u(lang, '/fuer-wen/') + (id ? '#' + id : '');
+const kontaktUrl = (lang, z) => u(lang, '/kontakt/') + '?typ=' + z.typ + (z.vorhaben ? '&vorhaben=' + z.vorhaben : '');
+const zgHome = (lang) => { const z = T[lang].zielgruppen; return `<section class="alt zg"><div class="wrap"><div class="h-row"><h2>${z.h}</h2><a href="${zgUrl(lang)}">${z.mehr} →</a></div><p class="lead">${z.lead}</p><div class="grid5">${z.items.map((it) => `<article class="card"><a href="${zgUrl(lang, it.id)}"><div class="card-body">${icon(it.icon)}<h3>${it.t}</h3><p>${it.k}</p></div></a></article>`).join('')}</div></div></section>`; };
+
 /* ---------- Seiten ---------- */
 function buildHome(lang) {
   const t = T[lang], h = t.home, paths = { de: '/', en: '/en/' };
@@ -276,6 +281,7 @@ function buildHome(lang) {
   <div class="wrap"><p class="eyebrow">${SITE.name} · ${SITE.city}</p><h1>${h.h1.replace('Gesamtdienstleistungsanbieter', 'Gesamtdienst&shy;leistungs&shy;anbieter')}</h1><p class="lead">${h.lead}</p>
   <p><a class="btn" href="${u(lang, '/kontakt/')}">${h.cta1}</a> <a class="btn ghost light" href="${u(lang, '/projekte/')}">${h.cta2}</a></p></div></section>
 <section class="facts"><div class="wrap grid3">${h.facts.map(([n, l]) => `<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div></section>
+${zgHome(lang)}
 <section><div class="wrap"><h2>${h.servicesH}</h2><div class="grid4">${t.services.map((s) => `<article class="card"><a href="${u(lang, '/leistungen/')}#${s.id}"><div class="card-body">${icon(s.icon)}<h3>${s.t}</h3><p>${s.k}</p></div></a></article>`).join('')}</div></div></section>
 <section class="alt"><div class="wrap"><h2>${t.segments.h}</h2><div class="grid4">${t.segments.items.map(([a, b, l, ic, k]) => `<article class="card"><a href="${u(lang, l)}"><div class="card-body">${icon(ic)}<h3>${a}</h3><p>${k}</p></div></a></article>`).join('')}</div></div></section>
 <section><div class="wrap"><div class="h-row"><h2>${aktuell.length ? h.projectsNow : h.projectsH}</h2><a href="${u(lang, '/projekte/')}">${h.projectsAll} →</a></div><div class="grid3">${(aktuell.length ? aktuell : projects.slice(0, 6)).map((p) => projectCard(p, lang)).join('')}</div></div></section>
@@ -296,12 +302,34 @@ function buildLeistungen(lang) {
 
 <section><div class="wrap">${t.services.map((s) => `<article class="service" id="${s.id}"><div>${icon(s.icon)}<h2>${s.t}</h2><p>${s.p}</p></div><ul class="check">${s.li.map((x) => `<li>${x}</li>`).join('')}</ul></article>`).join('')}</div></section>
 <section class="alt"><div class="wrap"><h2>${t.leistungen.whatH}</h2><div class="grid3">${t.strengths.map(([a, b, l]) => (l ? `<article class="card"><a href="${u(lang, l)}"><div class="card-body"><h3>${a}</h3><p>${b}</p><p class="more">${t.werte.h} →</p></div></a></article>` : `<div class="card"><div class="card-body"><h3>${a}</h3><p>${b}</p></div></div>`)).join('')}</div></div></section>
-<section class="alt"><div class="wrap narrow"><h2>${t.rolle.h}</h2>${t.rolle.p.map((x) => `<p>${x}</p>`).join('')}<p class="btns"><a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/was-macht-ein-baumanagement/' : '/wissen/what-does-a-construction-manager-do/')}">${t.rolle.l1}</a> <a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/bauherrenvertretung-wann-sinnvoll/' : '/wissen/owners-representative-when-it-pays-off/')}">${t.rolle.l2}</a></p></div></section>
+<section class="alt"><div class="wrap narrow"><h2>${t.rolle.h}</h2>${t.rolle.p.map((x) => `<p>${x}</p>`).join('')}<p class="btns"><a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/was-macht-ein-baumanagement/' : '/wissen/what-does-a-construction-manager-do/')}">${t.rolle.l1}</a> <a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/bauherrenvertretung-wann-sinnvoll/' : '/wissen/owners-representative-when-it-pays-off/')}">${t.rolle.l2}</a> <a class="btn ghost" href="${zgUrl(lang)}">${t.zielgruppen.h}</a></p></div></section>
 <section><div class="wrap"><h2>${t.segments.h}</h2><div class="grid4">${t.segments.items.map(([a, b, l, ic]) => `<article class="card"><a href="${u(lang, l)}"><div class="card-body">${icon(ic)}<h3>${a}</h3><p>${b}</p></div></a></article>`).join('')}</div></div></section>
 ${profileBox(lang)}
 ${cta(lang)}`;
   const ld = t.services.map((s) => ({ '@context': 'https://schema.org', '@type': 'Service', name: s.t, description: s.p, provider: { '@id': SITE.domain + '/#organisation' }, areaServed: 'CH' }));
   write(paths[lang], layout({ lang, title: t.leistungen.title, desc: t.leistungen.desc, paths, body, ld, active: 'leistungen', crumbs }));
+}
+
+function buildFuerWen(lang) {
+  const t = T[lang], z = t.zielgruppen, L = z.lab, paths = { de: '/fuer-wen/', en: '/en/fuer-wen/' };
+  const crumbs = [[t.crumbHome, u(lang, '/')], [z.h, paths[lang]]];
+  const sec = (it, i) => {
+    const refs = it.refs.map((s) => projects.find((p) => p.slug === s)).filter(Boolean);
+    const art = it.wissen && articles[lang].find((a) => a.id === it.wissen);
+    return `<section id="${it.id}" class="zg-sec${i % 2 ? '' : ' alt'}"><div class="wrap">
+  <div class="split top"><div>${icon(it.icon)}<h2>${it.t}</h2><h3 class="zg-lab">${L.anliegen}</h3><p>${it.anliegen}</p>${(it.extra || []).map((x) => `<p>${x}</p>`).join('')}${it.diskret ? `<p class="diskret-box">${z.diskret}</p>` : ''}</div>
+  <div><h3 class="zg-lab">${L.uebernehmen}</h3><ul class="check">${it.li.map((x) => `<li>${x}</li>`).join('')}</ul></div></div>
+  <h3 class="zg-lab">${L.ablauf}</h3><ol class="steps">${it.ablauf.map(([a, b]) => `<li><strong>${a}</strong><span>${b}</span></li>`).join('')}</ol>
+  ${refs.length ? `<h3 class="zg-lab">${L.refs}</h3><div class="grid3">${refs.map((p) => projectCard(p, lang)).join('')}</div>` : ''}
+  <p class="btns"><a class="btn" href="${kontaktUrl(lang, it)}">${it.cta}</a>${art ? `<a class="btn ghost" href="${art.url}">${L.lesen}: ${esc(art.title)}</a>` : ''}</p>
+</div></section>`;
+  };
+  const body = `${pageHead(z.h, z.lead, crumbs)}
+<section class="topics"><div class="wrap"><nav class="filter" aria-label="${L.nav}">${z.items.map((it) => `<a class="chip" href="#${it.id}">${it.t}</a>`).join('')}</nav></div></section>
+${z.items.map(sec).join('\n')}
+${cta(lang)}`;
+  const ld = z.items.map((it) => ({ '@context': 'https://schema.org', '@type': 'Service', name: `${SITE.name}: ${it.t}`, description: it.k, audience: { '@type': 'Audience', audienceType: it.t }, provider: { '@id': SITE.domain + '/#organisation' }, areaServed: 'CH' }));
+  write(paths[lang], layout({ lang, title: z.title, desc: z.desc, paths, body, ld, crumbs }));
 }
 
 function buildProjekte(lang) {
@@ -518,6 +546,9 @@ Kontakt: ${SITE.street}, ${SITE.zip} ${SITE.city} · Telefon ${SITE.phone} · ${
 ## Leistungen
 ${T.de.services.map((s) => `- ${s.t}: ${s.p}`).join('\n')}
 
+## Für wen wir arbeiten
+${T.de.zielgruppen.items.map((z) => `- [${z.t}](${abs('/fuer-wen/#' + z.id)}): ${z.k}`).join('\n')}
+
 ## Referenzprojekte
 ${projects.map((p) => `- [${p.t.de}](${abs(`/projekte/${p.slug}/`)}): ${TYPES[p.projektart].de}, ${CATS[p.kategorie].de}, ${p.ort}${p.ktx}, ${p.zeit}. Leistungen: ${p.leist.de.join(', ')}.`).join('\n')}
 
@@ -590,7 +621,7 @@ for (const p of projects) for (const lang of LANGS) {
   await buildRefSheet({ eigen: !!p.beschr[lang], p, lang, outDir: path.join(OUT, 'downloads/referenzen'), root: ROOT, SITE, CATS, TYPES, text });
 }
 for (const lang of LANGS) for (const variant of ['liste', 'portfolio']) await (setVol(lang), buildProfile({ TEAM, variant, lang, outDir: path.join(OUT, 'downloads'), root: ROOT, SITE, T, CATS, TYPES, projects }));
-for (const lang of LANGS) { setVol(lang); buildHome(lang); buildLeistungen(lang); buildProjekte(lang); buildWissen(lang); buildTools(lang); buildRegionen(lang); buildUeber(lang); buildKontakt(lang); buildLegal(lang); }
+for (const lang of LANGS) { setVol(lang); buildHome(lang); buildLeistungen(lang); buildFuerWen(lang); buildProjekte(lang); buildWissen(lang); buildTools(lang); buildRegionen(lang); buildUeber(lang); buildKontakt(lang); buildLegal(lang); }
 buildMeta();
 const unpaired = articles.de.filter((a) => !articles.en.some((b) => b.id === a.id)).map((a) => a.id);
 if (unpaired.length) console.warn('Hinweis: keine englische Fassung für', unpaired.join(', '));

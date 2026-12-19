@@ -502,3 +502,38 @@ h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 a[href^="tel:"] { white-space: nowrap; }
 @media (max-width: 900px) { .logo { padding: 5px 0; } }
 @media (max-width: 700px) { .res-head span, .seg legend, .field span { font-size: .85rem; } }
+
+/* Zielgruppen: Kacheln auf der Startseite und Seite «Für wen wir arbeiten» */
+.grid5 { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); margin-top: 8px; }
+.grid5 .card h3 { font-size: 1.05rem; hyphens: manual; overflow-wrap: normal; }
+.zg-sec { scroll-margin-top: 90px; }
+.zg-sec h2 { margin-bottom: .6em; }
+.zg-lab { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; color: var(--accent-dark); margin: 1.6em 0 .6em; }
+.zg-sec .split .zg-lab:first-of-type { margin-top: .4em; }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.steps li { counter-increment: s; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; }
+.steps li::before { content: counter(s); display: block; font-weight: 700; color: var(--accent-dark); font-size: .85rem; margin-bottom: 4px; }
+.steps strong { display: block; margin-bottom: 4px; }
+.steps span { color: var(--ink-soft); font-size: .95rem; }
+.diskret-box { background: #fff; border-left: 3px solid var(--accent); padding: 14px 18px; border-radius: var(--radius); font-weight: 600; }
+.zg-sec .btns { margin-top: 24px; }
+@media (max-width: 700px) { .grid5 { grid-template-columns: 1fr; gap: 16px; } }
+@media (max-width: 700px) {
+  .card-body:has(> .icon) { display: grid; grid-template-columns: 46px 1fr; column-gap: 14px; align-content: start; padding: 18px; }
+  .card-body > .icon { grid-row: 1 / span 3; width: 44px; height: 44px; margin: 0; }
+  .card-body:has(> .icon) > * { grid-column: 2; } .card-body:has(> .icon) > .icon { grid-column: 1; }
+  .zg-sec > .wrap > .split > div > .icon { width: 48px; height: 48px; }
+}
+@media (max-width: 700px) {
+  .steps { gap: 8px; }
+  .steps li { padding: 10px 14px; display: grid; grid-template-columns: 22px 1fr; column-gap: 8px; }
+  .steps li::before { grid-row: 1 / span 2; margin: 0; line-height: 1.6; }
+  .steps strong, .steps span { grid-column: 2; }
+  /* Referenzen auf der Seite «Für wen wir arbeiten»: Bild links, Text rechts */
+  .zg-sec .card.project > a { flex-direction: row; }
+  .zg-sec .card.project .thumb { width: 36%; flex: none; aspect-ratio: auto; }
+  .zg-sec .card.project .card-body { padding: 12px 14px; }
+  .zg-sec .card.project .tag, .zg-sec .card.project .leist { display: none; }
+  .zg-sec .card.project h3 { font-size: 1rem; }
+  .zg-sec .card.project h3::after { display: none; }
+}
