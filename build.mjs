@@ -539,7 +539,16 @@ ${REGIONEN.map((r) => `- [${r.title.de}](${abs(`/regionen/${r.slug.de}/`)}): ${r
 /en/projects /en/projekte/ 301
 /en/services /en/leistungen/ 301
 /en/contact /en/kontakt/ 301
+/blog /wissen/ 301
 /blog/* /wissen/ 301
+/post/* /wissen/ 301
+/neubau-mfh-drei-eichen /projekte/wohnueberbauung-drei-eichen-zumikon/ 301
+/renditeberechnungstool /tools/arealpotenzial-rechner/ 301
+/nachbetreuung /leistungen/ 301
+/entwicklungundrealisierung /leistungen/ 301
+/beratungundbewertung /leistungen/ 301
+/vermarktungundverkauf /leistungen/ 301
+/bewirtschaftung /leistungen/ 301
 `);
   for (const lang of LANGS) { /* 404 */ }
   write('/404.html', layout({ lang: 'de', title: T.de.nf.h, desc: T.de.nf.p, paths: { de: '/404.html', en: '/404.html' }, noindex: true, body: `${pageHead(T.de.nf.h + ' / ' + T.en.nf.h, T.de.nf.p + ' ' + T.en.nf.p)}<section><div class="wrap"><a class="btn" href="/">${T.de.nf.b}</a> <a class="btn ghost" href="/en/">${T.en.nf.b}</a></div></section>` }));

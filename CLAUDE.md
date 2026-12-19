@@ -1,6 +1,6 @@
 # Arbeitsanweisung für Claude (und Menschen): Website DH Baumanagement AG
 
-Statische, zweisprachige Website (DE unter `/`, EN unter `/en/`). Kein CMS, keine Datenbank.
+Statische, zweisprachige Website (DE unter `/`, EN unter `/en/`) unter https://www.dh-baumanagement.ch (Netlify; Domain und DNS bei Wix, E-Mail über Microsoft 365 – MX-, SPF- und DMARC-Einträge bei Wix nie ändern). Kein CMS, keine Datenbank.
 `npm run build` erzeugt aus Daten und Texten den Ordner `dist/`. Netlify baut und veröffentlicht automatisch bei jedem Push auf den Branch `main`.
 
 ## Veröffentlichen sparsam (Netlify-Credits)
@@ -104,7 +104,7 @@ Steht in `data/projekte.csv` in der Spalte `bilder` ein Eintrag `wix:…` oder i
 - Keine `<style>`-Blöcke im HTML und keine fremden Bildquellen: Die CSP erlaubt Stile nur aus `style.css` und als `style=`-Attribut, Bilder nur von der eigenen Seite. Einbettung in fremde Seiten (iframes) ist gesperrt.
 - Admin-Token: nur Fine-grained Tokens (`github_pat_…`), Ablauf höchstens ein Jahr. Ohne Häkchen «angemeldet bleiben» bleibt der Token nur bis zum Schliessen des Tabs (sessionStorage).
 - Der Build bricht ab, wenn ein Slug andere Zeichen als Kleinbuchstaben, Ziffern und Bindestriche enthält. `/.well-known/security.txt` wird bei jedem Build mit neuem Ablaufdatum erzeugt.
-- Beim Wechsel auf die eigene Domain: HSTS um `includeSubDomains` ergänzen, sobald alle Subdomains HTTPS haben.
+- HSTS mit `includeSubDomains` (seit dem Wechsel auf dh-baumanagement.ch). Neue Subdomains nur mit HTTPS einrichten.
 - Formulare: Honeypot-Feld `website`, Sicherheitsfrage, Mindestzeit und Feldprüfung in `src/assets/js/main.js`. Diese Prüfungen laufen im Browser; den serverseitigen Spamfilter stellt Netlify Forms.
 - Das Repository ist öffentlich: keine Zugangsdaten, Tokens oder vertraulichen Projektangaben committen. Ausgeblendete Projekte (`versteckt`) erscheinen nicht auf der Website, sind im Repository aber einsehbar.
 - Nach Änderungen an Skripten oder Headern die Seite mit gesetzter CSP testen (Rechner inkl. PDF, Kontaktformular, Admin-Bereich).
