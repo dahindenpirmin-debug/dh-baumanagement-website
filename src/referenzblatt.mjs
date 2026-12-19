@@ -44,7 +44,7 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
 
   /* Eckdaten rechts */
   const LW = 296, RX = M + LW + 26, RW = CW - LW - 26, pad = 14;
-  const rows = [[x.ort, `${p.ort}${p.ktx}`], [x.zeit, p.zeit], [x.kat, CATS[p.kategorie][lang]], ...(p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? [] : [[x.art, nb(TYPES[p.projektart][lang])]]), ...(p.vol ? [[x.vol, p.vol]] : []), ...(p.bauherr ? [[x.bh, lang === 'en' && p.bauherr === 'Privat' ? 'Private' : p.bauherr]] : [])];
+  const rows = [[x.ort, `${p.ort}${p.ktx}`], [x.zeit, p.zeit], [x.kat, CATS[p.kategorie][lang]], ...(p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? [] : [[x.art, nb(TYPES[p.projektart][lang])]]), ...(p.vol ? [[x.vol, p.vol]] : []), ...(p.bauherr ? [[x.bh, lang === 'en' ? (p.bauherr === 'Privat' ? 'Private' : p.bauherr.replace(/^Gemeinde (.+)$/, 'Municipality of $1')) : p.bauherr]] : [])];
   const valH = (v) => doc.font('Helvetica-Bold').fontSize(10.5).heightOfString(String(v), { width: RW - 2 * pad });
   const boxH = pad + 16 + rows.reduce((n, [, v]) => n + 11 + valH(v) + 9, 0) + pad - 9;
   doc.rect(RX, y, RW, boxH).fill(ALT); doc.rect(RX, y, RW, 3).fill(ACC);

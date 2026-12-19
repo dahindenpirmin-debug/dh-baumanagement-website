@@ -45,11 +45,15 @@ The online calculators run directly in your browser. Your inputs reach us only i
 
 This website sets no cookies for analytics or advertising and uses no tracking. Fonts, scripts and maps are delivered from our own site; no content from Google Fonts, Google Maps or social networks is embedded. Only when you click a link to such a provider do its terms apply.
 
-To carry a calculator result over into the contact form, it is stored briefly in your browser's temporary storage and then deleted. The forms contain a simple security question as spam protection; no data are sent to third parties for this.
+To carry a calculator result over into the contact form, it is stored briefly in your browser's temporary storage and then deleted. The forms contain a simple security question as spam protection. It is checked in your browser.
 
 ### Hosting and disclosure abroad
 
-The website is provided by Netlify, Inc. (USA). On our behalf, the provider processes connection data and the details submitted through the forms and forwards them to us by email. Data may be processed in the USA and in other countries where the provider or its sub-processors operate data centres. Otherwise we do not pass your data on to third parties unless this is necessary to handle your enquiry or we are legally obliged to do so.
+The website is provided by Netlify, Inc. (USA). On our behalf, the provider processes connection data and the details submitted through the forms and forwards them to us by email. Data may be processed in the USA and in other countries where the provider or its sub-processors operate data centres. Netlify also automatically checks the details submitted through the forms for spam before forwarding them to us. Otherwise we do not pass your data on to third parties unless this is necessary to handle your enquiry or we are legally obliged to do so.
+
+### Email
+
+We receive and process form enquiries and emails via Microsoft 365, a service provided by Microsoft. Data may also be processed outside Switzerland.
 
 ### Retention
 
@@ -65,4 +69,4 @@ You may request information about the data we process about you, have incorrect 
 
 ### Changes
 
-We may amend this notice if the website or the legal situation changes. The version published here applies. Last updated: November 2026.
+We may amend this notice if the website or the legal situation changes. The version published here applies. Last updated: December 2026.

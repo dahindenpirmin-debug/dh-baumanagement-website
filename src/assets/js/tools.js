@@ -28,6 +28,7 @@
     var r = function (v) { return n0(Math.round(v / 1e4) * 1e4); };
     return 'CHF ' + r(lo) + (one ? '' : ' – ' + r(hi));
   }
+  var mon = function (n) { return n === 1 ? l.mon1 : l.mon; }; // «1 Monat», «2 Monate»
   var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
 
   function render() {
@@ -36,7 +37,7 @@
     if (report.phases) {
       var total = report.phases.reduce(function (a, p) { return a + p[1]; }, 0), off = 0;
       h += '<div class="gantt">' + report.phases.map(function (p) {
-        var row = '<div><span>' + esc(p[0]) + '</span><span><i style="margin-left:' + (off / total * 100) + '%;width:' + (p[1] / total * 100) + '%"></i></span><b>' + p[1] + ' ' + l.mon + '</b></div>';
+        var row = '<div><span>' + esc(p[0]) + '</span><span><i style="margin-left:' + (off / total * 100) + '%;width:' + (p[1] / total * 100) + '%"></i></span><b>' + p[1] + ' ' + mon(p[1]) + '</b></div>';
         off += p[1]; return row;
       }).join('') + '</div>';
     }
@@ -69,7 +70,7 @@
     };
     if (res > 0) {
       report.rows.push([l.invest, money(lo, hi)]);
-      if (miete > 0) report.rows.push([l.ertrag, money(ertrag)], [l.rendite, (ertrag / hi * 100).toFixed(1) + ' – ' + (ertrag / lo * 100).toFixed(1) + ' %']);
+      if (miete > 0) report.rows.push([l.ertrag, money(ertrag)], [l.rendite, (ertrag / hi * 100).toFixed(1) + ' – ' + (ertrag / lo * 100).toFixed(1) + '\u00a0%']);
     }
   }
 
@@ -82,7 +83,7 @@
     var fmt = function (d) { return d.toLocaleDateString(lang === 'de' ? 'de-CH' : 'en-GB', { month: 'long', year: 'numeric' }); };
     report = {
       inputs: [[l.gross, g[lang]], [l.start, fmt(start)], [l.bew, bew ? l.ja : l.nein]],
-      head: [l.bezug, fmt(end)], rows: [[l.total, total + ' ' + l.mon]],
+      head: [l.bezug, fmt(end)], rows: [[l.total, total + ' ' + mon(total)]],
       phases: l.phasen.map(function (p, i) { return [p, m[i]]; }).filter(function (p) { return p[1] > 0; }),
       note: l.einsprache
     };
@@ -169,7 +170,7 @@
           y += 7.5; doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); doc.setTextColor.apply(doc, INK); doc.text(p[0], M, y);
           doc.setFillColor.apply(doc, ALT); doc.rect(x0, y - 3.4, bw, 4, 'F');
           doc.setFillColor.apply(doc, ACC); doc.rect(x0 + bw * off / total, y - 3.4, bw * p[1] / total, 4, 'F');
-          doc.setFont('helvetica', 'bold'); doc.text(p[1] + ' ' + l.mon, W - M, y, { align: 'right' }); off += p[1];
+          doc.setFont('helvetica', 'bold'); doc.text(p[1] + ' ' + mon(p[1]), W - M, y, { align: 'right' }); off += p[1];
         });
       }
       y += 12; doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor.apply(doc, SOFT);

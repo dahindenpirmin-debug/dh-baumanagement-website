@@ -161,7 +161,7 @@ export function buildProfile({ TEAM = [], variant = 'liste', lang, outDir, root,
   const hasVol = projects.some((pr) => pr.vol);
   if (!PF) h1(x.refs);
   const pad = 4, TH = hasVol ? [...x.th.slice(0, 4), x.vol, x.th[4]] : x.th;
-  const cellsOf = (pr) => [pr.t[lang], `${pr.ort}${pr.ktx}`, pr.zeit, TYPES[pr.projektart][lang], ...(hasVol ? [pr.vol.replace(/^CHF /, '').replace(/ /g, '\u00a0') || '–'] : []), pr.leist[lang].join(', ')].map((c) => String(c).replace(/ & /g, ' &\u00a0'));
+  const cellsOf = (pr) => [pr.t[lang], `${pr.ort}${pr.ktx}`, pr.zeit, TYPES[pr.projektart][lang], ...(hasVol ? [pr.vol.replace(/^CHF\s/, '').replace(/ /g, '\u00a0') || '–'] : []), pr.leist[lang].join(', ')].map((c) => String(c).replace(/ & /g, ' &\u00a0'));
   // Spaltenbreiten aus dem Inhalt: Jede Spalte ist mindestens so breit wie ihr längstes Wort, damit nie mitten im Wort umbrochen wird.
   const allRows = projects.map(cellsOf), nC = TH.length, last = nC - 1;
   const wordW = (txt, bold, size) => { doc.font(bold ? 'Helvetica-Bold' : 'Helvetica').fontSize(size); return Math.max(...String(txt).split(/ +/).map((w) => doc.widthOfString(w))); };

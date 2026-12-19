@@ -20,9 +20,9 @@ const OUT = path.join(ROOT, 'dist');
 const volFmt = (v) => {
   const raw = String(v || '').trim(); if (!raw) return { de: '', en: '' };
   const n = parseFloat(raw.replace(',', '.')); if (isNaN(n) || /[a-z]/i.test(raw)) return { de: raw, en: raw };
-  if (n >= 1) { const z = String(+n.toFixed(2)); return { de: `CHF ${z} Mio.`, en: `CHF ${z} million` }; }
+  if (n >= 1) { const z = String(+n.toFixed(2)); return { de: `CHF\u00a0${z} Mio.`, en: `CHF\u00a0${z} million` }; }
   const f = String(Math.round(n * 1e6)).replace(/\B(?=(\d{3})+(?!\d))/g, '#');
-  return { de: 'CHF ' + f.replace(/#/g, '’'), en: 'CHF ' + f.replace(/#/g, ',') };
+  return { de: 'CHF\u00a0' + f.replace(/#/g, '’'), en: 'CHF\u00a0' + f.replace(/#/g, ',') };
 };
 let projectsRef = null;
 const setVol = (lang) => { for (const p of projectsRef || []) p.vol = p.volL[lang]; };
@@ -129,6 +129,8 @@ function loadProjects() {
       beschr: { de: r.beschreibung_de, en: r.beschreibung_en || '' }, kenn: { de: r.kennzahlen_de, en: r.kennzahlen_en || '' } };
   });
 }
+// Lesezeit: alle angezeigten Wörter (Text, Kurzfassung, FAQ) bei 200 Wörtern pro Minute, aufgerundet; Tabellenzeichen zählen nicht
+const readMin = (txt) => Math.max(1, Math.ceil(String(txt).split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length / 200));
 function loadArticles(lang) {
   const dir = path.join(ROOT, 'content/wissen', lang);
   return fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort().map((f) => {
@@ -136,7 +138,7 @@ function loadArticles(lang) {
     const slug = f.replace(/^\d+-/, '').replace(/\.md$/, '');
     for (const k of ['id', 'title', 'description', 'category', 'summary']) if (!data[k]) throw new Error(`${lang}/${f}: Feld «${k}» fehlt`);
     const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date || '2026-11-25');
-    return { ...data, date, slug, lang, md: content, html: marked.parse(content), min: Math.max(3, Math.round(content.split(/\s+/).length / 200)), url: u(lang, `/wissen/${slug}/`) };
+    return { ...data, date, slug, lang, md: content, html: marked.parse(content), min: readMin([content, data.summary, ...(data.faq || []).flatMap((f) => [f.q, f.a])].join(' ')), url: u(lang, `/wissen/${slug}/`) };
   });
 }
 const projects = loadProjects(); projectsRef = projects;
@@ -230,6 +232,8 @@ const profileBox = (lang) => `<section class="alt"><div class="wrap download"><d
 const pageHead = (h1, lead, crumbs) => `<section class="page-head"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1${String(h1).split(/\s+/).some((w) => w.length >= 20) ? ' class="long"' : ''}>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
 
 /* ---------- Bausteine ---------- */
+// Bauherrschaft auf Englisch: «Privat» → «Private», «Gemeinde X» → «Municipality of X» (gleiche Regel im Referenzblatt)
+const bauherrOf = (b, lang) => (lang === 'en' && b ? (b === 'Privat' ? 'Private' : b.replace(/^Gemeinde (.+)$/, 'Municipality of $1')) : b || '');
 const KT = { ZH: 'Zürich', BE: 'Bern', LU: 'Luzern', UR: 'Uri', SZ: 'Schwyz', OW: 'Obwalden', NW: 'Nidwalden', GL: 'Glarus', ZG: 'Zug', FR: 'Freiburg', SO: 'Solothurn', BS: 'Basel-Stadt', BL: 'Basel-Landschaft', SH: 'Schaffhausen', AR: 'Appenzell Ausserrhoden', AI: 'Appenzell Innerrhoden', SG: 'St. Gallen', GR: 'Graubünden', AG: 'Aargau', TG: 'Thurgau', TI: 'Tessin', VD: 'Waadt', VS: 'Wallis', NE: 'Neuenburg', GE: 'Genf', JU: 'Jura' };
 // Suchtext: Original + Varianten ohne Umlaute (zürich, zuerich, zurich)
 const norm = (t) => { const a = t.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue'), b = t.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); return [...new Set([t, a, b])].join(' '); };
@@ -368,7 +372,7 @@ ${cta(lang)}`;
     const pp = { de: `/projekte/${p.slug}/`, en: `/en/projekte/${p.slug}/` };
     const typ = TYPES[p.projektart][lang], f = tp.facts;
     const auto = tp.auto({ typ, ort: p.ort, kanton: p.ktx ? p.kanton : '', zeit: p.zeit, leist: p.leist[lang].join(', ') });
-    const text = p.beschr[lang] || auto, eigen = !!p.beschr[lang]; // ohne eigenen Beschrieb: Leistungen als Hauptinhalt statt eines Satzes, der die Eckdaten wiederholt
+    const text = p.beschr[lang] || auto, eigen = !!p.beschr[lang], bh = bauherrOf(p.bauherr, lang); // ohne eigenen Beschrieb: Leistungen als Hauptinhalt statt eines Satzes, der die Eckdaten wiederholt
     const cr = [...crumbs.slice(0, 1), [t.nav.projekte, paths[lang]], [p.t[lang], pp[lang]]];
     const more = projects.filter((x) => x.kategorie === p.kategorie && x.slug !== p.slug).slice(0, 3);
     const pbody = `${pageHead(p.t[lang], '', cr.slice(0, -1))}
@@ -376,7 +380,7 @@ ${cta(lang)}`;
   <div>${eigen ? text.split(/\n{2,}|\\n\\n/).map((x) => `<p>${esc(x)}</p>`).join('') : `<h2>${f.serv}</h2><ul class="check">${p.leist[lang].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}${p.kenn[lang] ? `${eigen ? '' : `<h2>${lang === 'de' ? 'Kennzahlen' : 'Key figures'}</h2>`}<ul class="check">${p.kenn[lang].split('|').map((k) => `<li>${esc(k.trim())}</li>`).join('')}</ul>` : ''}
   ${p.zitat[lang] ? `<figure class="kundenstimme"><blockquote>«${esc(p.zitat[lang])}»</blockquote>${p.zitatVon ? `<figcaption>${esc(p.zitatVon)}</figcaption>` : ''}</figure>` : ''}
   <p><a class="btn ghost" href="/downloads/referenzen/${refFile(p, lang)}" download>${lang === 'de' ? 'Referenzblatt (PDF)' : 'Reference sheet (PDF)'}</a></p></div>
-  <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${p.bauherr ? `<dt>${f.client}</dt><dd>${esc(p.bauherr)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
+  <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${bh ? `<dt>${f.client}</dt><dd>${esc(bh)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
 </div></section>
 ${p.bilder.length ? `<section class="alt"><div class="wrap gallery">${p.bilder.map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 1}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div><div class="wrap"><p class="meta diskret">${t.rolle.diskret}</p></div></section>` : ''}
 ${more.length ? `<section><div class="wrap"><div class="h-row"><h2>${lang === 'de' ? 'Weitere' : 'More'} ${CATS[p.kategorie][lang]}</h2><a href="${paths[lang]}">${tp.back} →</a></div><div class="grid3">${more.map((x) => projectCard(x, lang, 'typ')).join('')}</div></div></section>` : ''}

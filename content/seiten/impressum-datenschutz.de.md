@@ -45,11 +45,15 @@ Die Online-Rechner rechnen direkt in Ihrem Browser. Ihre Eingaben erreichen uns 
 
 Diese Website setzt keine Cookies zu Analyse- oder Werbezwecken und verwendet kein Tracking. Schriften, Skripte und Karten liefern wir von unserem eigenen Auftritt aus; es werden keine Inhalte von Google Fonts, Google Maps oder sozialen Netzwerken eingebettet. Erst wenn Sie einen Link zu einem solchen Anbieter anklicken, gelten dessen Bestimmungen.
 
-Um ein Rechner-Resultat ins Kontaktformular zu übernehmen, wird es kurzzeitig im Zwischenspeicher Ihres Browsers abgelegt und danach gelöscht. Die Formulare enthalten eine einfache Sicherheitsfrage als Spamschutz; dafür werden keine Daten an Dritte gesendet.
+Um ein Rechner-Resultat ins Kontaktformular zu übernehmen, wird es kurzzeitig im Zwischenspeicher Ihres Browsers abgelegt und danach gelöscht. Die Formulare enthalten eine einfache Sicherheitsfrage als Spamschutz. Sie wird in Ihrem Browser geprüft.
 
 ### Hosting und Bekanntgabe ins Ausland
 
-Die Website wird von Netlify, Inc. (USA) bereitgestellt. Der Anbieter bearbeitet in unserem Auftrag die Verbindungsdaten sowie die über die Formulare übermittelten Angaben und leitet uns diese per E-Mail weiter. Dabei können Daten in den USA und in weiteren Ländern bearbeitet werden, in denen der Anbieter oder seine Unterauftragnehmer Rechenzentren betreiben. Wir geben Ihre Daten sonst nicht an Dritte weiter, ausser wenn es für die Bearbeitung Ihrer Anfrage nötig ist oder wir gesetzlich dazu verpflichtet sind.
+Die Website wird von Netlify, Inc. (USA) bereitgestellt. Der Anbieter bearbeitet in unserem Auftrag die Verbindungsdaten sowie die über die Formulare übermittelten Angaben und leitet uns diese per E-Mail weiter. Dabei können Daten in den USA und in weiteren Ländern bearbeitet werden, in denen der Anbieter oder seine Unterauftragnehmer Rechenzentren betreiben. Netlify prüft die über die Formulare eingehenden Angaben zudem automatisch auf Spam, bevor sie an uns weitergeleitet werden. Wir geben Ihre Daten sonst nicht an Dritte weiter, ausser wenn es für die Bearbeitung Ihrer Anfrage nötig ist oder wir gesetzlich dazu verpflichtet sind.
+
+### E-Mail
+
+Formularanfragen und E-Mails an uns empfangen und bearbeiten wir über Microsoft 365, einen Dienst von Microsoft. Dabei können Daten auch ausserhalb der Schweiz bearbeitet werden.
 
 ### Aufbewahrung
 
@@ -65,4 +69,4 @@ Sie können Auskunft über die zu Ihrer Person bearbeiteten Daten verlangen, unr
 
 ### Änderungen
 
-Wir können diese Erklärung anpassen, wenn sich die Website oder die Rechtslage ändert. Es gilt die hier veröffentlichte Fassung. Stand: November 2026.
+Wir können diese Erklärung anpassen, wenn sich die Website oder die Rechtslage ändert. Es gilt die hier veröffentlichte Fassung. Stand: Dezember 2026.
