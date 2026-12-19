@@ -278,3 +278,26 @@
     });
   });
 })();
+
+// Unterleiste mit Sprungmarken: Höhe des Kopfs übernehmen, aktiven Abschnitt markieren
+(function () {
+  var sub = document.querySelector('.subnav'), head = document.querySelector('.site-header');
+  if (!sub) return;
+  var setH = function () { if (head) document.documentElement.style.setProperty('--hh', head.offsetHeight + 'px'); };
+  setH(); window.addEventListener('resize', setH);
+  var links = [].slice.call(sub.querySelectorAll('a'));
+  var secs = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var mark = function () {
+    var y = (head ? head.offsetHeight : 0) + sub.offsetHeight + 40, cur = -1;
+    secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top <= y) cur = i; });
+    links.forEach(function (a, i) {
+      var on = i === cur;
+      if (on && !a.classList.contains('on')) a.parentNode.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+    });
+  };
+  var ticking = false;
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; mark(); }); } }, { passive: true });
+  mark();
+})();

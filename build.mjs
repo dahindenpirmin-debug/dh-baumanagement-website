@@ -41,6 +41,7 @@ function write(urlPath, html) {
   const file = path.join(OUT, urlPath.endsWith('/') ? urlPath + 'index.html' : urlPath);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   // Satzregel: «&» nie allein am Zeilenende – im HTML-Text geschütztes Leerzeichen nach & (nicht in <script>)
+  if (file.endsWith('.html')) html = html.replace(/(<h[1-3][^>]*>)([^<]*)/g, (m, tag, txt) => tag + txt.replace(/DH Baumanagement/g, 'DH&nbsp;Baumanagement'));
   if (file.endsWith('.html')) html = html.split(/(<script[\s\S]*?<\/script>)/).map((part, i) => (i % 2 ? part : part.replace(/&amp; /g, '&amp;&nbsp;').replace(/ & /g, ' &amp;&nbsp;').replace(/(\d) (%|m²|m³|Mio\.)/g, '$1&nbsp;$2'))).join('');
   // Jahresspannen («2024–2025») und Kürzel mit Bindestrich («WC-Anlage», «SIA-Phasen») bleiben auf einer Zeile (Wortverbinder U+2060, nur im sichtbaren Text)
   const WJ = '\u2060';
@@ -235,6 +236,12 @@ const grafik = (name, lang, alt) => (exists(`src/images/grafiken/${name}-${lang}
 const profileUrl = (lang, v) => '/downloads/' + profileFile(lang, v);
 const anyVol = () => projects.some((p) => p.vol);
 const profileBox = (lang) => `<section class="alt"><div class="wrap download"><div><h2>${T[lang].profil.h}</h2><p>${T[lang].profil.p}</p></div><div class="btns"><a class="btn ghost" href="${profileUrl(lang)}" download>${T[lang].profil.b1}</a><a class="btn ghost" href="${profileUrl(lang, 'portfolio')}" download>${T[lang].profil.b2}</a></div></div></section>`;
+// Offene Spalten (ohne Kartenrahmen, feine Trennlinien) und Unterleiste mit Sprungmarken
+const openCols = (items) => `<div class="oc oc-${items.length % 3 === 0 && items.length <= 6 ? 3 : items.length >= 4 ? 4 : items.length}">${items.map(({ href, art, h, p, more }) => {
+  const inner = `${art ? icon(art) : ''}<h3>${h}</h3><p>${p}</p>${href && more ? `<span class="oc-more">${more}</span>` : ''}`;
+  return href ? `<a class="oc-col" href="${href}">${inner}</a>` : `<div class="oc-col">${inner}</div>`;
+}).join('')}</div>`;
+const subNav = (lang, items) => `<nav class="subnav" aria-label="${lang === 'de' ? 'Auf dieser Seite' : 'On this page'}"><div class="wrap">${items.map(([id, label]) => `<a href="#${id}">${label}<span aria-hidden="true"> ↓</span></a>`).join('')}</div></nav>`;
 const pageHead = (h1, lead, crumbs) => `<section class="page-head"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1${String(h1).split(/\s+/).some((w) => w.length >= 20) ? ' class="long"' : ''}>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
 
 /* ---------- Bausteine ---------- */
@@ -294,8 +301,8 @@ function buildHome(lang) {
   <p><a class="btn" href="${u(lang, '/kontakt/')}">${h.cta1}</a> <a class="btn ghost light" href="${u(lang, '/projekte/')}">${h.cta2}</a></p></div></section>
 <section class="facts"><div class="wrap grid3">${h.facts.map(([n, l]) => `<div><strong>${n}</strong><span>${l}</span></div>`).join('')}</div></section>
 ${zgHome(lang)}
-<section><div class="wrap"><h2>${h.servicesH}</h2><div class="grid4">${t.services.map((s) => `<article class="card"><a href="${u(lang, '/leistungen/')}#${s.id}"><div class="card-body">${icon(s.icon)}<h3>${s.t}</h3><p>${s.k}</p></div></a></article>`).join('')}</div></div></section>
-<section class="alt"><div class="wrap"><h2>${t.segments.h}</h2><p class="lead">${t.segments.lead}</p><div class="grid4">${t.segments.items.map(([a, b, l, ic, k]) => `<article class="card"><a href="${u(lang, l)}"><div class="card-body">${icon(ic)}<h3>${a}</h3><p>${k}</p></div></a></article>`).join('')}</div></div></section>
+<section class="wm"><div class="wrap"><h2 class="tbar">${h.servicesH}</h2>${openCols(t.services.map((s) => ({ href: `${u(lang, '/leistungen/')}#${s.id}`, art: s.icon, h: s.t, p: s.k, more: lang === 'de' ? 'Mehr erfahren →' : 'Learn more →' })))}</div></section>
+<section class="alt"><div class="wrap"><h2 class="tbar">${t.segments.h}</h2><p class="lead gross">${t.segments.lead}</p>${openCols(t.segments.items.map(([a, b, l, ic, k]) => ({ href: u(lang, l), art: ic, h: a, p: k, more: lang === 'de' ? 'Mehr erfahren →' : 'Learn more →' })))}</div></section>
 <section><div class="wrap"><div class="h-row"><h2>${aktuell.length ? h.projectsNow : h.projectsH}</h2><a href="${u(lang, '/projekte/')}">${h.projectsAll} →</a></div><div class="grid3">${(aktuell.length ? aktuell : projects.slice(0, 6)).map((p) => projectCard(p, lang)).join('')}</div></div></section>
 <section class="alt about"><div class="wrap split"><img src="${img(PORTRAIT, 600, 720)}" alt="Martin Dahinden, ${lang === 'de' ? 'Inhaber und Projektleiter' : 'owner and project manager'}" loading="lazy" width="600" height="720">
   <div><h2>${h.aboutH}</h2><p class="quote">${h.quote}</p><p>${h.about}</p><p class="btns"><a class="btn" href="${u(lang, '/ueber-uns/')}">${t.ueber.link}</a><a class="btn ghost" href="${u(lang, '/ueber-uns/')}#werte">${t.werte.h}</a></p><p class="pdflink"><a href="${profileUrl(lang)}" download>${t.profil.b} ↓</a></p></div></div></section>
@@ -311,12 +318,12 @@ function buildLeistungen(lang) {
   const t = T[lang], paths = { de: '/leistungen/', en: '/en/leistungen/' };
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.leistungen, paths[lang]]];
   const body = `${pageHead(t.leistungen.h1, t.leistungen.lead, crumbs)}
-
-<section><div class="wrap">${t.services.map((s) => `<article class="service" id="${s.id}"><div>${icon(s.icon)}<h2>${s.t}</h2><p>${s.p}</p></div><ul class="check">${s.li.map((x) => `<li>${x}</li>`).join('')}</ul></article>`).join('')}</div></section>
+${subNav(lang, [['angebot', t.nav.leistungen], ['zusammenarbeit', t.zusammenarbeit.h], ['staerken', t.leistungen.whatH], ['rolle', t.rolle.h], ['schwerpunkte', t.segments.h]])}
+<section id="angebot" class="wm"><div class="wrap">${t.services.map((s) => `<article class="service" id="${s.id}"><div>${icon(s.icon)}<h2>${s.t}</h2><p>${s.p}</p></div><ul class="check">${s.li.map((x) => `<li>${x}</li>`).join('')}</ul></article>`).join('')}</div></section>
 <section class="alt" id="zusammenarbeit"><div class="wrap"><h2>${t.zusammenarbeit.h}</h2><ol class="steps">${t.zusammenarbeit.steps.map(([a, b]) => `<li><strong>${a}</strong><span>${b}</span></li>`).join('')}</ol></div></section>
-<section><div class="wrap"><h2>${t.leistungen.whatH}</h2><div class="grid3">${t.strengths.map(([a, b, l]) => (l ? `<article class="card"><a href="${u(lang, l)}"><div class="card-body"><h3>${a}</h3><p>${b}</p><p class="more">${t.werte.h} →</p></div></a></article>` : `<div class="card"><div class="card-body"><h3>${a}</h3><p>${b}</p></div></div>`)).join('')}</div></div></section>
-<section class="alt"><div class="wrap narrow"><h2>${t.rolle.h}</h2>${t.rolle.p.map((x) => `<p>${x}</p>`).join('')}<p class="btns"><a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/was-macht-ein-baumanagement/' : '/wissen/what-does-a-construction-manager-do/')}">${t.rolle.l1}</a> <a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/bauherrenvertretung-wann-sinnvoll/' : '/wissen/owners-representative-when-it-pays-off/')}">${t.rolle.l2}</a> <a class="btn ghost" href="${zgUrl(lang)}">${t.zielgruppen.h}</a></p></div></section>
-<section><div class="wrap"><h2>${t.segments.h}</h2><p class="lead">${t.segments.lead}</p><div class="grid4">${t.segments.items.map(([a, b, l, ic]) => `<article class="card"><a href="${u(lang, l)}"><div class="card-body">${icon(ic)}<h3>${a}</h3><p>${b}</p></div></a></article>`).join('')}</div></div></section>
+<section id="staerken"><div class="wrap"><h2 class="tbar">${t.leistungen.whatH}</h2>${openCols(t.strengths.map(([a, b, l]) => ({ href: l ? u(lang, l) : '', h: a, p: b, more: `${t.werte.h} →` })))}</div></section>
+<section class="alt" id="rolle"><div class="wrap narrow"><h2>${t.rolle.h}</h2>${t.rolle.p.map((x) => `<p>${x}</p>`).join('')}<p class="btns"><a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/was-macht-ein-baumanagement/' : '/wissen/what-does-a-construction-manager-do/')}">${t.rolle.l1}</a> <a class="btn ghost" href="${u(lang, lang === 'de' ? '/wissen/bauherrenvertretung-wann-sinnvoll/' : '/wissen/owners-representative-when-it-pays-off/')}">${t.rolle.l2}</a> <a class="btn ghost" href="${zgUrl(lang)}">${t.zielgruppen.h}</a></p></div></section>
+<section id="schwerpunkte"><div class="wrap"><h2 class="tbar">${t.segments.h}</h2><p class="lead gross">${t.segments.lead}</p>${openCols(t.segments.items.map(([a, b, l, ic]) => ({ href: u(lang, l), art: ic, h: a, p: b, more: lang === 'de' ? 'Mehr erfahren →' : 'Learn more →' })))}</div></section>
 ${profileBox(lang)}
 ${cta(lang)}`;
   const ld = t.services.map((s) => ({ '@context': 'https://schema.org', '@type': 'Service', name: s.t, description: s.p, provider: { '@id': SITE.domain + '/#organisation' }, areaServed: 'CH' }));
@@ -496,10 +503,11 @@ function buildUeber(lang) {
   const t = T[lang], k = t.ueber, h = t.home, paths = { de: '/ueber-uns/', en: '/en/ueber-uns/' };
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.ueber, paths[lang]]];
   const body = `${pageHead(k.h1, k.lead, crumbs)}
-<section class="team-sec"><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamInteractive(lang)}</div></section>
-<section class="alt" id="werte"><div class="wrap"><h2>${t.werte.h}</h2><p class="lead">${t.werte.lead}</p>
-<div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body">${icon(WERTE_ILLUS[i] || '')}<h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
-${profileBox(lang)}
+${subNav(lang, [['team', k.teamH], ['werte', t.werte.h], ['profil', t.profil.h]])}
+<section class="team-sec" id="team"><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamInteractive(lang)}</div></section>
+<section class="alt wm" id="werte"><div class="wrap"><h2 class="tbar">${t.werte.h}</h2><p class="lead gross">${t.werte.lead}</p>
+${openCols(t.werte.items.map(([a, b], i) => ({ art: WERTE_ILLUS[i], h: a, p: b })))}</div></section>
+${profileBox(lang).replace('<section class="alt">', '<section id="profil">')}
 ${cta(lang)}`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: k.title, url: abs(paths[lang]), about: { '@id': SITE.domain + '/#organisation' } },
     ...TEAM.map((m) => ({ '@context': 'https://schema.org', '@type': 'Person', name: m.name, jobTitle: m.rolle[lang], worksFor: { '@id': SITE.domain + '/#organisation' } }))];
