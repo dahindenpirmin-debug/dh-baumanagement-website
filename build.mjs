@@ -273,7 +273,9 @@ function projectCard(p, lang, mode) {
     <div class="card-body">${tag ? `<p class="tag">${tag}</p>` : ''}<h3>${esc(p.t[lang])}</h3><p class="meta">${art}${esc(p.ort)}${p.ktx} · ${p.zeit}${p.vol ? ' · ' + esc(p.vol) : ''}</p><p class="meta leist">${p.leist[lang].map(esc).join(', ')}</p></div>
   </a></article>`;
 }
-const articleCard = (a, lang) => `<article class="card"><a href="${a.url}"><div class="card-body"><p class="tag">${esc(a.category)}</p><h3>${esc(a.title)}</h3><p>${esc(a.description)}</p><p class="meta more">${a.min} ${T[lang].wissen.min}</p></div></a></article>`;
+// Illustration je Wissensbeitrag (Schlüssel = id im Kopf des Beitrags, gilt für DE und EN)
+const WISSEN_ILLUS = { baumanagement: 'realisierung', 'sia-phasen': 'phasen', bauherrenvertretung: 'vertretung', baubewilligung: 'bewilligung', terminplanung: 'termine', baukosten: 'kosten', vergabemodelle: 'vergleich', nachtraege: 'vertrag', abnahme: 'nachbetreuung', pfandrecht: 'schutz', gewerbehalle: 'gewerbe', 'laufender-betrieb': 'umbau', 'sanierung-gewerbe': 'sanierung', machbarkeit: 'potenzial', 'due-diligence': 'beratung', arealentwicklung: 'areal', etappierung: 'etappen', 'kleine-projekte': 'wohnbau', 'mittlere-projekte': 'mfh', grossprojekte: 'reporting', 'baubewilligung-zuerich': 'bewilligung' };
+const articleCard = (a, lang) => `<article class="card"><a href="${a.url}">${WISSEN_ILLUS[a.id] ? `<div class="wbild">${icon(WISSEN_ILLUS[a.id])}</div>` : ''}<div class="card-body"><p class="tag">${esc(a.category)}</p><h3>${esc(a.title)}</h3><p>${esc(a.description)}</p><p class="meta more">${a.min} ${T[lang].wissen.min}</p></div></a></article>`;
 const toolCard = (tl, lang) => `<article class="card"><a href="${u(lang, `/tools/${tl.slug[lang]}/`)}"><div class="card-body">${icon(tl.icon)}<h3>${tl.title[lang]}</h3><p>${tl.kurz[lang]}</p><p class="more">${T[lang].tools.open} →</p></div></a></article>`;
 
 // Zielgruppen: Kacheln (Startseite) und Seite /fuer-wen/
@@ -400,7 +402,6 @@ function buildWissen(lang) {
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.wissen, paths[lang]]];
   const cats = [...new Set(list.map((a) => a.category))];
   const body = `${pageHead(tw.h1, tw.lead, crumbs)}
-<section class="topics"><div class="wrap"><nav class="filter" aria-label="${lang === 'de' ? 'Themen' : 'Topics'}">${cats.map((c, i) => `<a class="chip" href="#thema-${i + 1}">${esc(c)} <span>${list.filter((a) => a.category === c).length}</span></a>`).join('')}</nav></div></section>
 ${cats.map((c, i) => `<section id="thema-${i + 1}"${i % 2 ? ' class="alt"' : ''}><div class="wrap"><h2>${esc(c)}</h2><div class="grid3">${list.filter((a) => a.category === c).sort((x, y) => y.date.localeCompare(x.date)).map((a) => articleCard(a, lang)).join('')}</div></div></section>`).join('\n')}
 ${cta(lang)}`;
   write(paths[lang], layout({ lang, title: tw.title, desc: tw.desc, paths, body, active: 'wissen', crumbs, ld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: tw.h1, url: abs(paths[lang]), publisher: { '@id': SITE.domain + '/#organisation' } }] }));
@@ -413,6 +414,7 @@ ${cta(lang)}`;
     const toolHint = a.tool ? TOOLS.find((x) => x.id === a.tool) : null;
     const abody = `<article class="post">${pageHead(a.title, '', cr)}
 <div class="wrap narrow">
+  ${WISSEN_ILLUS[a.id] ? `<div class="post-art">${icon(WISSEN_ILLUS[a.id])}</div>` : ''}
   <p class="meta">${esc(a.category)} · ${a.min} ${tw.min} · ${tw.updated}: <time datetime="${a.date}">${new Date(a.date + 'T12:00:00Z').toLocaleDateString(lang === 'de' ? 'de-CH' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></p>
   <aside class="brief"><strong>${tw.brief}</strong><p>${esc(a.summary)}</p></aside>
   <div class="prose">${a.html}</div>
