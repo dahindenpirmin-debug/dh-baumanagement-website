@@ -6,7 +6,7 @@ category: "Kosten & Verträge"
 date: "2026-11-25"
 featured: true
 tool: "kosten"
-summary: "Baukosten werden in der Schweiz nach Baukostenplan (BKP) oder elementbasiert nach eBKP-H gegliedert und mit jeder Phase genauer: rund ±25 % in der Machbarkeit, ±15 % im Vorprojekt, ±10 % mit dem Kostenvoranschlag. Ein tragfähiges Budget umfasst neben dem Gebäude auch Vorbereitung, Umgebung, Baunebenkosten, Reserven und die Teuerung – und sagt klar, was nicht enthalten ist."
+summary: "Baukosten werden in der Schweiz nach Baukostenplan (BKP) oder elementbasiert nach eBKP-H gegliedert und mit jeder Phase genauer: rund ±25 % in der Machbarkeit, ±15 % im Vorprojekt, ±10 % mit dem Kostenvoranschlag. Ein tragfähiges Budget umfasst neben dem Gebäude auch Vorbereitung, Umgebung, Baunebenkosten, Reserven und die Teuerung. Zudem hält es klar fest, was nicht enthalten ist."
 faq:
   - q: "Was ist der Unterschied zwischen Kostenschätzung und Kostenvoranschlag?"
     a: "Die Kostenschätzung entsteht im Vorprojekt auf Basis von Kennwerten und hat üblicherweise eine Genauigkeit von ±15 %. Der Kostenvoranschlag entsteht im Bauprojekt, ist nach Arbeitsgattungen detailliert und wird üblicherweise mit ±10 % vereinbart."
@@ -16,7 +16,7 @@ faq:
     a: "Das muss in jeder Kostenangabe ausdrücklich stehen. Private rechnen inklusive Mehrwertsteuer von 8.1 %; vorsteuerabzugsberechtigte Unternehmen rechnen oft exklusive. Verwechslungen sind eine klassische Budgetfalle."
 ---
 
-## Die Sprache der Baukosten: BKP und eBKP-H
+## Gliederung der Baukosten: BKP und eBKP-H
 
 Der **Baukostenplan (BKP)** gliedert nach Arbeitsgattungen und ist das Rückgrat von Ausschreibung und Abrechnung:
 
@@ -40,26 +40,26 @@ BKP 0 (Grundstück) kommt hinzu. Der **eBKP-H** gliedert nach Bauteilen (Konstru
 | Bauprojekt | Kostenvoranschlag | ±10 % |
 | Nach Vergabe der Hauptarbeiten | Revidierter Kostenvoranschlag | ±5 % |
 
-Wichtig: Die Bandbreite ist keine Reserve. Ein Kostenvoranschlag von CHF 5 Mio. mit ±10 % kann korrekt bei CHF 5.5 Mio. abschliessen. Wer ein hartes Kostendach hat, muss es vom oberen Rand her planen.
+Die Bandbreite ist keine Reserve. Ein Kostenvoranschlag von CHF 5 Mio. mit ±10 % kann korrekt bei CHF 5.5 Mio. abschliessen. Wer ein hartes Kostendach hat, muss es vom oberen Rand her planen.
 
 ## Kennwerte richtig lesen
 
-Kennwerte pro Quadratmeter Geschossfläche oder pro Kubikmeter Gebäudevolumen (nach SIA 416) sind nur vergleichbar, wenn klar ist, was sie enthalten: nur BKP 2 oder alle Erstellungskosten? Mit oder ohne Honorare, Mehrwertsteuer, Tiefgarage? Ein Mehrfamilienhaus am Hang mit Pfählung und Tiefgarage kann pro Quadratmeter ein Drittel teurer sein als dasselbe Haus auf ebener Parzelle.
+Kennwerte pro Quadratmeter Geschossfläche oder pro Kubikmeter Gebäudevolumen (nach SIA 416) sind nur vergleichbar, wenn klar ist, was sie enthalten: nur BKP 2 oder alle Erstellungskosten, mit oder ohne Honorare, Mehrwertsteuer und Tiefgarage. Ein Mehrfamilienhaus am Hang mit Pfählung und Tiefgarage kann pro Quadratmeter ein Drittel teurer sein als dasselbe Haus auf ebener Parzelle.
 
 ## Die häufigsten Budgetfallen
 
 1. **Baugrund.** Schlechter Untergrund, Hangwasser, Fels oder belastetes Material. Ein geologisches Gutachten vor der Kostenschätzung kostet wenige Tausend Franken und sichert Hunderttausende ab.
 2. **Bestand.** Schadstoffe wie Asbest, mangelhafte Statik, veraltete Leitungen. Eine Zustands- und Schadstoffanalyse gehört vor den Kostenvoranschlag.
 3. **Baunebenkosten.** Anschlussgebühren, Bewilligungsgebühren, Bauzinsen und Versicherungen werden regelmässig unterschätzt.
-4. **Bestellungsänderungen.** Jeder Zusatzwunsch nach Vergabe wird zu Nachtragspreisen ausgeführt – ohne Wettbewerb.
+4. **Bestellungsänderungen.** Jeder Zusatzwunsch nach Vergabe wird zu Nachtragspreisen ausgeführt, also ohne Wettbewerb.
 5. **Teuerung.** Zwischen Kostenvoranschlag und Schlussrechnung liegen oft zwei bis drei Jahre. Der Kostenvoranschlag nennt deshalb den Preisstand; der Schweizerische Baupreisindex des Bundesamts für Statistik zeigt die Entwicklung.
 6. **Betriebseinrichtungen und Umzug.** Maschinenfundamente, Krane, IT, Möblierung, Umzug und Doppelmieten stehen oft in keinem Baubudget.
 
 ## So bleibt das Budget im Griff
 
 - **Kostenziel früh fixieren** und Projekt auf das Ziel hin entwickeln (Design-to-Cost), statt am Schluss zu streichen.
-- **Kostenkontrolle monatlich:** Kostenvoranschlag, Vergaben, Nachträge, Prognose – auf einer Seite.
+- **Kostenkontrolle monatlich:** Kostenvoranschlag, Vergaben, Nachträge und Prognose auf einer Seite.
 - **Reserve transparent führen:** Jede Entnahme wird begründet und freigegeben.
 - **Änderungen nur mit Preis und Terminfolge** freigeben.
 
-Für eine erste Grössenordnung können Sie unseren Baukosten-Rechner verwenden. Er ersetzt keine Kostenschätzung am konkreten Projekt, zeigt aber, in welcher Liga Ihr Vorhaben spielt.
+Für eine erste Grössenordnung können Sie unseren Baukosten-Rechner verwenden. Er ersetzt keine Kostenschätzung am konkreten Projekt, zeigt aber, in welchem Rahmen sich Ihr Vorhaben bewegt.

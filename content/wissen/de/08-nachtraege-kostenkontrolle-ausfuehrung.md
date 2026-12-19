@@ -1,7 +1,7 @@
 ---
 id: "nachtraege"
 title: "Nachträge und Kostenkontrolle: So bleibt die Bausumme im Griff"
-description: "Wie Nachträge entstehen, wie man sie prüft und wie eine monatliche Kostenkontrolle mit Prognose aufgebaut ist – praxisnah für Bauherrschaften."
+description: "Wie Nachträge entstehen, wie man sie prüft und wie eine monatliche Kostenkontrolle mit Prognose aufgebaut ist, erklärt für Bauherrschaften."
 category: "Kosten & Verträge"
 date: "2026-11-25"
 summary: "Nachträge entstehen aus Bestellungsänderungen, Planungslücken oder unvorhergesehenen Verhältnissen. Sie sind kein Zeichen eines schlechten Projekts, aber sie brauchen einen festen Prozess: schriftlich anmelden, Anspruch und Preis prüfen, vor der Ausführung freigeben. Zusammen mit einer monatlichen Kostenkontrolle, die Vergaben, Nachträge und Prognose zeigt, behält die Bauherrschaft die Endkosten jederzeit im Blick."
@@ -22,7 +22,7 @@ faq:
 4. **Behördliche Auflagen** nach Vertragsschluss.
 5. **Störungen im Bauablauf:** Behinderungen, verspätete Vorleistungen, Beschleunigungsmassnahmen.
 
-Die ersten beiden Ursachen lassen sich stark reduzieren: durch ein fertig entschiedenes Projekt vor der Ausschreibung und durch sorgfältige Leistungsverzeichnisse.
+Die ersten beiden Ursachen lassen sich stark reduzieren, wenn das Projekt vor der Ausschreibung fertig entschieden ist und die Leistungsverzeichnisse sorgfältig erstellt sind.
 
 ## Der Nachtragsprozess in fünf Schritten
 
@@ -30,7 +30,7 @@ Die ersten beiden Ursachen lassen sich stark reduzieren: durch ein fertig entsch
 
 **2. Anspruch prüfen.** Ist die Leistung wirklich nicht im Vertrag enthalten? Massgebend sind Leistungsverzeichnis, Pläne, Vorbemerkungen und die Rangordnung der Vertragsbestandteile.
 
-**3. Preis prüfen.** Mengen, Einheitspreise aus dem Hauptangebot, Zuschläge, Rabatte und Skonto gemäss Vertrag. Entfallende Leistungen werden als Minderkosten gegengerechnet.
+**3. Preis prüfen.** Geprüft werden Mengen und Einheitspreise aus dem Hauptangebot sowie Zuschläge, Rabatte und Skonto gemäss Vertrag. Entfallende Leistungen werden als Minderkosten gegengerechnet.
 
 **4. Freigeben.** Die Bauherrschaft entscheidet auf Basis einer Empfehlung mit Kosten- und Terminfolgen. Eine Kompetenzregelung legt fest, bis zu welchem Betrag die Bauleitung selbst freigeben darf.
 
@@ -55,7 +55,7 @@ Die wichtigste Zahl ist die **Prognose**, nicht der Zahlungsstand. Ein Projekt, 
 
 ## Reserve und Vergabeerfolge
 
-Vergabegewinne – wenn eine Arbeit günstiger vergeben wird als veranschlagt – sollten nicht still im Projekt versickern. Wir führen sie zusammen mit der Reserve in einer eigenen Position. So entscheidet die Bauherrschaft bewusst, ob das Geld für Mehrkosten an anderer Stelle, für Zusatzwünsche oder als Einsparung verwendet wird.
+Wird eine Arbeit günstiger vergeben als veranschlagt, sollte dieser Vergabegewinn nicht still im Projekt versickern. Wir führen sie zusammen mit der Reserve in einer eigenen Position. So entscheidet die Bauherrschaft bewusst, ob das Geld für Mehrkosten an anderer Stelle, für Zusatzwünsche oder als Einsparung verwendet wird.
 
 ## Rechnungsprüfung
 

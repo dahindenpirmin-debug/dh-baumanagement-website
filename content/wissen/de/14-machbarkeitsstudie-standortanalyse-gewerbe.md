@@ -14,9 +14,9 @@ faq:
     a: "Nein. Sie klärt, ob und unter welchen Bedingungen ein Projekt möglich ist. Das Vorprojekt entwickelt danach die konkrete Lösung."
 ---
 
-## Wozu eine Machbarkeitsstudie?
+## Wozu sie dient
 
-Ein Grundstück in der Arbeitszone, ein fairer Preis, gute Lage an der Autobahn – und trotzdem kann das Vorhaben scheitern: an der Lärmempfindlichkeitsstufe, an einem Gewässerraum quer über die Parzelle, an der fehlenden Stromkapazität oder an einem Baugrund, der eine Pfählung für eine halbe Million verlangt. Die Machbarkeitsstudie macht solche Punkte sichtbar, solange ein Nein noch nichts kostet.
+Ein Grundstück kann in der Arbeitszone liegen, einen fairen Preis haben und gut an die Autobahn angebunden sein, und trotzdem scheitert das Vorhaben. Gründe können die Lärmempfindlichkeitsstufe sein, ein Gewässerraum quer über die Parzelle, fehlende Stromkapazität oder ein Baugrund, der eine Pfählung für eine halbe Million verlangt. Die Machbarkeitsstudie macht solche Punkte sichtbar, solange ein Nein noch nichts kostet.
 
 ## Die sieben Bausteine
 
@@ -30,13 +30,13 @@ Ein Grundstück in der Arbeitszone, ein fairer Preis, gute Lage an der Autobahn 
 
 **5. Erschliessung.** Zufahrt und Schleppkurven, Anbindung an das übergeordnete Strassennetz, öffentlicher Verkehr für Mitarbeitende, Kapazität von Strom, Wasser, Abwasser, Gas oder Fernwärme sowie Glasfaser.
 
-**6. Volumenstudie.** Ein oder mehrere Bebauungsvarianten im Massstab: Gebäudevolumen, Geschossflächen, Anlieferung, Parkierung, Erweiterungsetappe. Sie zeigt, ob das Raumprogramm auf dem Grundstück Platz findet – und was übrig bleibt.
+**6. Volumenstudie.** Eine oder mehrere Bebauungsvarianten im Massstab, mit Gebäudevolumen, Geschossflächen, Anlieferung, Parkierung und Erweiterungsetappe. Sie zeigt, ob das Raumprogramm auf dem Grundstück Platz findet und was übrig bleibt.
 
 **7. Kosten, Termine, Risiken.** Grobkostenschätzung über Kennwerte (±20–25 %), Terminrahmen von der Planung bis zum Betrieb, Risikoliste mit Bewertung und Massnahmen.
 
-## Das Ergebnis: eine Entscheidungsgrundlage
+## Ergebnis und Entscheidungsgrundlage
 
-Am Ende steht kein dickes Dossier, sondern eine klare Aussage:
+Die Studie endet mit einer klaren Aussage:
 
 | Ergebnis | Bedeutung |
 |---|---|
@@ -48,7 +48,7 @@ Dazu gehören die Empfehlung für das weitere Vorgehen und eine Liste der Punkte
 
 ## Standortvergleich
 
-Stehen mehrere Grundstücke zur Wahl, lohnt sich eine Nutzwertanalyse: Kriterien wie Landpreis, Baukosten, Erschliessung, Verfügbarkeit von Fachkräften, Erweiterungsmöglichkeit und Zeit bis zur Baureife werden gewichtet und bewertet. Das Verfahren macht den Entscheid nachvollziehbar – gerade gegenüber Verwaltungsrat oder Bank.
+Stehen mehrere Grundstücke zur Wahl, lohnt sich eine Nutzwertanalyse: Kriterien wie Landpreis, Baukosten, Erschliessung, Verfügbarkeit von Fachkräften, Erweiterungsmöglichkeit und Zeit bis zur Baureife werden gewichtet und bewertet. Das Verfahren macht den Entscheid nachvollziehbar, gerade gegenüber Verwaltungsrat oder Bank.
 
 ## Typische Ausschlusskriterien
 

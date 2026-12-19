@@ -1,10 +1,10 @@
 ---
 id: "vergabemodelle"
 title: "Einzelleistungsträger, GU oder TU? Vergabemodelle im Vergleich"
-description: "Einzelvergabe, Generalunternehmer oder Totalunternehmer: Unterschiede bei Kosten, Risiko, Einfluss und Transparenz – mit Entscheidungshilfe."
+description: "Einzelvergabe, Generalunternehmer oder Totalunternehmer: Unterschiede bei Kosten, Risiko, Einfluss und Transparenz, dazu eine Entscheidungshilfe."
 category: "Kosten & Verträge"
 date: "2026-11-25"
-summary: "Bei der Einzelvergabe schliesst die Bauherrschaft mit jedem Unternehmer einen eigenen Werkvertrag und behält maximale Transparenz und Einfluss. Der Generalunternehmer (GU) baut nach fertigen Plänen zu einem vereinbarten Preis, der Totalunternehmer (TU) plant und baut aus einer Hand. Je mehr Verantwortung gebündelt wird, desto höher die Preissicherheit – und desto geringer der Einfluss auf Details und Unternehmerwahl."
+summary: "Bei der Einzelvergabe schliesst die Bauherrschaft mit jedem Unternehmer einen eigenen Werkvertrag und behält maximale Transparenz und Einfluss. Der Generalunternehmer (GU) baut nach fertigen Plänen zu einem vereinbarten Preis, der Totalunternehmer (TU) plant und baut aus einer Hand. Je mehr Verantwortung gebündelt wird, desto höher ist die Preissicherheit und desto geringer der Einfluss auf Details und Unternehmerwahl."
 faq:
   - q: "Ist Bauen mit GU teurer als mit Einzelvergabe?"
     a: "Der GU rechnet für Koordination, Risiko und Gewinn einen Zuschlag ein, der je nach Projekt und Marktlage häufig im mittleren einstelligen Prozentbereich liegt. Dem stehen eingesparter Koordinationsaufwand und die Preisgarantie gegenüber. Welches Modell günstiger abschliesst, hängt stark von der Qualität der Ausschreibung ab."
@@ -41,18 +41,18 @@ faq:
 - **Kostendach mit offener Abrechnung:** Höchstpreis mit Einsicht in alle Kosten und Beteiligung an Einsparungen.
 - **Einheitspreise:** Abrechnung nach Ausmass, üblich bei Einzelvergaben.
 
-## Die entscheidende Frage: Wie fertig ist das Projekt?
+## Wie weit ist das Projekt definiert?
 
 Ein Pauschalpreis ist nur so gut wie der Leistungsbeschrieb. Alles, was bei Vertragsschluss nicht definiert ist, wird später zum Nachtrag oder zur Qualitätsdiskussion. Deshalb gilt:
 
 - **Projekt weitgehend definiert, wenig Änderungen erwartet:** GU oder TU spielt seine Stärken aus.
 - **Umbau im Bestand, viele Unbekannte:** Einzelvergabe mit sauber geführter Reserve ist meist ehrlicher und günstiger, weil der Unternehmer kein unkalkulierbares Risiko einpreisen muss.
 - **Bauherrschaft will mitgestalten:** Einzelvergabe oder GU mit Kostendach und offener Abrechnung.
-- **Maximale Entlastung und früher Fixpreis:** TU – mit unabhängiger Bauherrenvertretung als Gegengewicht.
+- **Maximale Entlastung und früher Fixpreis:** TU, mit einer unabhängigen Bauherrenvertretung als Gegengewicht.
 
 ## Worauf im GU/TU-Vertrag zu achten ist
 
-1. **Baubeschrieb mit Qualitäten und Budgetpositionen** – Fabrikate oder gleichwertige Standards, nicht nur Schlagworte.
+1. **Baubeschrieb mit Qualitäten und Budgetpositionen:** Fabrikate oder gleichwertige Standards statt blosser Schlagworte.
 2. **Regelung der Bestellungsänderungen:** Fristen, Preisbildung, Terminfolgen.
 3. **Sicherheiten:** Erfüllungsgarantie, Gewährleistungsgarantie, Schutz vor Bauhandwerkerpfandrechten der Subunternehmer.
 4. **Zahlungsplan nach Baufortschritt** statt nach Kalender.
@@ -61,4 +61,4 @@ Ein Pauschalpreis ist nur so gut wie der Leistungsbeschrieb. Alles, was bei Vert
 
 ## Mischformen
 
-In der Praxis bewähren sich Kombinationen: Rohbau und Gebäudehülle als Paket, Ausbau in Einzelvergabe; oder ein GU für den Neubau und Einzelvergaben für den Umbau des Bestands. Entscheidend ist, dass die Schnittstellen zwischen den Paketen klar beschrieben sind.
+In der Praxis bewähren sich Kombinationen: Rohbau und Gebäudehülle als Paket, Ausbau in Einzelvergabe; oder ein GU für den Neubau und Einzelvergaben für den Umbau des Bestands. Wichtig ist, dass die Schnittstellen zwischen den Paketen klar beschrieben sind.

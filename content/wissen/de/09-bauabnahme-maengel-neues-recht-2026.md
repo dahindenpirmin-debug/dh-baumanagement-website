@@ -7,7 +7,7 @@ date: "2026-11-25"
 summary: "Mit der Abnahme geht das Werk in die Obhut der Bauherrschaft über und die Mängelfristen beginnen zu laufen. Für Verträge ab dem 1. Januar 2026 gilt bei Bauwerken eine gesetzliche Rügefrist von 60 Tagen, die nicht verkürzt werden kann, und das Recht auf unentgeltliche Nachbesserung lässt sich nicht mehr wegbedingen. Die SIA-Norm 118 gewährt zusätzlich eine zweijährige Rügefrist; Mängelrechte verjähren bei Bauwerken nach fünf Jahren."
 faq:
   - q: "Gilt das neue Recht auch für meinen bestehenden Vertrag?"
-    a: "Die revidierten Bestimmungen gelten für Verträge, die ab dem 1. Januar 2026 abgeschlossen wurden. Für ältere Verträge bleibt das bisherige Recht anwendbar – dort müssen Mängel grundsätzlich sofort nach Entdeckung gerügt werden, sofern nicht die SIA 118 vereinbart ist."
+    a: "Die revidierten Bestimmungen gelten für Verträge, die ab dem 1. Januar 2026 abgeschlossen wurden. Für ältere Verträge bleibt das bisherige Recht anwendbar. Dort müssen Mängel grundsätzlich sofort nach Entdeckung gerügt werden, sofern nicht die SIA 118 vereinbart ist."
   - q: "Was ist der Unterschied zwischen Abnahme und Übergabe?"
     a: "Die Abnahme ist die rechtliche Prüfung und Entgegennahme des Werks gegenüber dem Unternehmer. Die Übergabe an Nutzer, Mieter oder Käufer ist ein separater Schritt mit eigenem Protokoll."
   - q: "Darf ich bei Mängeln die Zahlung zurückhalten?"
@@ -16,7 +16,7 @@ faq:
 
 ## Warum die Abnahme so wichtig ist
 
-Mit der Abnahme passieren drei Dinge gleichzeitig: Das Werk gilt als abgeliefert, die Gefahr geht auf die Bauherrschaft über, und die Rüge- und Verjährungsfristen beginnen. Eine sorgfältig vorbereitete Abnahme ist deshalb kein Formalakt, sondern der wichtigste Qualitätsmoment des Projekts.
+Mit der Abnahme passieren drei Dinge gleichzeitig: Das Werk gilt als abgeliefert, die Gefahr geht auf die Bauherrschaft über, und die Rüge- und Verjährungsfristen beginnen. Eine sorgfältig vorbereitete Abnahme ist deshalb weit mehr als ein Formalakt. Für die Qualität ist sie der wichtigste Moment im ganzen Projekt.
 
 ## Ablauf nach SIA 118
 
@@ -28,7 +28,7 @@ Mit der Abnahme passieren drei Dinge gleichzeitig: Das Werk gilt als abgeliefert
    - wesentliche Mängel: Abnahme zurückgestellt, neue Prüfung nach Behebung.
 4. **Sicherheit:** Der Rückbehalt aus den Abschlagszahlungen wird durch eine Garantie für die Dauer der Rügefrist ersetzt.
 
-Bei Einzelvergaben erfolgt die Abnahme pro Arbeitsgattung. Technische Anlagen werden zusätzlich in Funktion geprüft: Messprotokolle, integrale Tests, Instruktion des Betriebspersonals.
+Bei Einzelvergaben erfolgt die Abnahme pro Arbeitsgattung. Technische Anlagen werden zusätzlich in Funktion geprüft, mit Messprotokollen, integralen Tests und der Instruktion des Betriebspersonals.
 
 ## Die Fristen im Überblick
 
@@ -49,7 +49,7 @@ Die 60-Tage-Frist ist zwingend: Kürzere Fristen in Verträgen oder allgemeinen 
 
 ## Mängelrechte
 
-Liegt ein Mangel vor, kann die Bauherrschaft nach OR Nachbesserung, Minderung oder – bei schweren Mängeln – Wandelung verlangen, bei Verschulden zusätzlich Schadenersatz. Die SIA 118 gibt dem Unternehmer zuerst das Recht, den Mangel innert angemessener Frist zu beheben.
+Liegt ein Mangel vor, kann die Bauherrschaft nach OR Nachbesserung, Minderung oder bei schweren Mängeln Wandelung verlangen, bei Verschulden zusätzlich Schadenersatz. Die SIA 118 gibt dem Unternehmer zuerst das Recht, den Mangel innert angemessener Frist zu beheben.
 
 ## Praxis: So rügen Sie richtig
 

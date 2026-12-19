@@ -11,7 +11,7 @@ faq:
   - q: "Was kostet eine Gewerbehalle pro Quadratmeter?"
     a: "Als grobe Richtgrösse für das Gebäude (BKP 2, inkl. MwSt.) gelten CHF 900 bis 1'600 pro m² für einfache Lagerhallen und CHF 1'400 bis 2'400 pro m² für beheizte Gewerbe- und Produktionshallen. Baugrund, Kranbahnen, Sprinkler, Büroanteil und Gebäudetechnik verschieben den Wert stark."
   - q: "Stahl, Beton oder Holz?"
-    a: "Stahl ist schnell und flexibel bei grossen Spannweiten, Betonfertigteile sind robust und bringen Brandschutz mit, Holz punktet bei Nachhaltigkeit, Vorfertigung und Arbeitsklima. Oft ist eine Mischbauweise wirtschaftlich. Entscheidend sind Lasten, Brandschutz, Bauzeit und spätere Umbaubarkeit."
+    a: "Stahl ist schnell und flexibel bei grossen Spannweiten, Betonfertigteile sind robust und bringen Brandschutz mit, Holz punktet bei Nachhaltigkeit, Vorfertigung und Arbeitsklima. Oft ist eine Mischbauweise wirtschaftlich. Den Ausschlag geben Lasten, Brandschutz, Bauzeit und spätere Umbaubarkeit."
   - q: "Braucht ein Industriebetrieb besondere Bewilligungen?"
     a: "Ja. Industrielle Betriebe benötigen neben der Baubewilligung eine arbeitsgesetzliche Plangenehmigung und vor Betriebsaufnahme eine Betriebsbewilligung. Je nach Tätigkeit kommen umweltrechtliche Bewilligungen hinzu."
 ---
@@ -28,7 +28,7 @@ Die teuersten Fehler im Hallenbau entstehen nicht auf der Baustelle, sondern im 
 
 ## Schritt 2: Grundstück und Rahmenbedingungen
 
-Arbeitszone ist nicht gleich Arbeitszone. Zu prüfen sind zulässige Nutzung und Lärmempfindlichkeitsstufe, Höhen und Grenzabstände, Erschliessung für Lastwagen (Schleppkurven, Wartebereiche), Baugrund und Grundwasser, Einträge im Kataster der belasteten Standorte, Naturgefahren sowie Kapazität von Strom, Wasser und Kanalisation. Die Stromzuleitung ist heute oft der kritische Pfad: Trafostationen und Netzverstärkungen haben lange Vorlaufzeiten.
+Arbeitszone ist nicht gleich Arbeitszone. Zu prüfen sind zulässige Nutzung und Lärmempfindlichkeitsstufe, Höhen und Grenzabstände, Erschliessung für Lastwagen (Schleppkurven, Wartebereiche), Baugrund und Grundwasser, Einträge im Kataster der belasteten Standorte, Naturgefahren sowie Kapazität von Strom, Wasser und Kanalisation. Die Stromzuleitung ist heute oft der kritische Pfad, weil Trafostationen und Netzverstärkungen lange Vorlaufzeiten haben.
 
 ## Schritt 3: Konstruktion und Hülle
 
@@ -53,7 +53,7 @@ Hallen eignen sich gut für Paketvergaben: Baumeister und Bodenplatte, Tragwerk 
 
 ## Schritt 6: Inbetriebnahme und Umzug
 
-Planen Sie den Maschinenumzug als eigenes Teilprojekt: Was läuft am alten Standort weiter, was zieht wann um, wo wird auf Lager vorproduziert? Betriebsbewilligung, Abnahmen von Kran und Brandschutz sowie die Instruktion des Personals müssen vor dem ersten Produktionstag vorliegen.
+Planen Sie den Maschinenumzug als eigenes Teilprojekt. Dabei wird festgelegt, was am alten Standort weiterläuft, was wann umzieht und wo auf Lager vorproduziert wird. Betriebsbewilligung, Abnahmen von Kran und Brandschutz sowie die Instruktion des Personals müssen vor dem ersten Produktionstag vorliegen.
 
 ## Die fünf häufigsten Stolpersteine
 
