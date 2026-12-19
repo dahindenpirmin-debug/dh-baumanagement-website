@@ -6,8 +6,8 @@ import PDFDocument from 'pdfkit';
 
 const INK = '#0e2f47', ACC = '#e7c984', DARKGOLD = '#8a6d24', SOFT = '#4d6172', ALT = '#f5f3ee', LINE = '#dfddd7', GOLD = '#e7c984';
 const TX = {
-  de: { file: 'DH-Baumanagement-Unternehmensprofil.pdf', file2: 'DH-Baumanagement-Portfolio.pdf', sub2: 'mit Projektportfolio', portfolio: 'Projektportfolio', vol: 'Bauvolumen CHF', title: 'Unternehmensprofil', sub: 'mit Referenzliste', about: 'Über uns', strengths: 'Was uns ausmacht', person: 'Ihr Ansprechpartner', role: 'Inhaber und Projektleiter, dipl. Techniker HF Hochbau', services: 'Leistungen', segments: 'Für wen wir bauen', refs: 'Referenzen', selected: 'Ausgewählte Projekte', th: ['Projekt', 'Ort', 'Zeitraum', 'Art', 'Unsere Leistungen'], contact: 'Kontakt', facts: 'Unternehmen', factRows: (s) => [['Firma', s.name], ['Sitz', `${s.street}, ${s.zip} ${s.city}`], ['UID', s.uid], ['Tätigkeitsgebiet', 'Deutschschweiz mit Schwerpunkt Zürich und Zentralschweiz'], ['Schwerpunkte', 'Industrie- und Gewerbebauten, Arealentwicklung, Wohnbau, Sanierung']], stand: 'Stand', page: 'Seite', count: (n) => `${n} Projekte` },
-  en: { file: 'DH-Baumanagement-Company-Profile.pdf', file2: 'DH-Baumanagement-Portfolio-EN.pdf', sub2: 'with project portfolio', portfolio: 'Project portfolio', vol: 'Volume CHF', title: 'Company profile', sub: 'with reference list', about: 'About us', strengths: 'What defines us', person: 'Your contact', role: 'Owner and project manager, dipl. Techniker HF Hochbau', services: 'Services', segments: 'Who we build for', refs: 'References', selected: 'Selected projects', th: ['Project', 'Location', 'Period', 'Type', 'Our services'], contact: 'Contact', facts: 'Company', factRows: (s) => [['Company', s.name], ['Registered office', `${s.street}, ${s.zip} ${s.city}, Switzerland`], ['Company ID (UID)', s.uid], ['Area of activity', 'German-speaking Switzerland, focus on Zurich and Central Switzerland'], ['Focus', 'Industrial and commercial buildings, site development, residential, refurbishment']], stand: 'As of', page: 'Page', count: (n) => `${n} projects` },
+  de: { file: 'DH-Baumanagement-Unternehmensprofil.pdf', file2: 'DH-Baumanagement-Portfolio.pdf', sub2: 'mit Projektportfolio', portfolio: 'Projektportfolio', vol: 'Bauvolumen CHF', title: 'Unternehmensprofil', sub: 'mit Referenzliste', about: 'Über uns', strengths: 'Was uns ausmacht', person: 'Ihr Ansprechpartner', role: 'Inhaber und Projektleiter, dipl. Techniker HF Hochbau', services: 'Leistungen', segments: 'Für wen wir arbeiten', focus: 'Unsere Schwerpunkte', refs: 'Referenzen', selected: 'Ausgewählte Projekte', th: ['Projekt', 'Ort', 'Zeitraum', 'Art', 'Unsere Leistungen'], contact: 'Kontakt', facts: 'Unternehmen', factRows: (s) => [['Firma', s.name], ['Sitz', `${s.street}, ${s.zip} ${s.city}`], ['UID', s.uid], ['Tätigkeitsgebiet', 'Deutschschweiz mit Schwerpunkt Zürich und Zentralschweiz'], ['Schwerpunkte', 'Industrie- und Gewerbebauten, Arealentwicklung, Wohnbau, Sanierung']], stand: 'Stand', page: 'Seite', count: (n) => `${n} Projekte` },
+  en: { file: 'DH-Baumanagement-Company-Profile.pdf', file2: 'DH-Baumanagement-Portfolio-EN.pdf', sub2: 'with project portfolio', portfolio: 'Project portfolio', vol: 'Volume CHF', title: 'Company profile', sub: 'with reference list', about: 'About us', strengths: 'What defines us', person: 'Your contact', role: 'Owner and project manager, dipl. Techniker HF Hochbau', services: 'Services', segments: 'Who we work for', focus: 'Our focus areas', refs: 'References', selected: 'Selected projects', th: ['Project', 'Location', 'Period', 'Type', 'Our services'], contact: 'Contact', facts: 'Company', factRows: (s) => [['Company', s.name], ['Registered office', `${s.street}, ${s.zip} ${s.city}, Switzerland`], ['Company ID (UID)', s.uid], ['Area of activity', 'German-speaking Switzerland, focus on Zurich and Central Switzerland'], ['Focus', 'Industrial and commercial buildings, site development, residential, refurbishment']], stand: 'As of', page: 'Page', count: (n) => `${n} projects` },
 };
 export const profileFile = (lang, variant) => (variant === 'portfolio' ? TX[lang].file2 : TX[lang].file);
 
@@ -114,17 +114,39 @@ export function buildProfile({ TEAM = [], variant = 'liste', lang, outDir, root,
     if (i < t.services.length - 1) { doc.moveTo(M, doc.y).lineTo(W - M, doc.y).lineWidth(0.5).strokeColor(LINE).stroke(); doc.y += 11; }
   });
 
-  /* Marktsegmente: gleiche Logik wie die Leistungen (Illustration links, Text rechts), eigene Seite */
+  /* Für wen wir arbeiten: Kundengruppen (Goldbalken wie bei den Werten), darunter die Schwerpunkte zweispaltig; alles auf einer Seite */
   h1(x.segments);
-  doc.y += 4;
-  t.segments.items.forEach((it, i) => {
-    const tx = M + 98, tw = CW - 98, y0 = doc.y;
-    tile(it[3], M, y0, 80);
-    doc.font('Helvetica-Bold').fontSize(12.5).fillColor(INK).text(it[0], tx, y0 + 12, { width: tw }); doc.moveDown(0.3);
-    p(it[1], { color: SOFT, x: tx, w: tw });
-    doc.y = Math.max(doc.y, y0 + 80) + 12;
-    if (i < t.segments.items.length - 1) { doc.moveTo(M, doc.y).lineTo(W - M, doc.y).lineWidth(0.5).strokeColor(LINE).stroke(); doc.y += 14; }
-  });
+  const zg = t.zielgruppen;
+  p(zg.lead); doc.y += 14;
+  for (const it of zg.items) {
+    const y0 = doc.y, tw = CW - 16;
+    const hh = doc.font('Helvetica-Bold').fontSize(11.5).heightOfString(it.t, { width: tw }) + 4 + doc.font('Helvetica').fontSize(10).heightOfString(it.k, { width: tw, lineGap: 2.5 });
+    need(hh + 14);
+    const yb = doc.y;
+    doc.rect(M, yb + 1, 3, hh - 2).fill(ACC);
+    doc.font('Helvetica-Bold').fontSize(11.5).fillColor(INK).text(it.t, M + 16, yb, { width: tw });
+    doc.font('Helvetica').fontSize(10).fillColor(SOFT).text(it.k, M + 16, doc.y + 4, { width: tw, lineGap: 2.5 });
+    doc.y = yb + hh + 12;
+  }
+  doc.font('Helvetica-Oblique').fontSize(10).fillColor(INK).text(zg.diskret, M, doc.y + 2, { width: CW }); doc.y += 6;
+  { // Schwerpunkte: Illustration links, Titel und Kurztext rechts, zwei Spalten
+    const gap = 24, cw = (CW - gap) / 2, sz = 48, items = t.segments.items;
+    const hOf = (it) => Math.max(sz, doc.font('Helvetica-Bold').fontSize(11).heightOfString(it[0], { width: cw - sz - 12 }) + 4 + doc.font('Helvetica').fontSize(9).heightOfString(it[4], { width: cw - sz - 12, lineGap: 2 }));
+    const rows = []; for (let i = 0; i < items.length; i += 2) rows.push(items.slice(i, i + 2));
+    need(60 + rows.reduce((n, r) => n + Math.max(...r.map(hOf)) + 14, 0));
+    h2(x.focus);
+    doc.font('Helvetica').fontSize(10).fillColor(SOFT).text(t.segments.lead, M, doc.y, { width: CW, lineGap: 2.5 }); doc.y += 10;
+    for (const r of rows) {
+      const y0 = doc.y, rh = Math.max(...r.map(hOf));
+      r.forEach((it, j) => {
+        const x0 = M + j * (cw + gap);
+        tile(it[3], x0, y0, sz);
+        doc.font('Helvetica-Bold').fontSize(11).fillColor(INK).text(it[0], x0 + sz + 12, y0 + 2, { width: cw - sz - 12 });
+        doc.font('Helvetica').fontSize(9).fillColor(SOFT).text(it[4], x0 + sz + 12, doc.y + 4, { width: cw - sz - 12, lineGap: 2 });
+      });
+      doc.y = y0 + rh + 14;
+    }
+  }
 
   /* Projektportfolio: jede Referenz als gleich aufgebaute Karte (Bild, Kategorie · Art, Titel, Ort · Zeitraum · Bauvolumen, Leistungen) */
   const byCat = (key) => projects.filter((pr) => pr.kategorie === key).sort((a, b) => (b.jahr_bis || b.jahr_von).localeCompare(a.jahr_bis || a.jahr_von));
@@ -138,7 +160,7 @@ export function buildProfile({ TEAM = [], variant = 'liste', lang, outDir, root,
       else { doc.rect(cx, cy, cw, ih).fill(ALT); const pi = il(pr.kategorie === 'wohnen' ? 'wohnbau' : 'gewerbe'); if (pi) doc.image(pi, cx + cw / 2 - 45, cy + ih / 2 - 35, { fit: [90, 70], align: 'center', valign: 'center' }); }
       doc.restore();
       doc.rect(cx, cy, cw, ih).lineWidth(0.5).strokeColor(LINE).stroke(); doc.rect(cx, cy + ih, cw, 2).fill(ACC);
-      doc.font('Helvetica-Bold').fontSize(7).fillColor(DARKGOLD).text((CATS[pr.kategorie][lang] + (pr.t[lang].toLowerCase().startsWith(TYPES[pr.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? '' : ' · ' + TYPES[pr.projektart][lang])).toUpperCase(), cx, cy + ih + 11, { width: cw, height: 9, ellipsis: true, characterSpacing: 0.6 });
+      doc.font('Helvetica-Bold').fontSize(7).fillColor(DARKGOLD).text(TYPES[pr.projektart][lang].toUpperCase().replace(/ & /g, ' &\u00a0'), cx, cy + ih + 11, { width: cw, lineBreak: false, characterSpacing: 0.6 });
       doc.font('Helvetica-Bold').fontSize(10.5).fillColor(INK).text(pr.t[lang], cx, cy + ih + 23, { width: cw, height: 26, ellipsis: true });
       doc.font('Helvetica').fontSize(9).fillColor(INK).text(`${pr.ort}${pr.ktx}  ·  ${pr.zeit}${pr.vol ? '  ·  ' + pr.vol : ''}`, cx, cy + ih + 51, { width: cw, height: 11, ellipsis: true });
       doc.font('Helvetica').fontSize(8.5).fillColor(SOFT).text(pr.leist[lang].join(', '), cx, cy + ih + 65, { width: cw, height: 22, ellipsis: true });
@@ -164,13 +186,15 @@ export function buildProfile({ TEAM = [], variant = 'liste', lang, outDir, root,
   const cellsOf = (pr) => [pr.t[lang], `${pr.ort}${pr.ktx}`, pr.zeit, TYPES[pr.projektart][lang], ...(hasVol ? [pr.vol.replace(/^CHF\s/, '').replace(/ /g, '\u00a0') || '–'] : []), pr.leist[lang].join(', ')].map((c) => String(c).replace(/ & /g, ' &\u00a0'));
   // Spaltenbreiten aus dem Inhalt: Jede Spalte ist mindestens so breit wie ihr längstes Wort, damit nie mitten im Wort umbrochen wird.
   const allRows = projects.map(cellsOf), nC = TH.length, last = nC - 1;
-  const wordW = (txt, bold, size) => { doc.font(bold ? 'Helvetica-Bold' : 'Helvetica').fontSize(size); return Math.max(...String(txt).split(/ +/).map((w) => doc.widthOfString(w))); };
-  const minW = TH.map((h, i) => Math.ceil(Math.max(doc.font('Helvetica-Bold').fontSize(7.5).widthOfString(String(h).toUpperCase()) + String(h).length * 0.5, ...allRows.map((r) => wordW(r[i], i === 0, 8.8))) + 2 * pad + 3));
+  const wordW = (txt, bold, size) => { doc.font(bold ? 'Helvetica-Bold' : 'Helvetica').fontSize(size); return Math.max(...String(txt).split(/ +|(?<=-)(?=\p{L})/u).map((w) => doc.widthOfString(w))); }; // Umbruch nur an Leerzeichen und nach Bindestrich
+  const headW = (h) => Math.max(...String(h).toUpperCase().split(/ +/).map((w) => doc.font('Helvetica-Bold').fontSize(7.5).widthOfString(w) + w.length * 0.5));
+  const minW = TH.map((h, i) => Math.ceil(Math.max(headW(h), ...allRows.map((r) => wordW(r[i], i === 0, 8.8))) + 2 * pad + 3));
   const cols = minW.slice();
-  for (let i = 1; i < last; i++) cols[i] = Math.max(minW[i], i === 1 ? 70 : 0);
-  const rest = CW - cols.slice(1, last).reduce((a, b) => a + b, 0);
-  cols[0] = Math.max(minW[0], Math.round(rest * 0.46)); cols[last] = rest - cols[0];
-  if (cols[last] < minW[last]) { cols[last] = minW[last]; cols[0] = rest - cols[last]; }
+  // mittlere Spalten so schmal wie ihr längstes Wort
+  const rest = CW - cols.slice(1, last).reduce((a, b) => a + b, 0), spare = rest - minW[0] - minW[last];
+  if (spare < 0) throw new Error(`Unternehmensprofil: Referenzliste zu breit (${-spare} pt), ein Wort ist zu lang für die Spalten`);
+  // Projekt- und Leistungsspalte erhalten den Rest je zur Hälfte, aber nie weniger als ihr längstes Wort
+  cols[0] = minW[0] + Math.round(spare / 2); cols[last] = rest - cols[0];
   const rowH = (cells, head) => Math.max(...cells.map((c, i) => doc.font(head || i === 0 ? 'Helvetica-Bold' : 'Helvetica').fontSize(head ? 7.5 : 8.8).heightOfString(head ? String(c).toUpperCase() : String(c), { width: cols[i] - 2 * pad, characterSpacing: head ? 0.5 : 0 }))) + 2 * pad;
   const row = (cells, head) => {
     const hgt = rowH(cells, head);
