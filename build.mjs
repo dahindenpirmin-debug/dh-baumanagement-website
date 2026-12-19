@@ -41,7 +41,7 @@ function write(urlPath, html) {
   const file = path.join(OUT, urlPath.endsWith('/') ? urlPath + 'index.html' : urlPath);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   // Satzregel: «&» nie allein am Zeilenende – im HTML-Text geschütztes Leerzeichen nach & (nicht in <script>)
-  if (file.endsWith('.html')) html = html.split(/(<script[\s\S]*?<\/script>)/).map((part, i) => (i % 2 ? part : part.replace(/&amp; /g, '&amp;&nbsp;').replace(/ & /g, ' &amp;&nbsp;'))).join('');
+  if (file.endsWith('.html')) html = html.split(/(<script[\s\S]*?<\/script>)/).map((part, i) => (i % 2 ? part : part.replace(/&amp; /g, '&amp;&nbsp;').replace(/ & /g, ' &amp;&nbsp;').replace(/(\d) (%|m²|m³|Mio\.)/g, '$1&nbsp;$2'))).join('');
   fs.writeFileSync(file, html);
 }
 function parseCSV(text) {
