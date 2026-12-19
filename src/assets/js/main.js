@@ -112,6 +112,23 @@
 
   // Formulare ohne Seitenwechsel (Rechner, Filter) nicht absenden
   document.querySelectorAll('form.tool-form, form.reffilter').forEach(function (fm) { fm.addEventListener('submit', function (e) { e.preventDefault(); }); });
+  // Rechner auf schmalen Bildschirmen: nach «Berechnen» zum Resultat scrollen (es steht unter dem Formular)
+  document.querySelectorAll('form.tool-form').forEach(function (fm) {
+    fm.addEventListener('submit', function () {
+      var res = fm.parentNode.querySelector('.tool-result');
+      if (!res || window.innerWidth > 860) return;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(function () { res.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
+    });
+  });
+
+  // Tabellen in Beiträgen: Spaltentitel an die Zellen hängen, damit sie auf dem Handy gestapelt lesbar sind
+  document.querySelectorAll('.prose table').forEach(function (tb) {
+    var hs = [].slice.call(tb.querySelectorAll('thead th')).map(function (th) { return th.textContent.trim(); });
+    if (hs.length < 3) return;
+    tb.querySelectorAll('tbody tr').forEach(function (tr) { [].slice.call(tr.children).forEach(function (td, i) { if (hs[i]) td.setAttribute('data-l', hs[i]); }); });
+    tb.classList.add('stack');
+  });
 
   // Prüfung der Formulareingaben (Kontakt und Rechner-Anfrage): Pflichtfelder, E-Mail, Telefon,
   // Sicherheitsfrage und Mindestzeit gegen automatische Einsendungen. Ohne externe Dienste.
