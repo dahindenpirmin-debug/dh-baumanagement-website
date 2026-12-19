@@ -506,7 +506,8 @@ function buildKontakt(lang) {
     <label class="field"><span>${f.firma}</span><input name="firma" autocomplete="organization"></label>
     <label class="field"><span>${f.email} *</span><input type="email" name="email" required autocomplete="email"></label>
     <label class="field"><span>${f.tel}</span><input type="tel" name="telefon" autocomplete="tel"></label>
-    <label class="field"><span>${f.art}</span><select name="vorhaben"><option value="">${f.waehlen}</option>${f.arts.map((a) => `<option>${a}</option>`).join('')}</select></label>
+    <label class="field"><span>${f.gruppe} *</span><select name="kundengruppe" required><option value="">${f.waehlen}</option>${f.gruppen.map(([k, a]) => `<option data-typ="${k}">${a}</option>`).join('')}</select></label>
+    <label class="field"><span>${f.art}</span><select name="vorhaben"><option value="">${f.waehlen}</option>${f.arts.map((x) => { const [k, a] = Array.isArray(x) ? x : ['', x]; return `<option${k ? ` data-v="${k}"` : ''}>${a}</option>`; }).join('')}</select></label>
     <label class="field"><span>${f.msg} *</span><textarea name="nachricht" rows="7" required></textarea><small class="hint">${f.hint}</small></label>
     <p class="pflicht">${f.pflicht}</p>
     <p class="disclaimer">${f.privacy} <a href="${u(lang, '/impressum-datenschutz/')}">${t.footer.legal}</a></p>

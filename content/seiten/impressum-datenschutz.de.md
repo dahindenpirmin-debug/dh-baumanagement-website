@@ -35,7 +35,7 @@ DH Baumanagement AG, Dorfstrasse 3, 6022 Grosswangen, info@dh-baumanagement.ch, 
 | Anlass | Daten | Zweck |
 |---|---|---|
 | Aufruf der Website | IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem (Server-Protokoll des Hosting-Anbieters) | Auslieferung der Website, Sicherheit und Störungsbehebung |
-| Kontaktformular | Name, Firma, E-Mail-Adresse, Telefonnummer, Art des Vorhabens, Ihre Nachricht | Beantwortung Ihrer Anfrage, Vorbereitung eines Angebots oder Vertrags |
+| Kontaktformular | Name, Firma, E-Mail-Adresse, Telefonnummer, Kundengruppe (z. B. Unternehmen oder Verwaltung), Art des Vorhabens, Ihre Nachricht | Beantwortung Ihrer Anfrage, Vorbereitung eines Angebots oder Vertrags |
 | Anfrage aus einem Online-Rechner | Name, Firma, E-Mail-Adresse, Telefonnummer, Nachricht sowie Ihre Eingaben und das Resultat als PDF | Beantwortung Ihrer Anfrage auf Grundlage Ihrer Berechnung |
 | E-Mail oder Telefon | Die Angaben, die Sie uns mitteilen | Bearbeitung Ihres Anliegens |
 

@@ -35,7 +35,7 @@ DH Baumanagement AG, Dorfstrasse 3, 6022 Grosswangen, Switzerland, info@dh-bauma
 | Occasion | Data | Purpose |
 |---|---|---|
 | Visiting the website | IP address, date and time, page requested, browser and operating system (server log of the hosting provider) | Delivering the website, security and troubleshooting |
-| Contact form | Name, company, email address, phone number, type of project, your message | Answering your enquiry, preparing an offer or contract |
+| Contact form | Name, company, email address, phone number, client group (e.g. company or property manager), type of project, your message | Answering your enquiry, preparing an offer or contract |
 | Enquiry from an online calculator | Name, company, email address, phone number, message, plus your inputs and the result as a PDF | Answering your enquiry on the basis of your calculation |
 | Email or phone | The details you give us | Handling your request |
 

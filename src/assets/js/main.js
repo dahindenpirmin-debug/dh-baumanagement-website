@@ -137,8 +137,8 @@
   // Prüfung der Formulareingaben (Kontakt und Rechner-Anfrage): Pflichtfelder, E-Mail, Telefon,
   // Sicherheitsfrage und Mindestzeit gegen automatische Einsendungen. Ohne externe Dienste.
   var de = (document.documentElement.lang || 'de').slice(0, 2) === 'de';
-  var TX = de ? { q: 'Sicherheitsfrage: Wie viel ist ', req: 'Bitte dieses Feld ausfüllen.', mail: 'Bitte eine gültige E-Mail-Adresse eingeben (z. B. name@firma.ch).', tel: 'Bitte eine gültige Telefonnummer eingeben.', msg: 'Bitte beschreiben Sie Ihr Vorhaben in mindestens zwei, drei Sätzen.', sum: 'Die Antwort auf die Sicherheitsfrage stimmt nicht.', fast: 'Das ging sehr schnell. Bitte prüfen Sie Ihre Angaben und senden Sie noch einmal.', top: 'Bitte die markierten Felder prüfen.' }
-    : { q: 'Security question: what is ', req: 'Please fill in this field.', mail: 'Please enter a valid email address (e.g. name@company.com).', tel: 'Please enter a valid phone number.', msg: 'Please describe your project in at least two or three sentences.', sum: 'The answer to the security question is not correct.', fast: 'That was very quick. Please check your details and send again.', top: 'Please check the highlighted fields.' };
+  var TX = de ? { q: 'Sicherheitsfrage: Wie viel ist ', req: 'Bitte dieses Feld ausfüllen.', mail: 'Bitte eine gültige E-Mail-Adresse eingeben (z. B. name@firma.ch).', tel: 'Bitte eine gültige Telefonnummer eingeben.', msg: 'Bitte beschreiben Sie Ihr Vorhaben in mindestens zwei, drei Sätzen.', sum: 'Die Antwort auf die Sicherheitsfrage stimmt nicht.', fast: 'Das ging sehr schnell. Bitte prüfen Sie Ihre Angaben und senden Sie noch einmal.', top: 'Bitte die markierten Felder prüfen.', sel: 'Bitte auswählen.', schaden: 'Adresse, was ist passiert und seit wann? Fotos können Sie uns danach per E-Mail schicken.' }
+    : { q: 'Security question: what is ', req: 'Please fill in this field.', mail: 'Please enter a valid email address (e.g. name@company.com).', tel: 'Please enter a valid phone number.', msg: 'Please describe your project in at least two or three sentences.', sum: 'The answer to the security question is not correct.', fast: 'That was very quick. Please check your details and send again.', top: 'Please check the highlighted fields.', sel: 'Please select an option.', schaden: 'Address, what happened and since when? You can send us photos by email afterwards.' };
   document.querySelectorAll('form.contact, form.tool-lead').forEach(function (fm) {
     var t0 = Date.now(), a = 2 + Math.floor(Math.random() * 7), b = 1 + Math.floor(Math.random() * 8), btn = fm.querySelector('button[type=submit]');
     fm.setAttribute('novalidate', '');
@@ -156,15 +156,16 @@
     };
     var check = function (el) {
       var v = el.value.trim(), n = el.name;
-      if (el.required && !v) return mark(el, TX.req);
+      if (el.required && !v) return mark(el, el.tagName === 'SELECT' ? TX.sel : TX.req);
       if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)) return mark(el, TX.mail);
       if (n === 'telefon' && v && (v.replace(/[^\d]/g, '').length < 9 || /[^\d\s+()\/.-]/.test(v))) return mark(el, TX.tel);
       if (n === 'nachricht' && el.required && v.length < 3) return mark(el, TX.req);
       if (n === 'pruefung' && parseInt(v, 10) !== a + b) return mark(el, TX.sum);
       return mark(el, '');
     };
-    var fields = function () { return [].slice.call(fm.querySelectorAll('input:not([type=hidden]):not([type=file]), textarea')).filter(function (el) { return el.name && el.name !== 'website'; }); };
+    var fields = function () { return [].slice.call(fm.querySelectorAll('input:not([type=hidden]):not([type=file]), select, textarea')).filter(function (el) { return el.name && el.name !== 'website'; }); };
     fm.addEventListener('blur', function (e) { if (e.target.name && e.target.classList.contains('bad')) check(e.target); }, true);
+    fm.addEventListener('change', function (e) { if (e.target.tagName === 'SELECT' && e.target.classList.contains('bad')) check(e.target); });
     fm.addEventListener('submit', function (e) {
       var bad = fields().filter(function (el) { return !check(el); }), fast = Date.now() - t0 < 4000;
       top.hidden = !bad.length && !fast; top.textContent = bad.length ? TX.top : fast ? TX.fast : '';
@@ -180,7 +181,7 @@
         .then(function (r) { if (!r.ok) throw new Error(r.status); location.href = fm.getAttribute('action'); })
         .catch(function () {
           var mail = (fm.querySelector('a[href^="mailto:"]') || { getAttribute: function () { return 'mailto:info@dh-baumanagement.ch'; } }).getAttribute('href').split('?')[0];
-          var body = [val('nachricht'), '', val('name'), val('firma'), val('telefon'), val('email')].filter(function (x, i) { return x || i === 1; }).join('\n');
+          var body = [val('nachricht'), '', val('name'), val('firma'), val('kundengruppe'), val('telefon'), val('email')].filter(function (x, i) { return x || i === 1; }).join('\n');
           var a = document.createElement('a'); a.href = mail + '?subject=' + encodeURIComponent((de ? 'Anfrage: ' : 'Enquiry: ') + val('vorhaben')) + '&body=' + encodeURIComponent(body);
           a.textContent = de ? 'Nachricht als E-Mail senden' : 'Send the message by email';
           box.textContent = de ? 'Die Nachricht konnte gerade nicht übermittelt werden. Ihr Text ist nicht verloren: ' : 'Your message could not be sent just now. Your text is not lost: ';
@@ -188,6 +189,20 @@
           btn.disabled = false; btn.textContent = label;
         });
     }, true);
+  });
+
+  // Kontaktformular: Kundengruppe und Art des Vorhabens aus der Adresse vorauswählen (?typ=verwaltung&vorhaben=schaden),
+  // z. B. aus den Knöpfen der Seite «Für wen wir arbeiten». Bei «Schaden oder Instandsetzung» passt der Hinweis zur Nachricht.
+  document.querySelectorAll('form.contact').forEach(function (fm) {
+    var q = new URLSearchParams(location.search), pick = function (sel, attr, v) {
+      var s = fm.querySelector(sel); if (!s || !v) return;
+      [].slice.call(s.options).forEach(function (o) { if (o.getAttribute(attr) === v) s.value = o.value; });
+    };
+    pick('select[name=kundengruppe]', 'data-typ', q.get('typ'));
+    pick('select[name=vorhaben]', 'data-v', q.get('vorhaben'));
+    var art = fm.querySelector('select[name=vorhaben]'), hint = fm.querySelector('textarea + .hint'), base = hint ? hint.textContent : '';
+    var upd = function () { var o = art.options[art.selectedIndex]; if (hint) hint.textContent = o && o.getAttribute('data-v') === 'schaden' ? TX.schaden : base; };
+    if (art) { art.addEventListener('change', upd); upd(); }
   });
 
   // Resultat eines Rechners ins Kontaktformular übernehmen
