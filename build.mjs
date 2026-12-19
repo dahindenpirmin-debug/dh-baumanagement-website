@@ -81,6 +81,8 @@ const ILLUS = Object.fromEntries(fs.readdirSync(path.join(ROOT, 'src/assets/illu
 // Helle Variante der Illustrationen für die Website: Baukörper blau, Seitenflächen blaugrau, Gold nur als Akzent
 const hell = (svg) => svg.replace(/(<path d="M4 97[^>]*?)fill="#e7c984"/g, '$1fill="@G@"').replace(/fill="#0e2f47"/g, 'fill="var(--art-bg)"').replace(/stroke="#0e2f47"/g, 'stroke="var(--art-bg)"')
   .replace(/fill="#e7c984"/g, 'fill="#0e2f47"').replace(/fill="#f3e3b8"/g, 'fill="#5d7385"').replace(/fill="#cdb98a"/g, 'fill="#c3ccd3"').replace(/fill="#b9ad90"/g, 'fill="#aab5be"').replace(/stroke="#f3e3b8"/g, 'stroke="#e7c984"').replace(/@G@/g, '#e7c984');
+// Illustrationen zu «Unsere Werte», in der Reihenfolge von werte.items
+const WERTE_ILLUS = ['wert-professionell', 'wert-partner', 'wert-eigenes', 'wert-loesung', 'wert-transparent', 'wert-verlaesslich'];
 const icon = (name) => (ILLUS[name] ? `<span class="art">${hell(ILLUS[name])}</span>` : ICONS[name] ? `<span class="icon">${ICONS[name]}</span>` : '');
 const HEROP = SITE.heroProjekt && exists('src/images/projekte/' + SITE.heroProjekt) ? '/images/projekte/' + SITE.heroProjekt : null;
 const LOGO = brand('logo', 'logo.png'), HERO = brand('hero', 'hero.jpg'), PORTRAIT = brand('portrait', 'martin-dahinden.jpg');
@@ -493,7 +495,7 @@ function buildUeber(lang) {
   const body = `${pageHead(k.h1, k.lead, crumbs)}
 <section class="team-sec"><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamInteractive(lang)}</div></section>
 <section class="alt" id="werte"><div class="wrap"><h2>${t.werte.h}</h2><p class="lead">${t.werte.lead}</p>
-<div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body"><h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
+<div class="grid3 werte">${t.werte.items.map(([a, b], i) => `<article class="card wert"><div class="card-body">${icon(WERTE_ILLUS[i] || '')}<h3>${a}</h3><p class="wp">${b}</p></div></article>`).join('')}</div></div></section>
 ${profileBox(lang)}
 ${cta(lang)}`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: k.title, url: abs(paths[lang]), about: { '@id': SITE.domain + '/#organisation' } },
