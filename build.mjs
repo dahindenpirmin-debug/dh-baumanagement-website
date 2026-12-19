@@ -601,6 +601,13 @@ ${REGIONEN.map((r) => `- [${r.title.de}](${abs(`/regionen/${r.slug.de}/`)}): ${r
 /beratungundbewertung /leistungen/ 301
 /vermarktungundverkauf /leistungen/ 301
 /bewirtschaftung /leistungen/ 301
+/dokumente/anbau-tierkoerpersammelstelle-neuenkirch.pdf /projekte/anbau-tierkoerpersammelstelle-neuenkirch/ 301
+/dokumente/aufstockung-efh-schuepfheim.pdf /projekte/aufstockung-efh-schuepfheim/ 301
+/dokumente/betonsanierung-kuessnacht-am-rigi.pdf /projekte/betonsanierung-kuessnacht-am-rigi/ 301
+/dokumente/modernisierung-buettenenstrasse-luzern.pdf /projekte/modernisierung-buettenenstrasse-luzern/ 301
+/dokumente/modernisierung-gewerberaum-kriens.pdf /projekte/modernisierung-gewerberaum-kriens/ 301
+/dokumente/modernisierung-sternenplatz-luzern.pdf /projekte/modernisierung-sternenplatz-luzern/ 301
+/dokumente/wohnueberbauung-drei-eichen-zumikon.pdf /projekte/wohnueberbauung-drei-eichen-zumikon/ 301
 `);
   for (const lang of LANGS) { /* 404 */ }
   write('/404.html', layout({ lang: 'de', title: T.de.nf.h, desc: T.de.nf.p, paths: { de: '/404.html', en: '/404.html' }, noindex: true, body: `${pageHead(T.de.nf.h + ' / ' + T.en.nf.h, T.de.nf.p + ' ' + T.en.nf.p)}<section><div class="wrap"><a class="btn" href="/">${T.de.nf.b}</a> <a class="btn ghost" href="/en/">${T.en.nf.b}</a></div></section>` }));
