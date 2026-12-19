@@ -242,7 +242,8 @@ const openCols = (items) => `<div class="oc oc-${items.length % 3 === 0 && items
   return href ? `<a class="oc-col" href="${href}">${inner}</a>` : `<div class="oc-col">${inner}</div>`;
 }).join('')}</div>`;
 const subNav = (lang, items) => `<nav class="subnav" aria-label="${lang === 'de' ? 'Auf dieser Seite' : 'On this page'}"><div class="wrap">${items.map(([id, label]) => `<a href="#${id}">${label}<span aria-hidden="true"> ↓</span></a>`).join('')}</div></nav>`;
-const pageHead = (h1, lead, crumbs, bild) => `<section class="page-head${bild ? ' bild' : ''}"${bild ? ` style="background-image:linear-gradient(90deg,rgba(10,36,54,.92) 0%,rgba(14,47,71,.72) 50%,rgba(14,47,71,.2) 100%),url('${bild}')"` : ''}><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1${String(h1).split(/\s+/).some((w) => w.length >= 20) ? ' class="long"' : ''}>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
+// Detailseiten mit Titelbild: Bild in voller Breite oben, Titel darunter auf hellem Grund (nie Text über dem Foto)
+const pageHead = (h1, lead, crumbs, bild, ph) => `${bild ? `<div class="p-hero"><img src="${bild}" alt="${esc(h1)}" width="2000" height="1125" fetchpriority="high"></div>` : ph ? `<div class="p-hero ph" aria-hidden="true">${ph}</div>` : ''}<section class="page-head${bild || ph ? ' hell' : ''}"><div class="wrap">${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' › ')}</nav>` : ''}<h1${String(h1).split(/\s+/).some((w) => w.length >= 20) ? ' class="long"' : ''}>${esc(h1)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></section>`;
 
 /* ---------- Bausteine ---------- */
 // Bauherrschaft auf Englisch: «Privat» → «Private», «Gemeinde X» → «Municipality of X» (gleiche Regel im Referenzblatt)
@@ -390,14 +391,16 @@ ${cta(lang)}`;
     const text = p.beschr[lang] || auto, eigen = !!p.beschr[lang], bh = bauherrOf(p.bauherr, lang); // ohne eigenen Beschrieb: Leistungen als Hauptinhalt statt eines Satzes, der die Eckdaten wiederholt
     const cr = [...crumbs.slice(0, 1), [t.nav.projekte, paths[lang]], [p.t[lang], pp[lang]]];
     const more = projects.filter((x) => x.kategorie === p.kategorie && x.slug !== p.slug).slice(0, 3);
-    const pbody = `${pageHead(p.t[lang], '', cr.slice(0, -1), p.bilder[0] ? img(p.bilder[0], 2000, 1000) : '')}
+    const idx = projects.indexOf(p), next = projects[(idx + 1) % projects.length];
+    const pbody = `${pageHead(p.t[lang], '', cr.slice(0, -1), p.bilder[0] ? img(p.bilder[0], 2000, 1125) : '', p.bilder[0] ? '' : hell(ILLUS[p.kategorie === 'wohnen' ? 'wohnbau' : 'gewerbe'] || ''))}
 <section><div class="wrap split top">
   <div>${eigen ? text.split(/\n{2,}|\\n\\n/).map((x) => `<p>${esc(x)}</p>`).join('') : `<h2>${f.serv}</h2><ul class="check">${p.leist[lang].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}${p.kenn[lang] ? `${eigen ? '' : `<h2>${lang === 'de' ? 'Kennzahlen' : 'Key figures'}</h2>`}<ul class="check">${p.kenn[lang].split('|').map((k) => `<li>${esc(k.trim())}</li>`).join('')}</ul>` : ''}
   ${p.zitat[lang] ? `<figure class="kundenstimme"><blockquote>«${esc(p.zitat[lang])}»</blockquote>${p.zitatVon ? `<figcaption>${esc(p.zitatVon)}</figcaption>` : ''}</figure>` : ''}
   <p><a class="btn ghost" href="/downloads/referenzen/${refFile(p, lang)}" download>${lang === 'de' ? 'Referenzblatt (PDF)' : 'Reference sheet (PDF)'}</a></p></div>
   <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${bh ? `<dt>${f.client}</dt><dd>${esc(bh)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
 </div></section>
-${p.bilder.length ? `<section class="alt"><div class="wrap gallery">${p.bilder.map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 1}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div><div class="wrap"><p class="meta diskret">${t.rolle.diskret}</p></div></section>` : ''}
+${p.bilder.length > 1 ? `<section class="alt"><div class="wrap gallery">${p.bilder.slice(1).map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 2}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div><div class="wrap"><p class="meta diskret">${t.rolle.diskret}</p></div></section>` : ''}
+<nav class="p-nav" aria-label="${lang === 'de' ? 'Referenzen' : 'References'}"><div class="wrap"><a href="${paths[lang]}">← ${lang === 'de' ? 'Alle Referenzen' : 'All references'}</a><a href="${u(lang, `/projekte/${next.slug}/`)}">${lang === 'de' ? 'Nächste Referenz' : 'Next reference'}: ${esc(next.t[lang])} →</a></div></nav>
 ${more.length ? `<section><div class="wrap"><div class="h-row"><h2>${lang === 'de' ? 'Weitere' : 'More'} ${CATS[p.kategorie][lang]}</h2><a href="${paths[lang]}">${tp.back} →</a></div><div class="grid3">${more.map((x) => projectCard(x, lang, 'typ')).join('')}</div></div></section>` : ''}
 ${cta(lang, lang === 'de' ? 'Planen Sie ein ähnliches Vorhaben?' : 'Planning something similar?', lang === 'de' ? 'Wir zeigen Ihnen, wie wir vorgehen würden. Das erste Gespräch kostet nichts.' : 'We will show you how we would approach it. The first conversation is free of charge.')}`;
     const pld = [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.t[lang], description: text, url: abs(pp[lang]), creator: { '@id': SITE.domain + '/#organisation' }, temporalCoverage: p.jahr_bis && p.jahr_bis !== p.jahr_von ? `${p.jahr_von}/${p.jahr_bis}` : p.jahr_von, genre: `${CATS[p.kategorie][lang]} – ${typ}`, locationCreated: { '@type': 'Place', name: p.ort, address: { '@type': 'PostalAddress', addressLocality: p.ort, addressRegion: p.kanton || undefined, addressCountry: 'CH' } }, image: p.bilder.map((b) => (b.startsWith('/') ? abs(b) : b)) }];
@@ -503,7 +506,6 @@ function buildUeber(lang) {
   const t = T[lang], k = t.ueber, h = t.home, paths = { de: '/ueber-uns/', en: '/en/ueber-uns/' };
   const crumbs = [[t.crumbHome, u(lang, '/')], [t.nav.ueber, paths[lang]]];
   const body = `${pageHead(k.h1, k.lead, crumbs)}
-${subNav(lang, [['team', k.teamH], ['werte', t.werte.h], ['profil', t.profil.h]])}
 <section class="team-sec" id="team"><div class="wrap"><h2>${k.teamH}</h2><p class="lead">${k.teamP}</p>${teamInteractive(lang)}</div></section>
 <section class="alt wm" id="werte"><div class="wrap"><h2 class="tbar">${t.werte.h}</h2><p class="lead gross">${t.werte.lead}</p>
 ${openCols(t.werte.items.map(([a, b], i) => ({ art: WERTE_ILLUS[i], h: a, p: b })))}</div></section>

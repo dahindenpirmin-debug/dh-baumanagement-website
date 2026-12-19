@@ -38,6 +38,17 @@ Das Netlify-Konto läuft im Free-Plan mit 300 Credits pro Monat; jeder Produktio
 | Favicons, App-Icons, Social-Bild | `src/static/` (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-192/512.png`, `og-image.jpg`) |
 | Weiterleitungen, Sitemap, robots, llms.txt | werden in `build.mjs` erzeugt |
 
+## Designregeln (verbindlich, abgeleitet aus UBS, AXA, Helvetia, Swiss Life, Nestlé, Emmi, Implenia)
+
+- Keine runden Ecken (Buttons, Felder, Bilder, Karten, Avatare).
+- Abschnitte 96 px oben/unten (Handy 64 px), Hintergrund abwechselnd Weiss/Hellgrau. Abschnittstitel H2 mit Goldbalken darunter.
+- Titel: H1/H2 Avenir Black, H3 und Kartentitel Heavy, Spaltentitel Medium, Lauftext Book.
+- Buttons: Hauptaktion blau gefüllt (auf dunklen Flächen gold), Hover gold; Nebenaktion Kontur. Sonst Textlinks mit Pfeil («Mehr erfahren →»).
+- Inhalte ohne Bild als offene Spalten mit feinen Trennlinien (`openCols` in `build.mjs`), Karten nur mit Bild (randlos, ganze Karte klickbar, Projektbilder 3:2).
+- Projektseiten: Titelbild 16:9 in voller Breite oben, Titel darunter (nie Text über dem Foto), Eckdaten, Galerie, «Alle Referenzen / Nächste Referenz», Kontakt-CTA.
+- Gold nie als Textfarbe auf Weiss (dafür `--accent-dark`). Grafik nur eigene Illustrationen.
+- Sprungmarken-Unterleiste nur auf Seiten mit mindestens 4 Abschnitten.
+
 ## Admin-Bereich für Referenzen (`/admin/`)
 
 Der Benutzer kann Referenzen selbst erfassen: `https://<domain>/admin/` (Liste, Eingabemaske, Foto-Upload, Karte zum Setzen des Standorts). Die Seite ist statisch (`src/admin/`), nicht verlinkt, für Suchmaschinen gesperrt und speichert über die GitHub-API mit einem persönlichen Fine-grained Token (nur dieses Repository, Contents: Read and write), der im Browser des Benutzers bleibt.

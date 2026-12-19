@@ -660,9 +660,58 @@ section > .wrap > h2 + .lead, section > .wrap > .h-row + .lead { font-size: clam
 .steps li:first-child { border-left: 0; padding-left: 0; }
 .steps li::before { font-size: 1.6rem; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
 @media (max-width: 700px) { .steps li { border-left: 0; border-top: 1px solid var(--line); padding: 14px 0; } .steps li:first-child { border-top: 0; } .steps li::before { font-size: 1.2rem; } }
-/* Projektseite: Titelbild im Kopf */
-.page-head.bild { background-size: cover; background-position: center; min-height: 420px; display: flex; align-items: flex-end; padding-bottom: 56px; }
-.page-head.bild .wrap { width: 100%; }
-@media (max-width: 700px) { .page-head.bild { min-height: 300px; padding-bottom: 32px; } }
 /* Fakten-Kasten und Hinweisboxen: eckig, ohne Schatten */
 .zg-nav-sec { padding-top: 48px; }
+
+/* ===== Designregeln nach Vergleich mit UBS, AXA, Helvetia, Swiss Life, Nestlé, Emmi und Implenia ===== */
+/* Abstände: Abschnitte 96 px (Handy 64 px) */
+section { padding: 96px 0; }
+@media (max-width: 700px) { section { padding: 64px 0; } }
+.cta { padding: 88px 0; }
+/* Titel: H1/H2 Black (CI), H3 und Kartentitel Heavy, Lauftext Book */
+h1, h2 { font-weight: 900; }
+h3, .card h3 { font-weight: 700; }
+.oc-col h3 { font-weight: 500; }
+.card h3::after { display: none !important; }
+/* Buttons: Hauptaktion blau gefüllt, auf dunklen Flächen gold; Hover gold; 48 px hoch */
+.btn { background: var(--ink); color: #fff; border: 2px solid var(--ink); min-height: 48px; padding: 12px 28px; font-weight: 600; transition: background .2s, color .2s, border-color .2s; display: inline-flex; align-items: center; }
+.btn:hover, .btn:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.btn.ghost:hover, .btn.ghost:focus-visible { background: var(--ink); color: #fff; border-color: var(--ink); }
+.hero .btn:not(.ghost), .cta .btn:not(.ghost), .page-head:not(.hell) .btn:not(.ghost) { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.hero .btn:not(.ghost):hover, .cta .btn:not(.ghost):hover { background: #fff; border-color: #fff; color: var(--ink); }
+.cta .btn.ghost, .hero .btn.ghost { color: #fff; border-color: #fff; }
+.cta .btn.ghost:hover, .hero .btn.ghost:hover { background: #fff; color: var(--ink); }
+/* Textlinks mit Pfeil: Pfeil rückt beim Hover nach rechts, Gold-Unterlinie */
+.oc-more, .more, .h-row > a { text-decoration: none; border-bottom: 2px solid transparent; transition: border-color .2s, padding .2s; }
+a.oc-col:hover .oc-more, .card a:hover .more, .h-row > a:hover { border-bottom-color: var(--accent); }
+.prose a, p a:not(.btn) { text-underline-offset: 3px; }
+/* Gold nie als Text auf Weiss: Nummern der Schritte dunkles Gold */
+.steps li::before { color: var(--accent-dark); }
+/* Projektkarten: Bild 3:2, randlos, ganze Karte klickbar, Hover: Bild leicht vergrössert, Goldlinie unter dem Bild */
+.card.project .thumb { aspect-ratio: 3/2; position: relative; }
+.card.project .thumb::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .25s; }
+.card.project .thumb img { transition: transform .35s; }
+.card.project a:hover .thumb img { transform: scale(1.03); opacity: 1; }
+.card.project a:hover .thumb::after { transform: scaleX(1); }
+.card .tag { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+/* Projektseite: Titelbild 16:9 in voller Breite, Titel darunter */
+.p-hero { background: var(--bg-alt); }
+.p-hero img { display: block; width: 100%; aspect-ratio: 16/9; max-height: 70vh; object-fit: cover; }
+.p-hero.ph { display: flex; align-items: center; justify-content: center; aspect-ratio: 16/9; max-height: 60vh; } .p-hero.ph svg { width: 220px; }
+@media (max-width: 700px) { .p-hero img { aspect-ratio: 4/3; } }
+.page-head.hell { background: #fff; color: var(--ink); padding: 40px 0 8px; border-bottom: 0; }
+.page-head.hell .crumbs, .page-head.hell .crumbs a { color: var(--ink-soft); }
+.page-head.hell .crumbs a { color: var(--accent-dark); }
+.page-head.hell h1::after { content: ""; display: block; width: 80px; height: 5px; background: var(--accent); margin-top: 18px; }
+.page-head.hell + section { padding-top: 40px; }
+.p-nav { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.p-nav .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 22px; }
+.p-nav a { color: var(--ink); font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.p-nav a:hover { color: var(--accent-dark); }
+/* Formulare: Felder 48 px, Rand grau, Label oben */
+input:not([type=checkbox]):not([type=radio]), select { min-height: 48px; }
+/* Fokus: 2 px Kontur mit Abstand, blau auf hell, gold auf blau */
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.hero :focus-visible, .page-head:not(.hell) :focus-visible, .cta :focus-visible, .site-footer :focus-visible, .facts :focus-visible { outline-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
