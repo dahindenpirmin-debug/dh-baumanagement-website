@@ -118,14 +118,14 @@ export function buildProfile({ TEAM = [], variant = 'liste', lang, outDir, root,
   h1(x.segments);
   const zg = t.zielgruppen;
   p(zg.lead); doc.y += 14;
-  for (const it of zg.items) {
-    const y0 = doc.y, tw = CW - 16;
-    const hh = doc.font('Helvetica-Bold').fontSize(11.5).heightOfString(it.t, { width: tw }) + 4 + doc.font('Helvetica').fontSize(10).heightOfString(it.k, { width: tw, lineGap: 2.5 });
+  for (const it of zg.items) { // Kundengruppe: Illustration links (wie auf der Website), Titel und Kurztext rechts
+    const sz = 44, tx = M + sz + 14, tw = CW - sz - 14;
+    const hh = Math.max(sz, doc.font('Helvetica-Bold').fontSize(11.5).heightOfString(it.t, { width: tw }) + 4 + doc.font('Helvetica').fontSize(10).heightOfString(it.k, { width: tw, lineGap: 2.5 }));
     need(hh + 14);
     const yb = doc.y;
-    doc.rect(M, yb + 1, 3, hh - 2).fill(ACC);
-    doc.font('Helvetica-Bold').fontSize(11.5).fillColor(INK).text(it.t, M + 16, yb, { width: tw });
-    doc.font('Helvetica').fontSize(10).fillColor(SOFT).text(it.k, M + 16, doc.y + 4, { width: tw, lineGap: 2.5 });
+    tile(it.icon, M, yb, sz);
+    doc.font('Helvetica-Bold').fontSize(11.5).fillColor(INK).text(it.t, tx, yb + 1, { width: tw });
+    doc.font('Helvetica').fontSize(10).fillColor(SOFT).text(it.k, tx, doc.y + 4, { width: tw, lineGap: 2.5 });
     doc.y = yb + hh + 12;
   }
   doc.font('Helvetica-Oblique').fontSize(10).fillColor(INK).text(zg.diskret, M, doc.y + 2, { width: CW }); doc.y += 6;
