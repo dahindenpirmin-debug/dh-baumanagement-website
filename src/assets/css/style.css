@@ -1,4 +1,11 @@
 /* DH Baumanagement AG – Design-Tokens. Farben und Schrift hier zentral anpassen. */
+/* CI-Schrift Avenir (lizenziert), lokal ausgeliefert: Book = Lauftext, Medium/Heavy = Auszeichnung, Black = Titel */
+@font-face { font-family: "Avenir DH"; src: url("/assets/fonts/avenir-book.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir DH"; src: url("/assets/fonts/avenir-book-oblique.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Avenir DH"; src: url("/assets/fonts/avenir-medium.woff2") format("woff2"); font-weight: 500 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir DH"; src: url("/assets/fonts/avenir-heavy.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Avenir DH"; src: url("/assets/fonts/avenir-black.woff2") format("woff2"); font-weight: 800 900; font-style: normal; font-display: swap; }
+
 :root {
   --ink: #0e2f47;        /* CI-Blau (C100 M76 Y44 K45): Text, Header, Footer */
   --ink-soft: #4d6172;
@@ -9,7 +16,7 @@
   --line: #dfddd7;
   --radius: 4px;
   --wrap: 1180px;
-  --font: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; /* CI-Schrift Avenir: Lauftext Book, Titel Black. Wird verwendet, wo sie installiert ist (Apple-Geräte); Webfont-Lizenz nötig, um sie überall auszuliefern */
+  --font: "Avenir DH", "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; /* CI-Schrift Avenir: Lauftext Book, Titel Black (Dateien unter /assets/fonts/) */
 }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
