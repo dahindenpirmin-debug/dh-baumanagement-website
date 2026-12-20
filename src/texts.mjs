@@ -30,7 +30,7 @@ export const CATS = {
 // Nur Angaben aufnehmen, die der Benutzer genannt hat (keine erfundenen Lebensläufe).
 export const TEAM = [
   { name: 'Martin Dahinden', rolle: { de: 'Inhaber und Projektleiter', en: 'Owner and project manager' }, bild: 'martin-dahinden.jpg' },
-  { name: 'Manuel Unternährer', rolle: { de: 'Junior Bauleiter', en: 'Junior site manager' } },
+  { name: 'Manuel Unternährer', rolle: { de: 'Bauleiter', en: 'Site manager' } },
   { name: 'Pirmin Dahinden', rolle: { de: 'Finanzen und Administration', en: 'Finance and administration' }, bild: 'pirmin-dahinden.jpg' },
 ];
 

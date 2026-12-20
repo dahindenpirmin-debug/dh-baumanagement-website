@@ -21,7 +21,8 @@
   }
   function gh(path, opt) {
     opt = opt || {};
-    return fetch(API + path, { method: opt.method || 'GET', headers: { Authorization: 'Bearer ' + token, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, body: opt.body ? JSON.stringify(opt.body) : undefined })
+    // cache: 'no-store': GitHub erlaubt dem Browser, Antworten 60 s zu cachen; sonst baut ein Speichern auf einem veralteten Stand auf (422 «not a fast forward») oder die Liste zeigt alte Daten
+    return fetch(API + path, { method: opt.method || 'GET', cache: 'no-store', headers: { Authorization: 'Bearer ' + token, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, body: opt.body ? JSON.stringify(opt.body) : undefined })
       .then(function (r) {
         if (r.status === 404 && opt.optional) return null;
         if (!r.ok) return r.text().then(function (t) { var m = t; try { m = JSON.parse(t).message; } catch (e) {} throw new Error(r.status + ' ' + m); });
@@ -185,8 +186,13 @@
 
   /* ---------- Speichern: ein einziger Commit mit Projektdatei und Fotos ---------- */
   // Hat sich der Stand im Repository während des Speicherns geändert (422 «not a fast forward»), einmal auf dem neuen Stand wiederholen
-  function commit(message, entries) {
-    return commitOnce(message, entries).catch(function (err) { if (/^(422|409)/.test(err.message)) return commitOnce(message, entries); throw err; });
+  function commit(message, entries, versuch) {
+    versuch = versuch || 1;
+    return commitOnce(message, entries).catch(function (err) {
+      if (/^(422|409)/.test(err.message) && versuch < 4) return new Promise(function (ok) { setTimeout(ok, 1500 * versuch); }).then(function () { return commit(message, entries, versuch + 1); });
+      if (/^(422|409)/.test(err.message)) throw new Error('Der Stand im Repository hat sich gerade geändert. Bitte die Seite neu laden und nochmals speichern.');
+      throw err;
+    });
   }
   function commitOnce(message, entries) {
     var ref = repo() + '/git/refs/heads/' + cfg.branch, head;
