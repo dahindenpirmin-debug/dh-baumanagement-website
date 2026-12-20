@@ -1,0 +1,43 @@
+{
+  "slug": "suurstoffi-buero-und-studenten-wohnungen-rotkreuz",
+  "titel_de": "Suurstoffi Büro und Studenten Wohnungen",
+  "titel_en": "",
+  "kategorie": "gewerbe",
+  "projektart": "neubau",
+  "ort": "Rotkreuz",
+  "kanton": "ZG",
+  "jahr_von": "2024",
+  "jahr_bis": "2028",
+  "bauvolumen_mchf": "",
+  "bauherr": "Zug Estates AG",
+  "leistungen_de": [
+    "Baumanagement",
+    "Bauleitung",
+    "Terminplanung",
+    "Kostenkontrolle",
+    "Vergaben",
+    "Abnahme"
+  ],
+  "leistungen_en": [
+    "Construction management",
+    "Site management",
+    "Scheduling",
+    "Cost control",
+    "Contract award",
+    "Acceptance"
+  ],
+  "beschreibung_de": "",
+  "beschreibung_en": "",
+  "kennzahlen_de": [
+    "700 Arbeitsplätze und 45 Wohnungen"
+  ],
+  "kennzahlen_en": [],
+  "zitat_de": "",
+  "zitat_en": "",
+  "zitat_von": "",
+  "lat": "47.1486",
+  "lng": "8.4556",
+  "featured": true,
+  "versteckt": false,
+  "erfasst": "2026-12-20"
+}
