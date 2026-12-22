@@ -76,6 +76,7 @@ Der Benutzer liefert im Chat: Titel, Ort, Zeitraum, Leistungen, Kategorie, evtl.
    - `bauvolumen_mchf` (letzte Spalte, optional): Bauvolumen in Mio. CHF als Zahl, z. B. `4.2`; erscheint als «CHF 4.2 Mio.», unter 1 Mio. als «CHF 160’000» (`volFmt` in `build.mjs`) auf Karte, Projektseite, Referenzliste und im Portfolio. Nur vom Benutzer genannte Werte.
    - `leistungen_de`: Bezeichnungen aus der Liste `LEISTUNGEN`, mehrere mit `|` trennen; `leistungen_en` kann leer bleiben (wird zugeordnet)
    - `bauherr` (optional; nur mit Einverständnis der Bauherrschaft nennen)
+   - `auftraggeber` (optional, Spalte darf in der CSV fehlen; in JSON und Admin vorhanden): wenn DH nicht direkt für die Bauherrschaft arbeitet, z. B. für einen Generalunternehmer. Erscheint in den Eckdaten und im Referenzblatt. Nur mit Einverständnis nennen
    - `beschreibung_de`, `beschreibung_en` (optional; leer = automatisch erzeugter Kurztext). Absätze mit `\n\n` trennen. Enthält der Text einen Strichpunkt, das Feld in "Anführungszeichen" setzen.
    - `kennzahlen_de`, `kennzahlen_en` (optional, mit `|` getrennt, z. B. `Bausumme CHF 4.2 Mio.|Geschossfläche 2'400 m²`)
    - `bilder`: leer lassen, wenn die Bilder im Projektordner liegen (empfohlen). Sonst Dateinamen oder URLs mit `|` getrennt.

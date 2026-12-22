@@ -92,7 +92,7 @@
   function dataOf(p) {
     var arr = function (v) { return Array.isArray(v) ? v : lines(v); }, ld = arr(p.leistungen_de), yes = function (v) { return v === true || /^(ja|yes|x|1|true)$/i.test(String(v || '')); };
     var d = { slug: p.slug, titel_de: p.titel_de || '', titel_en: p.titel_en || '', kategorie: p.kategorie || '', projektart: p.projektart || '', ort: p.ort || '', kanton: p.kanton || '',
-      jahr_von: String(p.jahr_von || ''), jahr_bis: String(p.jahr_bis || ''), bauvolumen_mchf: String(p.bauvolumen_mchf || ''), bauherr: p.bauherr || '',
+      jahr_von: String(p.jahr_von || ''), jahr_bis: String(p.jahr_bis || ''), bauvolumen_mchf: String(p.bauvolumen_mchf || ''), bauherr: p.bauherr || '', auftraggeber: p.auftraggeber || '',
       leistungen_de: ld, leistungen_en: ld.map(lEn),
       beschreibung_de: p.beschreibung_de || '', beschreibung_en: p.beschreibung_en || '', kennzahlen_de: arr(p.kennzahlen_de), kennzahlen_en: arr(p.kennzahlen_en),
       zitat_de: p.zitat_de || '', zitat_en: p.zitat_en || '', zitat_von: p.zitat_von || '', lat: String(p.lat || ''), lng: String(p.lng || ''),
@@ -111,7 +111,7 @@
     cur = p; fotos = []; neue = []; form.reset(); status('');
     $('e-title').textContent = p ? p.titel_de : 'Neues Projekt';
     if (p) {
-      ['titel_de', 'titel_en', 'kategorie', 'projektart', 'ort', 'kanton', 'jahr_von', 'jahr_bis', 'bauvolumen_mchf', 'bauherr', 'lat', 'lng', 'zitat_de', 'zitat_von'].forEach(function (k) { F[k].value = p[k] || ''; });
+      ['titel_de', 'titel_en', 'kategorie', 'projektart', 'ort', 'kanton', 'jahr_von', 'jahr_bis', 'bauvolumen_mchf', 'bauherr', 'auftraggeber', 'lat', 'lng', 'zitat_de', 'zitat_von'].forEach(function (k) { F[k].value = p[k] || ''; });
       ['kennzahlen_de', 'kennzahlen_en'].forEach(function (k) { F[k].value = lines(p[k]).join('\n'); });
       ['beschreibung_de', 'beschreibung_en'].forEach(function (k) { F[k].value = String(p[k] || '').replace(/\\n/g, '\n'); });
       F.featured.checked = !!p.featured; F.versteckt.checked = !!p.versteckt;
@@ -225,7 +225,7 @@
     var data = {
       slug: slug, titel_de: F.titel_de.value.trim(), titel_en: F.titel_en.value.trim(), kategorie: F.kategorie.value, projektart: F.projektart.value,
       ort: F.ort.value.trim(), kanton: F.kanton.value, jahr_von: String(F.jahr_von.value), jahr_bis: String(F.jahr_bis.value || ''),
-      bauvolumen_mchf: num(F.bauvolumen_mchf.value), bauherr: F.bauherr.value.trim(),
+      bauvolumen_mchf: num(F.bauvolumen_mchf.value), bauherr: F.bauherr.value.trim(), auftraggeber: F.auftraggeber.value.trim(),
       leistungen_de: gew, leistungen_en: gew.map(function (d) { return lmap[d] || d; }),
       beschreibung_de: F.beschreibung_de.value.trim(), beschreibung_en: F.beschreibung_en.value.trim(),
       kennzahlen_de: lines(F.kennzahlen_de.value), kennzahlen_en: lines(F.kennzahlen_en.value),
@@ -335,7 +335,7 @@
       if (!alt && slug && (projekte.some(function (p) { return p.slug === slug; }) || seen[slug])) err.push('ein Projekt mit diesem Titel und Ort gibt es bereits (zum Ändern die Kennung aus der Liste eintragen)');
       seen[slug] = 1;
       var d = alt ? dataOf(alt) : dataOf({ slug: slug }), vorher = JSON.stringify(d);
-      Object.assign(d, { titel_de: x.titel_de, titel_en: x.titel_en || '', kategorie: kat, projektart: art, ort: x.ort, kanton: kt, jahr_von: x.jahr_von, jahr_bis: x.jahr_bis || '', bauvolumen_mchf: bv, bauherr: x.bauherr || '',
+      Object.assign(d, { titel_de: x.titel_de, titel_en: x.titel_en || '', kategorie: kat, projektart: art, ort: x.ort, kanton: kt, jahr_von: x.jahr_von, jahr_bis: x.jahr_bis || '', bauvolumen_mchf: bv, bauherr: x.bauherr || '', auftraggeber: x.auftraggeber || '',
         leistungen_de: le, leistungen_en: le.map(lEn), beschreibung_de: x.beschreibung_de || '', beschreibung_en: x.beschreibung_en || '',
         kennzahlen_de: lines(x.kennzahlen_de), kennzahlen_en: lines(x.kennzahlen_en), zitat_de: x.zitat_de || '', zitat_von: x.zitat_von || '', lat: la, lng: lo, featured: yes(x.featured), versteckt: yes(x.versteckt) });
       if (alt && alt.zitat_de !== d.zitat_de) d.zitat_en = '';

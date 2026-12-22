@@ -10,21 +10,12 @@
   "jahr_bis": "2028",
   "bauvolumen_mchf": "",
   "bauherr": "Zug Estates AG",
+  "auftraggeber": "Anliker AG Generalunternehmung",
   "leistungen_de": [
-    "Baumanagement",
-    "Bauleitung",
-    "Terminplanung",
-    "Kostenkontrolle",
-    "Vergaben",
-    "Abnahme"
+    "Bauleitung"
   ],
   "leistungen_en": [
-    "Construction management",
-    "Site management",
-    "Scheduling",
-    "Cost control",
-    "Contract award",
-    "Acceptance"
+    "Site management"
   ],
   "beschreibung_de": "",
   "beschreibung_en": "",

@@ -96,7 +96,7 @@ const leistOf = (r) => {
   for (const d of de) if (!LMAP[d]) console.warn(`Hinweis: Leistung «${d}» (${r.slug}) steht nicht in der vordefinierten Liste (src/texts.mjs, LEISTUNGEN).`);
   return { de, en: de.map((d, i) => (enIn.length === de.length ? enIn[i] : LMAP[d] || d)) };
 };
-const CSVCOLS = ['slug', 'titel_de', 'titel_en', 'kategorie', 'projektart', 'ort', 'kanton', 'jahr_von', 'jahr_bis', 'leistungen_de', 'leistungen_en', 'bauherr', 'beschreibung_de', 'beschreibung_en', 'kennzahlen_de', 'kennzahlen_en', 'bilder', 'dokument', 'featured', 'bauvolumen_mchf', 'lat', 'lng', 'zitat_de', 'zitat_en', 'zitat_von'];
+const CSVCOLS = ['slug', 'titel_de', 'titel_en', 'kategorie', 'projektart', 'ort', 'kanton', 'jahr_von', 'jahr_bis', 'leistungen_de', 'leistungen_en', 'bauherr', 'auftraggeber', 'beschreibung_de', 'beschreibung_en', 'kennzahlen_de', 'kennzahlen_en', 'bilder', 'dokument', 'featured', 'bauvolumen_mchf', 'lat', 'lng', 'zitat_de', 'zitat_en', 'zitat_von'];
 let ALLROWS = [];
 function loadProjects() {
   let rows = parseCSV(fs.readFileSync(path.join(ROOT, 'data/projekte.csv'), 'utf8'));
@@ -397,7 +397,7 @@ ${cta(lang)}`;
   <div>${eigen ? text.split(/\n{2,}|\\n\\n/).map((x) => `<p>${esc(x)}</p>`).join('') : `<h2>${f.serv}</h2><ul class="check">${p.leist[lang].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}${p.kenn[lang] ? `${eigen ? '' : `<h2>${lang === 'de' ? 'Kennzahlen' : 'Key figures'}</h2>`}<ul class="check">${p.kenn[lang].split('|').map((k) => `<li>${esc(k.trim())}</li>`).join('')}</ul>` : ''}
   ${p.zitat[lang] ? `<figure class="kundenstimme"><blockquote>«${esc(p.zitat[lang])}»</blockquote>${p.zitatVon ? `<figcaption>${esc(p.zitatVon)}</figcaption>` : ''}</figure>` : ''}
   <p><a class="btn ghost" href="/downloads/referenzen/${refFile(p, lang)}" download>${lang === 'de' ? 'Referenzblatt (PDF)' : 'Reference sheet (PDF)'}</a></p></div>
-  <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${bh ? `<dt>${f.client}</dt><dd>${esc(bh)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
+  <dl class="facts-list"><dt>${f.cat}</dt><dd>${CATS[p.kategorie][lang]}</dd>${typNeu(p, lang) ? `<dt>${f.type}</dt><dd>${typ}</dd>` : ''}<dt>${f.loc}</dt><dd>${esc(p.ort)}${p.ktx}</dd><dt>${f.time}</dt><dd>${p.zeit}</dd>${p.vol ? `<dt>${t.profil.vol}</dt><dd>${esc(p.vol)}</dd>` : ''}${bh ? `<dt>${f.client}</dt><dd>${esc(bh)}</dd>` : ''}${p.auftraggeber ? `<dt>${f.auftrag}</dt><dd>${esc(p.auftraggeber)}</dd>` : ''}${eigen ? `<dt>${f.serv}</dt><dd>${p.leist[lang].map(esc).join('<br>')}</dd>` : ''}</dl>
 </div></section>
 ${p.bilder.length > 1 ? `<section class="alt"><div class="wrap gallery">${p.bilder.slice(1).map((b, i) => `<a href="${img(b, 1800)}"><img src="${img(b, 900, 675)}" alt="${esc(p.t[lang])}, ${esc(p.ort)} – ${lang === 'de' ? 'Bild' : 'image'} ${i + 2}" loading="${i ? 'lazy' : 'eager'}" width="900" height="675"></a>`).join('')}</div></section>` : ''}
 <nav class="p-nav" aria-label="${lang === 'de' ? 'Referenzen' : 'References'}"><div class="wrap"><a href="${paths[lang]}">← ${lang === 'de' ? 'Alle Referenzen' : 'All references'}</a><a href="${u(lang, `/projekte/${next.slug}/`)}">${lang === 'de' ? 'Nächste Referenz' : 'Next reference'}: ${esc(next.t[lang])} →</a></div></nav>

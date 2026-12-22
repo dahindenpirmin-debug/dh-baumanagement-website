@@ -7,8 +7,8 @@ import sharp from 'sharp';
 
 const INK = '#0e2f47', ACC = '#e7c984', DARKGOLD = '#8a6d24', SOFT = '#4d6172', ALT = '#f5f3ee', LINE = '#dfddd7';
 const TX = {
-  de: { pre: 'Referenz', head: 'Referenzblatt', obj: 'Referenzobjekt', projekt: 'Projekt', leist: 'Unsere Leistungen', kenn: 'Kennzahlen', eck: 'Eckdaten', ort: 'Standort', zeit: 'Zeitraum', kat: 'Kategorie', art: 'Projektart', vol: 'Bauvolumen', bh: 'Bauherrschaft', bilder: 'Impressionen', kontakt: 'Ihr Ansprechpartner', page: 'Seite', stand: 'Stand' },
-  en: { pre: 'Reference', head: 'Reference sheet', obj: 'Reference project', projekt: 'Project', leist: 'Our services', kenn: 'Key figures', eck: 'Key data', ort: 'Location', zeit: 'Period', kat: 'Category', art: 'Project type', vol: 'Construction volume', bh: 'Client', bilder: 'Impressions', kontakt: 'Your contact', page: 'Page', stand: 'As of' },
+  de: { pre: 'Referenz', head: 'Referenzblatt', obj: 'Referenzobjekt', projekt: 'Projekt', leist: 'Unsere Leistungen', kenn: 'Kennzahlen', eck: 'Eckdaten', ort: 'Standort', zeit: 'Zeitraum', kat: 'Kategorie', art: 'Projektart', vol: 'Bauvolumen', bh: 'Bauherrschaft', ag: 'Auftraggeber', bilder: 'Impressionen', kontakt: 'Ihr Ansprechpartner', page: 'Seite', stand: 'Stand' },
+  en: { pre: 'Reference', head: 'Reference sheet', obj: 'Reference project', projekt: 'Project', leist: 'Our services', kenn: 'Key figures', eck: 'Key data', ort: 'Location', zeit: 'Period', kat: 'Category', art: 'Project type', vol: 'Construction volume', bh: 'Owner', ag: 'Commissioned by', bilder: 'Impressions', kontakt: 'Your contact', page: 'Page', stand: 'As of' },
 };
 export const refFile = (p, lang) => `${TX[lang].pre}_${p.slug}${lang === 'en' ? '_EN' : ''}.pdf`;
 
@@ -46,7 +46,7 @@ export async function buildRefSheet({ eigen = true, p, lang, outDir, root, SITE,
 
   /* Eckdaten rechts */
   const LW = 296, RX = M + LW + 26, RW = CW - LW - 26, pad = 14;
-  const rows = [[x.ort, `${p.ort}${p.ktx}`], [x.zeit, p.zeit], [x.kat, CATS[p.kategorie][lang]], ...(p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? [] : [[x.art, nb(TYPES[p.projektart][lang])]]), ...(p.vol ? [[x.vol, p.vol]] : []), ...(p.bauherr ? [[x.bh, lang === 'en' ? (p.bauherr === 'Privat' ? 'Private' : p.bauherr.replace(/^Gemeinde (.+)$/, 'Municipality of $1')) : p.bauherr]] : [])];
+  const rows = [[x.ort, `${p.ort}${p.ktx}`], [x.zeit, p.zeit], [x.kat, CATS[p.kategorie][lang]], ...(p.t[lang].toLowerCase().startsWith(TYPES[p.projektart][lang].split(/[ &]/)[0].toLowerCase()) ? [] : [[x.art, nb(TYPES[p.projektart][lang])]]), ...(p.vol ? [[x.vol, p.vol]] : []), ...(p.bauherr ? [[x.bh, lang === 'en' ? (p.bauherr === 'Privat' ? 'Private' : p.bauherr.replace(/^Gemeinde (.+)$/, 'Municipality of $1')) : p.bauherr]] : []), ...(p.auftraggeber ? [[x.ag, p.auftraggeber]] : [])];
   const valH = (v) => doc.font('Helvetica-Bold').fontSize(10.5).heightOfString(String(v), { width: RW - 2 * pad });
   const boxH = pad + 16 + rows.reduce((n, [, v]) => n + 11 + valH(v) + 9, 0) + pad - 9;
   doc.rect(RX, y, RW, boxH).fill(ALT); doc.rect(RX, y, RW, 3).fill(ACC);

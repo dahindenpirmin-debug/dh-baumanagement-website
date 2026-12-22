@@ -15,6 +15,7 @@ export const EXCEL_COLS = [
   { key: 'jahr_bis', label: 'Jahr bis', w: 10, int: true },
   { key: 'bauvolumen_mchf', label: 'Bauvolumen MCHF', w: 13, dec: true },
   { key: 'bauherr', label: 'Bauherrschaft', w: 22 },
+  { key: 'auftraggeber', label: 'Auftraggeber', w: 22 },
   ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => ({ key: 'leistung_' + n, label: 'Leistung ' + n + (n === 1 ? ' *' : ''), w: 30, list: 'leist' })),
   { key: 'beschreibung_de', label: 'Beschrieb Deutsch', w: 60, wrap: true },
   { key: 'beschreibung_en', label: 'Beschrieb Englisch', w: 40, wrap: true },
